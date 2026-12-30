@@ -35,6 +35,8 @@ The count includes only entire functions that passed the project's verification 
 
 The [full replay](docs/verification.md#checkpoint-verification) compiles the C++ twice, checks bytes and relocations, links at two addresses, compares objects with objdiff and runs isolated PPSSPPHeadless tests. A [disc compatibility check](docs/verification.md#disc-compatibility) is available before setup.
 
+The emulator uses the [default WSL2 distribution](docs/verification.md#choose-a-wsl2-distribution). Ubuntu and other compatible x86-64 distributions are supported. Add `--wsl-distro NAME` to select one for a single run.
+
 ## Project notes
 
 OpenAI Codex and Claude were used for reconstruction and testing.

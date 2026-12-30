@@ -4,11 +4,12 @@ from contextlib import contextmanager
 import re
 from stage import AUDIT, DATA, LAB, OUT, TOOLS, metadata, read, reference, run, save, sha, json, subprocess
 from review import corruptions, digest, generator, provenance, reviewed_stage
+import wsl_host
 
 
 @contextmanager
 def session(work):
-    cmd = ['wsl.exe', '-d', 'kali-linux', '--exec', 'python3', '-I', '-B', (TOOLS / 'linux_session.py').as_posix()]
+    cmd = wsl_host.command('python3', '-I', '-B', (TOOLS / 'linux_session.py').as_posix())
     with subprocess.Popen([*cmd, 'hold'], cwd=work, stdout=subprocess.PIPE,
                           stdin=subprocess.DEVNULL, creationflags=subprocess.CREATE_NO_WINDOW) as holder:
         line = holder.stdout.readline()

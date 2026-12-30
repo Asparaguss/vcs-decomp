@@ -7,6 +7,7 @@ from families import WORK,OUT,verified,filehash,read,dump
 from cpu_budget import Budget
 from cpu_checks import RUNTIME,EXPECTED,validate
 from statistics import median
+import wsl_host
 
 TOOLS=Path(__file__).parent
 HARNESS=WORK/'work/vcs/headless'
@@ -18,6 +19,7 @@ BENCH_HASH='b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb'
 CASES_HASH='c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd'
 
 def pin():
+    assert filehash(TOOLS/'wsl_host.py')=='afb358d90c2d02e47be4755e0b2ecec09538154064ee0de53be4b86d8de3f6c3'
     assert filehash(RUNTIME)==EXPECTED and filehash(BENCH)==BENCH_HASH
     assert filehash(RUNTIME.parent/'assets.zip')==ASSET_HASH
     assert filehash(HARNESS/'make_cases.py')==CASES_HASH
@@ -84,8 +86,8 @@ def cached(folder,out,w,log):
             z.writestr(k+'.elf',data)
     elapsed=time.perf_counter()-t
     blob=packet.getvalue()
-    cmd=['wsl.exe','-d','kali-linux','--exec','nice','-n','8','python3','-I','-B',
-         relative(TOOLS/'linux_session.py'),'batch','--workers',str(w)]
+    cmd=wsl_host.command('nice','-n','8','python3','-I','-B',
+         relative(TOOLS/'linux_session.py'),'batch','--workers',str(w))
     with log.open('xb') as f:
         p=subprocess.run(cmd,cwd=WORK,input=blob,stdout=subprocess.PIPE,stderr=f,
                          creationflags=subprocess.CREATE_NO_WINDOW,timeout=240)
@@ -129,8 +131,8 @@ def execute(n,dest,log,lanes,workers,timing,local=True):
             folder=dest[name]
             out=log/(name+'.json') if timing else folder/'result.json'
             assert not out.exists()
-            cmd=['wsl.exe','-d','kali-linux','--','nice','-n','8','python3',
-                 relative(BENCH),relative(RUNTIME),relative(folder),relative(out),'--workers',str(workers)]
+            cmd=wsl_host.command('nice','-n','8','python3',
+                 relative(BENCH),relative(RUNTIME),relative(folder),relative(out),'--workers',str(workers))
             if local:
                 details=cached(folder,out,workers,log/(name+'-run.log'))
             else:launch(cmd,log/(name+'-run.log'))

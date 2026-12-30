@@ -1,6 +1,6 @@
 """Recheck the independent review records and their bindings to newly compiled artifacts."""
 from copy import deepcopy
-from stage import AUDIT, CLEAN, DATA, KIT, LAB, OUT, Path, objects, read, reference, sha, metadata, json
+from stage import AUDIT, CLEAN, DATA, KIT, LAB, OUT, TOOLS, Path, objects, read, reference, sha, metadata, json
 from fingerprint import fingerprint
 import members
 
@@ -52,6 +52,15 @@ def generator(work, name, group):
     key, = [k for k in files if k.endswith('_inputs.py')]
     assert files[key] == ports['original']
     files[key] = ports['portable']
+    # Each portable launcher differs from the reviewed one only in the SHA-256
+    # of the distribution-aware regression driver. Check both identities.
+    driver = TOOLS / 'regression_batch.py'
+    original_pin = doc['dependencies'][driver.as_posix()].encode('ascii')
+    portable_pin = sha(KIT / driver).encode('ascii')
+    launcher = (KIT / LAB / name / 'guest/run_cached.py').read_bytes()
+    assert launcher.count(portable_pin) == 1
+    assert reference.sha(launcher.replace(portable_pin, original_pin)) == files['run_cached.py']
+    files['run_cached.py'] = reference.sha(launcher)
     assert {p.name: sha(p) for p in (work / LAB / name / 'guest').glob('*.py')} == files
     for label, pin in group['pilots'].items():
         pilot = DATA / 'pilots' / name / (label + '.json')

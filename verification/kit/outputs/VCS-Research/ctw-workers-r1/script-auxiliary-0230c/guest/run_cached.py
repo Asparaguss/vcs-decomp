@@ -15,7 +15,7 @@ def main():
     args,origin=verify.arguments(run=True)
     out=verify.directory(args.label)
     assert not out.exists()
-    checked(TOOLS/'regression_batch.py','8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84')
+    checked(TOOLS/'regression_batch.py','9a8b7447eac6470fbd03fff435d7c900f730391f7cfd5562885d532d4c050c53')
     checked(TOOLS/'linux_session.py','2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53')
     import regression_batch as tests
     tests.pin()

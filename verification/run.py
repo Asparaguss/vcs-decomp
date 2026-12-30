@@ -12,6 +12,7 @@ sys.path.insert(0, str(HERE))
 from stage import DATA, KIT, REPO, OUT, install, check_disc, build, baseline, read, save, sha
 import campaign
 import review
+import wsl_host
 
 
 def check_kit():
@@ -27,14 +28,25 @@ def check_kit():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--iso', type=Path, required=True, help='Local US 1.03 ISO')
-    parser.add_argument('--module', type=Path, required=True, help='Unrelocated module for the same disc')
+    parser.add_argument('--iso', type=Path, help='Local US 1.03 ISO')
+    parser.add_argument('--module', type=Path, help='Unrelocated module for the same disc')
     parser.add_argument('--compatible-disc', action='store_true', help='Allow a different whole-disc hash only after checking all four records and the full module')
-    parser.add_argument('--check-disc', action='store_true', help='Check inputs only. No compiler or WSL needed.')
+    checks = parser.add_mutually_exclusive_group()
+    checks.add_argument('--check-disc', action='store_true', help='Check inputs only. No compiler or WSL needed.')
+    checks.add_argument('--check-wsl', action='store_true', help='Check WSL prerequisites only. No game or compiler needed.')
+    parser.add_argument('--wsl-distro', metavar='NAME', help='Installed WSL2 distribution (default: Windows WSL default)')
     for param, desc in [('work', 'New directory outside the clone'), ('snc', 'Original compiler tar.gz'),
                         ('objdiff', 'objdiff-cli.exe 3.8.3'), ('zig', 'zig.exe 0.13.0')]:
         parser.add_argument('--' + param, type=Path, help=desc)
     args = parser.parse_args()
+    if args.check_wsl:
+        if sys.platform != 'win32':
+            parser.error('Run the WSL preflight from Windows')
+        check_kit()
+        wsl_host.select(args.wsl_distro, HERE)
+        return
+    if not args.iso or not args.module:
+        parser.error('Disc checks and full replay require --iso and --module')
     if not args.check_disc:
         if sys.platform != 'win32' or sys.version_info < (3, 11):
             parser.error('Full replay requires 64-bit Windows with Python 3.11 or later')
@@ -47,6 +59,7 @@ def main():
     work = args.work.resolve()
     if work.is_relative_to(REPO) or work.exists():
         parser.error('Choose a new, empty path outside the checkout')
+    distro = wsl_host.select(args.wsl_distro, HERE)
     work.mkdir(parents=True, exist_ok=False)
     save(work / 'disc.json', identity)
     # Isolate all original child scripts from user Python settings.
@@ -71,7 +84,7 @@ def main():
     snapshot()
     assert check_kit() == kit_pin
     assert sha(args.module) == identity['module_sha256'] and sha(args.iso) == identity['sha256']
-    report = dict(checkpoint='0232', passed=True, whole_disc_exact=identity['whole_disc_exact'],
+    report = dict(checkpoint='0232', passed=True, wsl_distro=distro, whole_disc_exact=identity['whole_disc_exact'],
                   disc=identity['sha256'], module=identity['module_sha256'], kit=kit_pin,
                   stable_files=607, reviewed_functions=57, pilot_checks=1224, linked_checks=816,
                   preflight_rejections=3557, controls=read(current / 'controls.json'),

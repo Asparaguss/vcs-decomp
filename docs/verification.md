@@ -80,9 +80,32 @@ python -I -B verification/run.py @disc --check-disc --compatible-disc
 
 This checks the ISO9660 structure, disc size and layout, the exact positions, sizes and hashes of UMD_DATA.BIN, PARAM.SFO, EBOOT.BIN and BOOT.BIN, the module header and trailer, and the complete unrelocated module. A compatible result records `whole_disc_exact: false`. Differences elsewhere on the disc remain unverified. Neither mode edits the ISO.
 
+### Choose a WSL2 distribution
+
+The full replay runs on 64-bit Windows with Python 3.11 or newer and WSL2. It uses the Windows default WSL distribution unless `--wsl-distro NAME` is supplied. The selected distribution stays the same for every emulator session, guest batch and regression suite in that run. The Windows default is left unchanged.
+
+Use Ubuntu or another WSL2 distribution that can run the included [Linux x86-64 PPSSPPHeadless build](../verification/ppsspp/). It needs Python 3, `nice`, a compatible glibc runtime, the C++ and GCC runtime libraries, OpenGL and zlib. The checkout and work directory must be visible from WSL. Each run uses a private WSL cache and disposable guest directories. No graphical emulator or physical PSP is required.
+
+On Ubuntu, Debian or Kali, the dependencies can be installed from the distribution's shell.
+
+```sh
+sudo apt update
+sudo apt install python3 coreutils libgl1 zlib1g libgcc-s1 libstdc++6
+```
+
+In PowerShell, list the registered distributions and confirm that the selected one shows version 2. Run the preflight with the default distribution or use the exact name from the list.
+
+```powershell
+wsl.exe --list --verbose
+python -I -B verification/run.py --check-wsl
+python -I -B verification/run.py --check-wsl --wsl-distro Ubuntu
+```
+
+The preflight prints the selected distribution and checks that WSL can access the checkout, launch Python through `nice` and locate the pinned binary. When `ldd` is available, it also checks shared library resolution. No game files or compiler are needed for this step. The full replay repeats the preflight automatically.
+
 ### Full replay
 
-Use 64-bit Windows with Python 3.11 or newer, WSL2 and a distribution registered as `kali-linux`. Python 3.14 was used for the Windows runs. In Kali, install Python 3, coreutils, libgl1, zlib1g, libgcc-s1 and libstdc++6. Run `wsl -l -v` to confirm the distro name and version. The [pinned emulator, runtime files, corresponding source and notices](../verification/ppsspp/) are included. Each run uses a private WSL cache and disposable guest directories. No graphical emulator or physical PSP is required.
+Complete [WSL2 setup](#choose-a-wsl2-distribution) first. Python 3.14 was used for the Windows runs.
 
 Place the following inputs outside the checkout. The runner checks the [pinned SHA-256 values](../verification/kit/work/vcs/engine/clean/tools/objects.py) before using any tool.
 
@@ -101,7 +124,9 @@ python -I -B verification/run.py @disc `
   --zig C:\inputs\zig.exe --work C:\vcs-test01
 ```
 
-Append `--compatible-disc` if the separate compatibility check succeeded. Success creates `passed.json` in the work directory. On failure, inspect `b/logs` for the baseline or `c/logs` for the current checkpoint. Keep the whole directory private. It contains local inputs, compiler tools, test programs and diagnostic output. Reruns require a fresh directory.
+To select a specific distribution, append `--wsl-distro Ubuntu` to the full command, substituting the name from `wsl.exe --list --verbose`. A preflight selection applies only to that invocation. Append `--compatible-disc` if the separate compatibility check succeeded.
+
+Success creates `passed.json` in the work directory and records the distribution under `wsl_distro`. On failure, inspect `b/logs` for the baseline or `c/logs` for the current checkpoint. Keep the whole directory private. It contains local inputs, compiler tools, test programs and diagnostic output. Reruns require a fresh directory.
 
 The [verification manifest](../verification/manifest.json) pins the harness and fixtures. Original instruction and memory views are regenerated from the supplied module. Twelve historical SNC object fixtures are included for the independent audit. All non-debug sections, symbols, instructions and relocations are checked across checkouts. Same-directory repeat builds retain the original timestamp-only exception. Guest result markers depend on local provenance. The runner checks each fresh marker and the full guest image, accounting for the changing token only in diagnostic strings during a separate historical comparison.
 
