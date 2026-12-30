@@ -43,4 +43,8 @@ OpenAI Codex and Claude were used for reconstruction and testing.
 
 This is an independent research project, unaffiliated with Rockstar Games, Rockstar Leeds, Take-Two Interactive or Sony. All game names and trademarks belong to their respective owners. See [third-party notices](docs/notices.md) for Lua and PPSSPP credits.
 
-For corrections or matching experiments, please read [CONTRIBUTING.md](CONTRIBUTING.md). Keep game files, commercial tools and personal information out of public issues and pull requests.
+## Contributing a function
+
+Start with the [queue pair example](examples/queue_pair/) and the [submission guide](CONTRIBUTING.md). Run `python -I -B tools/check_submissions.py` to check a candidate batch without game files. The [candidate checker](docs/candidates.md) can also compile and compare new functions before integration.
+
+Keep game files, commercial tools and personal information out of public issues and pull requests.

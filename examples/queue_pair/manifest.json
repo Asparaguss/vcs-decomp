@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "compiler": "1.2.7503.0",
+  "environment": "Historical PSP checkpoint 0234, Windows host with stock SNC",
+  "functions": [
+    {
+      "address": "0x08819dd4",
+      "size": 80,
+      "boundary": "The function index records one contiguous .text range from 0x08819dd4 to 0x08819e24 exclusive.",
+      "source": "src/queue_pair/member.cpp",
+      "name": "startQueuePair",
+      "symbol": "startQueuePair",
+      "profile": "gp",
+      "bindings": {
+        "initQueue": "0x08b65ea0"
+      },
+      "assembly": "none",
+      "behavior": "Store the entry base, initialize both queues in order, store the service, clear the current entry and return self.",
+      "assumptions": "On PSP the aligned receiver spans 52 bytes. The source points to a readable Entry pointer. Both embedded queues occupy 20 bytes each.",
+      "checks": "Checkpoint 0234 records 80 bound bytes with two calls to initQueue at offsets +0x20 and +0x28.",
+      "test": "Proposed test with nonzero queue heads and a live current entry. Check calls at receiver offsets 4 and 24, cleared heads and current, stored base and service, and the returned receiver. Calling the first queue twice must fail."
+    }
+  ]
+}

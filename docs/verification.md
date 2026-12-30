@@ -1,5 +1,7 @@
 # Verifying a snapshot
 
+To check a new function under `candidates/`, use the [candidate checker](candidates.md). The snapshot and checkpoint commands below reproduce already published results.
+
 The quick checks below use Python 3.10 or later. The [full replay](#checkpoint-verification) requires Windows, WSL2 and the pinned tools. All commands run from the repository root. Verification runs offline.
 
 ## 1. Check the source and index

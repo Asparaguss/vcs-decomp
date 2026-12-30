@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PSP function candidate batch v1",
+  "description": "Place one manifest.json in candidates/<area>/. Run tools/check_submissions.py for checks against the actual source tree, function boundaries and published symbols.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "compiler", "environment", "functions"],
+  "properties": {
+    "version": { "const": 1 },
+    "compiler": { "const": "1.2.7503.0" },
+    "environment": { "$ref": "#/$defs/text", "description": "Host, compiler setup and any compatibility layer used. State if untested." },
+    "functions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/function" }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" },
+    "address": { "type": "string", "pattern": "^0x[0-9a-fA-F]{8}$" },
+    "function": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "address", "size", "boundary", "source", "name", "symbol", "profile",
+        "bindings", "assembly", "behavior", "assumptions", "checks", "test"
+      ],
+      "properties": {
+        "address": {
+          "type": "string",
+          "pattern": "^0x[0-9a-fA-F]{7}[048cC]$",
+          "description": "Original, word-aligned entry address at the 0x08804000 load base."
+        },
+        "size": { "type": "integer", "minimum": 4, "multipleOf": 4 },
+        "boundary": { "$ref": "#/$defs/text", "description": "Independent entry and byte length evidence, including the return delay slot. Identify uncertainty." },
+        "source": {
+          "type": "string",
+          "description": "Repository-relative path under the batch folder. The historical example alone refers to an existing source file.",
+          "oneOf": [
+            { "pattern": "^candidates/[A-Za-z0-9_][A-Za-z0-9_.-]*/(?:[A-Za-z0-9_][A-Za-z0-9_.-]*/)*[A-Za-z0-9_][A-Za-z0-9_.-]*\\.cpp$" },
+            { "const": "src/queue_pair/member.cpp" }
+          ]
+        },
+        "name": { "$ref": "#/$defs/text", "description": "C++ function name." },
+        "symbol": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$", "description": "Emitted function symbol." },
+        "profile": { "$ref": "#/$defs/text", "description": "Profile key from config/profiles.json." },
+        "bindings": {
+          "type": "object",
+          "description": "Relocation symbols mapped to original addresses. Use null for unresolved targets, including compiler-local labels. Use an empty object for no imports.",
+          "patternProperties": {
+            "^[A-Za-z_][A-Za-z0-9_]*$": { "anyOf": [{ "$ref": "#/$defs/address" }, { "type": "null" }] },
+            "^(?=[A-Za-z_0-9.$]*[.$])[A-Za-z_.$][A-Za-z_0-9.$]*$": { "type": "null" }
+          },
+          "additionalProperties": false
+        },
+        "assembly": { "enum": ["none", "barrier", "instructions"], "description": "Include uses in headers. Report instructions if both types occur." },
+        "behavior": { "$ref": "#/$defs/text", "description": "Return value, memory reads and writes, and observable call order." },
+        "assumptions": { "$ref": "#/$defs/text", "description": "Types, alignment, storage lifetime, aliasing and calling convention." },
+        "checks": { "$ref": "#/$defs/text", "description": "Checks performed, first remaining difference and untested items." },
+        "test": { "$ref": "#/$defs/text", "description": "Proposed test inputs, expected observations and a failure case." }
+      }
+    }
+  }
+}
