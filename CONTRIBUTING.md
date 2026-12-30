@@ -1,26 +1,47 @@
 # Contributing
 
-Useful contributions include corrections to types or names, evidence about the PSP compiler, and readable C++ that resolves a [known mismatch](docs/progress.md#known-mismatches).
+**New functions are welcome, including functions missing from [progress.csv](progress.csv).** The four [known mismatches](docs/progress.md#known-mismatches) are existing work in progress. You can also submit a near match, a test case, a correction to a type or name, or evidence about the PSP compiler.
 
-1. Search [progress.csv](progress.csv) by function name or address. Check the corresponding source directory and its `unit.json`.
-2. Run `python tools/check.py` on a clean checkout before editing. The snapshot checks are intentionally pinned. They will report changes to tracked source files.
-3. Keep the change focused. Explain the behavior in ordinary C++ and record any assumptions about layout, signedness, calling convention or side effects.
-4. In your issue or pull request, include the address, compiler version, flags, checks you ran and remaining differences. If the required toolchain is unavailable, describe the evidence you do have.
+## Submit a new function
 
-## Testing a change
+1. **Identify the target.** Use the US PSP release, ULUS10160 v1.03. Search [progress.csv](progress.csv) by address and check the surrounding ranges for overlap. The [function index](verification/kit/outputs/VCS-Research/clean-match-r1/reference/functions.csv) lists many more functions than the progress table. Its `pc` column uses hexadecimal addresses without the `0x` prefix.
+2. **Check the boundaries.** Record the entry address and original size in bytes, including any return delay slot. If the entry is missing from the index, falls in an [unassigned range](verification/kit/outputs/VCS-Research/clean-match-r1/reference/unassigned.csv), or has a disputed extent, submit it with the evidence available. A call to the entry, control flow through the return, or a separately established next entry can help. Explain any uncertainty. The length of a compiled candidate alone cannot establish the original function size.
+3. **Submit readable C++ on a branch of your fork.** A standalone candidate can go in `candidates/<area>/0x<address>.cpp`. Choose a descriptive area and use the eight-digit address. Include any small headers you wrote for the candidate. A folder of source files and a manifest is welcome, even before integration. Keep scratch builds, extracted game data and raw logs outside the repository.
+4. **Describe dependencies.** Use the existing symbol if the address is already named, or choose a distinct working name. Identify calls and globals by symbol and target address where known. Reuse compatible declarations from [src/](src/) and explain any uncertain types, structure offsets, calling conventions, ownership or side effects. Include the actual emitted symbol if it differs from the C++ name.
+5. **Open a pull request.** One function is enough. For a related batch, include a table or manifest with one entry per address. Separate the results for each function so individual candidates can be reviewed and accepted independently.
 
-The [verification guide](docs/verification.md) covers the quick checks and the [complete 0232 replay](docs/verification.md#checkpoint-verification). Run the replay from an unchanged checkout with local inputs outside the repository.
+A proposed change to an existing unit can be made directly in its source file. For a new candidate, there is no need to create a `unit.json`, change [progress.csv](progress.csv), or regenerate the published hashes or totals. Maintainers handle integration and checkpoint metadata after review.
 
-- **Before editing**, reproduce the [compiler output for one file](docs/verification.md#3-compare-compiler-output) if you have the matching compiler. The snapshot checks and full replay require the reviewed source hashes.
-- **After editing**, compile your changed file separately with its [recorded flags](config/profiles.json). Report the first differing instruction or relocation, even if [objdiff](docs/verification.md#comparing-objects-with-objdiff) rounds the score to 100%.
-- **For runtime tests**, describe the inputs, expected result and observable side effects. See the [PPSSPPHeadless setup](docs/verification.md#running-isolated-tests-in-ppssppheadless) and [stack boundary example](docs/verification.md#testing-a-stack-limit). If you ran a guest, report each CPU backend and link address separately.
+### What to put in the pull request
 
-You can submit a near match or a test case without running the full replay. Leave the published checksums and totals unchanged. Maintainers update them after [checkpoint verification](docs/verification.md#checkpoint-verification).
+Copy the following fields into the description or a batch manifest. Mark anything unknown or untested explicitly.
 
-## What to include
+```text
+Target address, original byte length and boundary evidence
+Source path, C++ name and emitted symbol
+Compiler version, profile and any additional flags
+Called functions and globals, including addresses if known
+Behavior, layout assumptions and open questions
+Checks run, first remaining difference and proposed test cases
+```
 
-- Original source changes, short reproductions using your own inputs, and links to public technical references.
-- For a behavior change, a test case that distinguishes it from a plausible wrong implementation.
+## Test the candidate
+
+Run `python tools/check.py` on a clean checkout before editing. The [full checkpoint replay](docs/verification.md#checkpoint-verification) verifies a pinned snapshot. It does not discover files under `candidates/`. A passing replay therefore gives no match credit to a new function. Editing tracked source can cause the snapshot check to fail as designed. Leave checkpoint hashes, review records, verification settings and totals unchanged.
+
+If the [checkpoint compiler](docs/verification.md#full-replay) is available, compile the candidate separately with a [recorded profile](config/profiles.json). This PowerShell example uses the `gp` profile. The address is illustrative. Substitute your own compiler path and candidate filename.
+
+```powershell
+$source = 'candidates/render/0x08812340.cpp'
+$object = Join-Path $env:TEMP ('vcs-' + [guid]::NewGuid().ToString('N') + '.o')
+& 'C:\tools\pspsnc.exe' -O2 -g -G8 -c $source -o $object
+```
+
+Report what was actually checked. Identify any compiler barriers or assembly explicitly, including empty `asm` statements. Mark calls or globals with unverified targets as unresolved even if the relocation sites line up. A successful compilation, an identical instruction sequence, and a verified linked match are different results. Include the first differing instruction or relocation where available. For runtime tests, describe inputs, expected results, memory writes, calls and an example that should fail. See the [stack boundary example](docs/verification.md#testing-a-stack-limit). A contributor can open a pull request without the full toolchain or emulator setup.
+
+## How a match receives credit
+
+Candidate submission and checkpoint acceptance are separate steps. Maintainers review the source and test harness independently, confirm the original boundaries and symbol bindings, and run the [complete verification process](docs/verification.md#checkpoint-verification) for an updated checkpoint. This includes repeated unmodified SNC builds, full byte and relocation checks, both link bases, [objdiff](docs/verification.md#comparing-objects-with-objdiff), [PPSSPPHeadless](docs/verification.md#running-isolated-tests-in-ppssppheadless) interpreter and JIT at 333 MHz, negative controls, independent audits and the complete regression suites.
 
 ## What to leave out
 
