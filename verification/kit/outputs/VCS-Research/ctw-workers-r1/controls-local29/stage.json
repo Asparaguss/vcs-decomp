@@ -1,0 +1,1091 @@
+{
+  "previous": 232,
+  "accepted": {},
+  "held": {},
+  "family": {
+    "0880a330": {
+      "text_sha": "38b4351f34075226d23ec6a4afe07a10e431dae1a5a829a28784ecc18c261436",
+      "bytes": 32,
+      "compiled_sha256": "a9ce53d6969cb3d4784b7a11d61954a3dc7bd0e4901ecbd57a179e28effe02cc",
+      "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+      "unit": "action_selectors/selectors.cpp",
+      "name": "dispatchDefault",
+      "profile": "gp",
+      "origin": "action-selectors-0232a",
+      "targets": {
+        "12": [
+          4,
+          "dispatchValue_08987958",
+          144210264
+        ]
+      },
+      "relocations": [
+        [
+          12,
+          4,
+          "dispatchValue_08987958"
+        ]
+      ]
+    },
+    "0880a288": {
+      "text_sha": "b43408af78e86d9acb58e982cb5e80f055d3731fe34221f68f6a96fafdde6e6e",
+      "bytes": 32,
+      "compiled_sha256": "da58013127d306928c619f9a618e0195a5e6fb9dd36a725781b339449cb1f5e2",
+      "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+      "unit": "action_selectors/selectors.cpp",
+      "name": "dispatchLowByte",
+      "profile": "gp",
+      "origin": "action-selectors-0232a",
+      "targets": {
+        "12": [
+          4,
+          "dispatchByte_089867f8",
+          144205816
+        ]
+      },
+      "relocations": [
+        [
+          12,
+          4,
+          "dispatchByte_089867f8"
+        ]
+      ]
+    },
+    "0880a390": {
+      "text_sha": "57d8a7634bc86bc49f22d54b459f5edce1feae2e2759fd4cb73667c9ec1aca4e",
+      "bytes": 56,
+      "compiled_sha256": "05d283cb257a292f447c3a050c4d42e8dd07c2f07cec97bede23db813330846c",
+      "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+      "unit": "action_selectors/selectors.cpp",
+      "name": "dispatchSelected",
+      "profile": "gp",
+      "origin": "action-selectors-0232a",
+      "targets": {
+        "24": [
+          4,
+          "dispatchValue_08987958",
+          144210264
+        ]
+      },
+      "relocations": [
+        [
+          24,
+          4,
+          "dispatchValue_08987958"
+        ]
+      ]
+    },
+    "0880e374": {
+      "text_sha": "36f7ee9e0c9566cb3e0beb7ebef47814b71c5136161c36d7543aa50778a31d38",
+      "bytes": 104,
+      "compiled_sha256": "5cfc08f12f69aa9dd2425cb2653e42e2b0f7dc3e7803aab170f3babbcbdc3284",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "unit": "radar_edits/radar.cpp",
+      "name": "setLinkAlpha",
+      "profile": "gp",
+      "origin": "radar-edits-0232a",
+      "targets": {
+        "20": [
+          4,
+          "validateLink",
+          142664784
+        ]
+      },
+      "relocations": [
+        [
+          20,
+          4,
+          "validateLink"
+        ]
+      ]
+    },
+    "0880e2f8": {
+      "text_sha": "82a80bdd43d2df21d5d1a9bd61bf3d7082773e44697a902f360e103b7e250b44",
+      "bytes": 124,
+      "compiled_sha256": "a6fcac3d4678f1130c52cdc334c8772352bbbbdbc3bbace3770c7bdd371091c5",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "unit": "radar_edits/radar.cpp",
+      "name": "setLinkFlag2",
+      "profile": "gp",
+      "origin": "radar-edits-0232a",
+      "targets": {
+        "20": [
+          4,
+          "validateLink",
+          142664784
+        ]
+      },
+      "relocations": [
+        [
+          20,
+          4,
+          "validateLink"
+        ]
+      ]
+    },
+    "0880e1d8": {
+      "text_sha": "0746e0bf31d4923cc1b9897913f330357b24e2110097cf6dec1ddbf9b6dc5c14",
+      "bytes": 104,
+      "compiled_sha256": "7f0d6b1344ff806121221e71805303aed2f9abad6766482e7725f56abe59c439",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "unit": "radar_edits/radar.cpp",
+      "name": "setLinkFlag8",
+      "profile": "gp",
+      "origin": "radar-edits-0232a",
+      "targets": {
+        "20": [
+          4,
+          "validateLink",
+          142664784
+        ]
+      },
+      "relocations": [
+        [
+          20,
+          4,
+          "validateLink"
+        ]
+      ]
+    },
+    "0880e3dc": {
+      "text_sha": "edf42f96357887204a34a66acaa4c7f8e9e45b22a46145a9fd47131fb500357f",
+      "bytes": 116,
+      "compiled_sha256": "0a4485f32376ac036bcf65298a4673ca2875b19211509da0e23638276c7ff321",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "unit": "radar_edits/radar.cpp",
+      "name": "setLinkFlagE0",
+      "profile": "gp",
+      "origin": "radar-edits-0232a",
+      "targets": {
+        "20": [
+          4,
+          "validateLink",
+          142664784
+        ]
+      },
+      "relocations": [
+        [
+          20,
+          4,
+          "validateLink"
+        ]
+      ]
+    },
+    "0880e240": {
+      "text_sha": "b8d805e8975a787a3c0df0dd42c96c59dfd98dcac23acfbe14fb13516afd5d19",
+      "bytes": 92,
+      "compiled_sha256": "7c9624fbcbf562465d83845f661fc91756a925d892c80a8aff3e04bb964811e6",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "unit": "radar_edits/radar.cpp",
+      "name": "setLinkMarker",
+      "profile": "gp",
+      "origin": "radar-edits-0232a",
+      "targets": {
+        "20": [
+          4,
+          "validateLink",
+          142664784
+        ]
+      },
+      "relocations": [
+        [
+          20,
+          4,
+          "validateLink"
+        ]
+      ]
+    },
+    "0880e29c": {
+      "text_sha": "dc26ca2449409ae1f7b0805462112ab4c6a0a2873bf37203de403018de98afeb",
+      "bytes": 92,
+      "compiled_sha256": "eebe66affe44b7547ad70bef1b483e50c4de587368af46373c674450ffbdf3c5",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "unit": "radar_edits/radar.cpp",
+      "name": "setLinkWord",
+      "profile": "gp",
+      "origin": "radar-edits-0232a",
+      "targets": {
+        "20": [
+          4,
+          "validateLink",
+          142664784
+        ]
+      },
+      "relocations": [
+        [
+          20,
+          4,
+          "validateLink"
+        ]
+      ]
+    },
+    "08807fb0": {
+      "text_sha": "407d1fc64368dbdb0a4a7a95d401c91197800c2d31117d18e6d64d7556bd0d22",
+      "bytes": 96,
+      "compiled_sha256": "95ae6bfb2ecf5979270dcbb22090a7b55c1915c3e7591ce7124b77736062d5fe",
+      "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+      "unit": "script_actions/script.cpp",
+      "name": "assignAction_08807fb0",
+      "profile": "gp",
+      "origin": "script-actions-0232a",
+      "targets": {
+        "8": [
+          5,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "24": [
+          4,
+          "collectParameters_0886589c",
+          143022236
+        ],
+        "28": [
+          6,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "32": [
+          7,
+          "objectPool_08badef8",
+          146464504
+        ],
+        "36": [
+          4,
+          "resolveHandle_08b65c68",
+          146168936
+        ],
+        "40": [
+          6,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "64": [
+          4,
+          "clearTarget_08ac7c60",
+          145521760
+        ]
+      },
+      "relocations": [
+        [
+          24,
+          4,
+          "collectParameters_0886589c"
+        ],
+        [
+          8,
+          5,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          28,
+          6,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          32,
+          7,
+          "objectPool_08badef8"
+        ],
+        [
+          36,
+          4,
+          "resolveHandle_08b65c68"
+        ],
+        [
+          40,
+          6,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          64,
+          4,
+          "clearTarget_08ac7c60"
+        ]
+      ]
+    },
+    "08808a30": {
+      "text_sha": "fdb9eace9f93e4404f719c7cfe27e97ae7d74b2aa04a323987856c337be2f8df",
+      "bytes": 136,
+      "compiled_sha256": "99a104c3c600a2d2580f64e569d645495ac84a7e3360dc3f861bdf2aaa83777d",
+      "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+      "unit": "script_actions/script.cpp",
+      "name": "assignPeerTask_08808a30",
+      "profile": "gp",
+      "origin": "script-actions-0232a",
+      "targets": {
+        "8": [
+          5,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "16": [
+          6,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "32": [
+          4,
+          "collectParameters_0886589c",
+          143022236
+        ],
+        "40": [
+          7,
+          "objectPool_08badef8",
+          146464504
+        ],
+        "44": [
+          4,
+          "resolveHandle_08b65c68",
+          146168936
+        ],
+        "48": [
+          6,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "52": [
+          7,
+          "objectPool_08badef8",
+          146464504
+        ],
+        "60": [
+          4,
+          "resolveHandle_08b65c68",
+          146168936
+        ],
+        "92": [
+          4,
+          "assignTask_08acd698",
+          145544856
+        ],
+        "104": [
+          4,
+          "applyParam_08ac5410",
+          145511440
+        ]
+      },
+      "relocations": [
+        [
+          8,
+          5,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          16,
+          6,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          32,
+          4,
+          "collectParameters_0886589c"
+        ],
+        [
+          40,
+          7,
+          "objectPool_08badef8"
+        ],
+        [
+          44,
+          4,
+          "resolveHandle_08b65c68"
+        ],
+        [
+          48,
+          6,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          52,
+          7,
+          "objectPool_08badef8"
+        ],
+        [
+          60,
+          4,
+          "resolveHandle_08b65c68"
+        ],
+        [
+          92,
+          4,
+          "assignTask_08acd698"
+        ],
+        [
+          104,
+          4,
+          "applyParam_08ac5410"
+        ]
+      ]
+    },
+    "088867a0": {
+      "text_sha": "f544aa53ba0e3662914dfbbe8fdc6eaec1ca5cf66f7eb68ac0d1c99c73dc52db",
+      "bytes": 64,
+      "compiled_sha256": "2db13de26fbe6ef3d684acd494c843c747e56872c8d386d3d286d059849300c1",
+      "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+      "unit": "script_actions/script.cpp",
+      "name": "dispatchByte_088867a0",
+      "profile": "gp",
+      "origin": "script-actions-0232a",
+      "targets": {
+        "8": [
+          5,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "24": [
+          4,
+          "collectParameters_0886589c",
+          143022236
+        ],
+        "28": [
+          6,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "32": [
+          6,
+          "scriptParameters_08bc7408",
+          146568200
+        ],
+        "36": [
+          4,
+          "func_08991514",
+          144250132
+        ]
+      },
+      "relocations": [
+        [
+          24,
+          4,
+          "collectParameters_0886589c"
+        ],
+        [
+          8,
+          5,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          28,
+          6,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          32,
+          6,
+          "scriptParameters_08bc7408"
+        ],
+        [
+          36,
+          4,
+          "func_08991514"
+        ]
+      ]
+    },
+    "088c9e24": {
+      "text_sha": "19cc38b77ae18eeacfcf60dec0265339d6a20a8294fdfcf0fef035f9a9e7c01c",
+      "bytes": 92,
+      "compiled_sha256": "78969d462d5166a9ef81472e8766425400307a00c4d31bd810a0b4ace6c0cd8c",
+      "source_sha256": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+      "unit": "slot_updates/slots.cpp",
+      "name": "readSlot_088c9e24",
+      "profile": "gp",
+      "origin": "slot-updates-0232a",
+      "targets": {
+        "48": [
+          4,
+          "refreshSlot_088db3c4",
+          143504324
+        ]
+      },
+      "relocations": [
+        [
+          48,
+          4,
+          "refreshSlot_088db3c4"
+        ]
+      ]
+    },
+    "088ca700": {
+      "text_sha": "97d8dbf2fb3b445bac9aa00e94636a11e52658694470926a1ecaee2000c343c6",
+      "bytes": 168,
+      "compiled_sha256": "7a8cc559c23c6579d08dfa2895f9bfe03c9a40a1cf7533384bea4c1cebeb8f87",
+      "source_sha256": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+      "unit": "slot_updates/slots.cpp",
+      "name": "updateSlots_088ca700",
+      "profile": "gp",
+      "origin": "slot-updates-0232a",
+      "targets": {
+        "36": [
+          4,
+          "refreshSlot_088db3c4",
+          143504324
+        ]
+      },
+      "relocations": [
+        [
+          36,
+          4,
+          "refreshSlot_088db3c4"
+        ]
+      ]
+    },
+    "08861c90": {
+      "text_sha": "37fced91964011419f34fc77c29569f61e9afaf94290b1f3b657c479221cd869",
+      "bytes": 96,
+      "compiled_sha256": "4cb1f1b7f23fd5003777f034466d8bc2fefa6caf9209ab62e0a4aff0e8f13886",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "addEntry_08861c90",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "32": [
+          4,
+          "findEntry_08861bfc",
+          143006716
+        ]
+      },
+      "relocations": [
+        [
+          32,
+          4,
+          "findEntry_08861bfc"
+        ]
+      ]
+    },
+    "0889e57c": {
+      "text_sha": "fafc585be2a318caf0129510966a4eb91c49f516c5f550948bf7270bdc7200d8",
+      "bytes": 96,
+      "compiled_sha256": "1665c9276df18348a7eae8fecf5c978a33dee3257a986b3085da3b55a4dd7261",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "checkChildren_0889e57c",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "24": [
+          4,
+          "checkChild_08a1a2ec",
+          144810732
+        ]
+      },
+      "relocations": [
+        [
+          24,
+          4,
+          "checkChild_08a1a2ec"
+        ]
+      ]
+    },
+    "088e4548": {
+      "text_sha": "870526a756057f03ea3daf661157ad0895c3f1417bac76217dd060e6ac55b4a6",
+      "bytes": 84,
+      "compiled_sha256": "ebfca3469e29a52579e884be91319eb2d83904021e5fed10e3c138e8d67497e9",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "checkState_088e4548",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "24": [
+          4,
+          "stateReady_08906de4",
+          143683044
+        ]
+      },
+      "relocations": [
+        [
+          24,
+          4,
+          "stateReady_08906de4"
+        ]
+      ]
+    },
+    "08887e54": {
+      "text_sha": "03f5ac75633efd1262d50c893837ef4d667541fd6534584ae6101a85a7e0a429",
+      "bytes": 68,
+      "compiled_sha256": "13a38052c052103c9b87d6c15a486c1d2eb396859b30e79c42faf5bab9473c56",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "clearGuard_08887e54",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "24": [
+          4,
+          "guardActive_08aabb88",
+          145406856
+        ],
+        "40": [
+          4,
+          "releaseGuard_08aabaf4",
+          145406708
+        ]
+      },
+      "relocations": [
+        [
+          24,
+          4,
+          "guardActive_08aabb88"
+        ],
+        [
+          40,
+          4,
+          "releaseGuard_08aabaf4"
+        ]
+      ]
+    },
+    "0890849c": {
+      "text_sha": "9e2b851d00bdf6158f608d3f68335ee2d76c9ec97aa88526612a13df348e7451",
+      "bytes": 112,
+      "compiled_sha256": "7e075aa9dd913c9fade242f6709e49f05a915c968b99146219c4e6f3412f4506",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "clearItems_0890849c",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "24": [
+          4,
+          "selectItem_08907f9c",
+          143687580
+        ],
+        "48": [
+          4,
+          "releaseItem",
+          144968816
+        ],
+        "84": [
+          4,
+          "setPair_0890816c",
+          143688044
+        ]
+      },
+      "relocations": [
+        [
+          24,
+          4,
+          "selectItem_08907f9c"
+        ],
+        [
+          48,
+          4,
+          "releaseItem"
+        ],
+        [
+          84,
+          4,
+          "setPair_0890816c"
+        ]
+      ]
+    },
+    "0887d108": {
+      "text_sha": "ff7d73ca92650b00494d28095318321c9c41c409dc4c90cc7b86232058a3e385",
+      "bytes": 60,
+      "compiled_sha256": "a63f3d258a9db6ea889a0522766a37492ed0af51511b519f583663990021d017",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "prepareOnce_0887d108",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "40": [
+          4,
+          "prepareFields_0887d228",
+          143118888
+        ]
+      },
+      "relocations": [
+        [
+          40,
+          4,
+          "prepareFields_0887d228"
+        ]
+      ]
+    },
+    "08832f40": {
+      "text_sha": "61586e158ab56c58fc16d53f521a2983b7a2908529157bd51f3124e9ac6d67dc",
+      "bytes": 104,
+      "compiled_sha256": "a4a3c11c05532e2e2334768b966ad36e604f14e7d6c64f8c114830fbe20b82f6",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "resetCondition_08832f40",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "28": [
+          4,
+          "readCondition_08b0d940",
+          145807680
+        ],
+        "64": [
+          4,
+          "writeCondition_08b0d904",
+          145807620
+        ]
+      },
+      "relocations": [
+        [
+          28,
+          4,
+          "readCondition_08b0d940"
+        ],
+        [
+          64,
+          4,
+          "writeCondition_08b0d904"
+        ]
+      ]
+    },
+    "0890562c": {
+      "text_sha": "34adae159f6101e4d033d24829137e879b99b88d82574a0389a45ccf42c6f40f",
+      "bytes": 88,
+      "compiled_sha256": "a4adb4da00100484fd483d5a5c4369fc8341074deffa17be1fc4fd3495b09413",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "resetState_0890562c",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "28": [
+          4,
+          "setState_0890f28c",
+          143717004
+        ]
+      },
+      "relocations": [
+        [
+          28,
+          4,
+          "setState_0890f28c"
+        ]
+      ]
+    },
+    "08904a3c": {
+      "text_sha": "1574ae0217acbb9164e5a7cee4c8edb3f09066ae4595117bc68c292a7101743b",
+      "bytes": 104,
+      "compiled_sha256": "f02c2a945d89bb83415e423697348386c980578d8e9bdadb51f34e8baaa26191",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "unit": "state_calls/state.cpp",
+      "name": "unlinkPair_08904a3c",
+      "profile": "gp",
+      "origin": "state-calls-0232a",
+      "targets": {
+        "20": [
+          4,
+          "next_08b24720",
+          145901344
+        ],
+        "32": [
+          4,
+          "prev_08b246f0",
+          145901296
+        ]
+      },
+      "relocations": [
+        [
+          20,
+          4,
+          "next_08b24720"
+        ],
+        [
+          32,
+          4,
+          "prev_08b246f0"
+        ]
+      ]
+    }
+  },
+  "groups": [
+    "action-selectors-0232a",
+    "radar-edits-0232a",
+    "script-actions-0232a",
+    "slot-updates-0232a",
+    "state-calls-0232a"
+  ],
+  "decisions": {
+    "0880a288": {
+      "abi": "21 direct callers include 088c68b4 supplying a1=18 and comparing v0 to 1. The first slot may carry a receiver, ignored as a PSP word. 089867f8 receives a0=a1&255, a1=255. Its int result survives the 16-byte frame.",
+      "aliasing": "Neither argument is dereferenced. The callee handles its own globals and the wrapper keeps no memory live across dispatch.",
+      "decision": "accept",
+      "layout": "No object layout is assumed. The low byte comes from masking a register, independent of host byte addressing.",
+      "ownership": "Only two scalar values cross the service boundary. The incoming first slot is never forwarded or retained.",
+      "readability": "dispatchLowByte makes the mask evident. The unused x preserves the first argument position without synthetic work.",
+      "reason": "The submitted expression survived import and root renaming. Both gp objects have the single JAL at +0xc to 089867f8. Exact stock slice, both linked bases and normalized objdiff agree.",
+      "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+      "types": "32-bit int preserves the incoming word. Masking by 0xff produces 0 through 255 without a signed-byte conversion. The callee tests both inputs as ints."
+    },
+    "0880a330": {
+      "abi": "Caller 088ca9dc sets a1 from s3 and uses v0. The wrapper ignores a0 and calls 08987958 with the unmodified second word in a0 and 255 in a1, restoring ra in its 16-byte frame.",
+      "aliasing": "No pointer interpretation of the first slot and no load through v. The direct call remains free to observe or change service state.",
+      "decision": "accept",
+      "layout": "All work is word-register movement and a constant. No target data offsets or stack argument block are inferred.",
+      "ownership": "The first word is discarded, the second is passed by value. No reference or lifetime extension is introduced.",
+      "readability": "dispatchDefault captures the fixed second service argument. The direct return distinguishes this wrapper from the byte-masked variant.",
+      "reason": "Original full-width forwarding remains intact. Both gp trials have a single +0xc call relocation to 08987958 and agree with the reference at both bases and under objdiff.",
+      "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+      "types": "A signed 32-bit value is consistent with the callee's slti test and full-word comparisons. The int return keeps the whole result before the caller masks it."
+    },
+    "0880a390": {
+      "abi": "Callers 088ca9c4 and 088db4a0 target this entry. At 088ca9c4 a1=7 and a2=s3. On success 08987958 receives a0=a2, a1=selector, returning v0. Rejection produces zero locally.",
+      "aliasing": "No memory operands arise from the three input words. The branch encloses the only external service, so rejection cannot observe the callee's globals.",
+      "decision": "accept",
+      "layout": "Selector extraction uses the logical low eight bits. The third word arrives in a2. There is no receiver or array layout to assume.",
+      "ownership": "The unused first slot is untouched, x is forwarded by value only on acceptance and the returned word carries no assumed ownership.",
+      "readability": "The named unused slot preserves calling position. The compact range check and explicit zero fallback make both branches reviewable.",
+      "reason": "The submitted shared prototype is deduplicated without changing the branch. Both gp trials bind the sole +0x18 JAL to 08987958. The entire conditional slice agrees at both bases and in objdiff.",
+      "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+      "types": "v & 255 always yields a nonnegative int before comparison with 8. x and the success result retain all 32 bits, including high bits."
+    },
+    "0880e1d8": {
+      "abi": "08823bb4 supplies the radar pointer from gp+0x16dc, packed a1 and a2=1. The unsigned byte is masked into s1 while validateLink at 0880e450 receives a0/a1. No caller result is required.",
+      "aliasing": "The signed byte load and store target the same flags member after validation. The function caches the input bit, never a pre-call flags value.",
+      "decision": "accept",
+      "layout": "The unified view starts 75 links at 624. A 48-byte stride and flags offset 32 give 0x290+48*i. The validator uses generation at 0x29a+48*i and returns -1 or the bounded slot under the handle contract.",
+      "ownership": "The live aligned radar is borrowed for the edit. The caller must supply -1 or a low half below 75 because validation does not bound the index. Rejection leaves flags untouched.",
+      "readability": "Flag8 names the mask. Clearing just bit 3 and replacing it with the low bit of v is explicit, including the zero case.",
+      "reason": "The submitted member edit and byte parameter survive consolidation. Both gp trials bind the sole +0x14 call to 0880e450, match stock and both links, and score exact in objdiff.",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "types": "Unsigned Byte agrees with andi 255. Signed flags promote before masking. The shifted operand is 0 or 1, and retaining bit 7 keeps the final signed-byte value representable."
+    },
+    "0880e240": {
+      "abi": "16 direct calls include 08823bd8 loading a1 from the handle and a2=15. The full third word is retained across the two-argument validator at 0880e450. Void matches use by the caller.",
+      "aliasing": "The only write is an sb to the marker after validation. No wider read or store aliases alpha or the adjacent generation halfword.",
+      "decision": "accept",
+      "layout": "Marker at link+41 plus the common 0x270 start gives 0x299+48*i. The generation begins at +42. The expanded trailing radar fields do not affect that offset.",
+      "ownership": "A live slot remains owned by the radar. The packed low half must select 0..74 unless the packed word is -1. A stale generation yields no marker write.",
+      "readability": "The explicit -1 guard separates failed validation from the single named marker assignment. The body is unchanged from the submission.",
+      "reason": "The service and narrow store sequence match both repeated gp trials. The one JAL at +0x14 resolves to 0880e450. Reference, dual-base slices and normalized objdiff all agree.",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "types": "v is a 32-bit int. Narrowing to signed char is target-defined outside its signed range. The pinned SNC emits low-byte sb, exactly as observed, without relying on signed arithmetic overflow."
+    },
+    "0880e29c": {
+      "abi": "08a78bdc loads the full third word from 4(s0) and replaces v0 after the call. The edit passes self and the packed value to 0880e450, preserving a2 in s0 across validation.",
+      "aliasing": "The int store uses the first declared link member, with no reinterpretation of the adjacent kind, handle or generation fields. Validation precedes that store.",
+      "decision": "accept",
+      "layout": "The word begins at 0x270+48*i. Both the start and stride are multiples of four, satisfying sw alignment for a properly aligned radar.",
+      "ownership": "The operation replaces a scalar on borrowed storage. It assumes a sentinel or low half within the 75-slot array. No slot is acquired or released and a rejected handle causes no write.",
+      "readability": "word0 accurately describes the observed field without assigning undocumented meaning. The guard exposes exactly when the assignment occurs.",
+      "reason": "The unchanged submitted word assignment yields one +0x14 relocation to 0880e450 and one aligned sw on success. Both gp trials match all bytes, linked slices at both bases and objdiff.",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "types": "The int member and int value carry the same 32-bit word. There is no narrowing, pointer construction, shift or value arithmetic."
+    },
+    "0880e2f8": {
+      "abi": "08a78c40 passes a full lw into a2. The caller sets its own v0 afterward. self and packed go to 0880e450, with the original a2 saved for a full-word comparison to 1.",
+      "aliasing": "Both branches read and modify the same signed flags byte after the validator returns. One branch clears bit 1 and returns, preventing the set branch from undoing it.",
+      "decision": "accept",
+      "layout": "The two paths use identical lb and sb positions at self+0x290+48*i. The common flags member is at +32 in the same 48-byte link as the generation at +42.",
+      "ownership": "Only a validated borrowed entry is edited. The -1 sentinel and generation failure are no-ops. The caller must keep nonsentinel low indices below 75.",
+      "readability": "The explicit equality check accurately records the inverted behavior. It makes the distinction between 1 and a nonzero value such as 257 visible.",
+      "reason": "The original branch and return structure remains intact. Both gp trials preserve the +0x14 JAL to 0880e450, exact full-word comparison and both byte updates. Both linked bases and objdiff pass.",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "types": "A 32-bit int is essential for the equality test. Promoted signed flags retain their sign bit when only bit 1 changes, so both results fit signed char."
+    },
+    "0880e374": {
+      "abi": "13 direct calls include 08823bfc with a2=3. The 16-byte frame preserves the radar and full input across validateLink(self, packed) at 0880e450. No return value is consumed.",
+      "aliasing": "The override byte is read after the service even on validation failure. On success alpha alone is stored. Override, marker and generation occupy disjoint bytes.",
+      "decision": "accept",
+      "layout": "The combined Radar declaration resolves the prior competing definitions. Links end at 4224, padding reaches byte 6851 (0x1ac3), and alpha is at 624+48*i+40 (0x298+48*i).",
+      "ownership": "A readable live radar through byte 6851 is required even with packed=-1. Other low halves must be below 75. The edit borrows the object and skips the store on stale or sentinel handles.",
+      "readability": "The named override is checked between validation and the -1 guard, faithfully keeping the unusual read order. The larger shared type is isolated in clean_radar_edits.",
+      "reason": "The merged type matches this submission's long view and resolves the earlier layout hold. Both gp objects retain the sole +0x14 call to 0880e450 and post-call lbu. Linked slices and objdiff are exact.",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "types": "An unsigned byte tests any nonzero override. Assigning the int to unsigned alpha keeps the low eight bits by defined conversion, or stores exactly 1 under override."
+    },
+    "0880e3dc": {
+      "abi": "08a792f0 supplies a2 from a word load. The caller replaces v0 afterward. The callee preserves the input as a full word across the a0/a1 validator call at 0880e450.",
+      "aliasing": "The post-validation read and write are to a single flags byte. No old flag bits are cached across the call and no neighboring fields are overwritten.",
+      "decision": "accept",
+      "layout": "Link base 0x270 plus signed flags at +0x20 gives 0x290. The stock shift/add index multiplies by 48. The result is within the common 75-link array for accepted handles.",
+      "ownership": "The radar is borrowed and never retained. The validator returns -1 for sentinel or generation mismatch. Other low halves must be less than 75 before calling it.",
+      "readability": "The E0 mask and low-three-bit extraction clearly separate preserved bits 0..4 and replaced bits 5..7. The guard retains the original early return.",
+      "reason": "The submitted byte-cast and mask expression survives merging. Both gp trials show the exact +0x14 service relocation, shift and sb, matching stock, both link bases and normalized objdiff.",
+      "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+      "types": "Byte conversion followed by &7 bounds the left shift to 0..224. Assignment to signed char may narrow outside its signed range. Both pinned SNC trials implement the target low-byte result."
+    },
+    "08807fb0": {
+      "abi": "Single ScriptThread pointer in a0, int status 0 in v0. The collector takes thread, cursor, count 1 and parameter base. The resolver returns an actor pointer and 08ac7c60 consumes it in a0.",
+      "aliasing": "Thread, pool, global parameters and actor represent live typed objects. The collector can replace the parameter value. The actor is read and written in its unsigned word view with a reload boundary at the clear call.",
+      "decision": "accept",
+      "layout": "The cursor is at offset 16, slot 0 starts at 08bc7408 and pool pointer 08badef8 is GP-relative. The flag at +460 is changed before clearTarget. The word at +640 is zeroed afterward.",
+      "ownership": "A successful first handle resolution and an actor remaining live through clearTarget are required. The root borrows the actor and does not own it. An invalid first handle is outside this contract.",
+      "readability": "The code keeps parameter collection, resolution, flag update, callback and final clear as separate statements. The shared declarations match the existing handler family.",
+      "reason": "Checked 96 bytes, seven ordered relocations, 08ac7c60 use of the actor and the same pre-call flag operation at 08819248. Original and merged source bodies agree. Both emitted objects, objdiff and links at both bases passed.",
+      "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+      "types": "The ScriptThread layout, unsigned actor word type, opaque ObjectPool and 32 signed parameter words match clones03/script_gp.cpp. The unsigned mask clears only bit 8."
+    },
+    "08808a30": {
+      "abi": "The collector receives count 3. Two separate calls to 08b65c68 pass the pool and signed handles. The task receives actor, integer 15 and the second result in a0,a1,a2. The parameter helper receives actor and a signed word. Status is 0.",
+      "aliasing": "The parameter buffer can change across calls. The second pool and handle are loaded after the first resolution, and slot 2 is loaded after assignment. No restrict assumptions separate actor and target.",
+      "decision": "accept",
+      "layout": "The cursor is the fifth thread word, parameters are at 08bc7408, +4 and +8. The only root actor write is to byte offset 460. 08ac5410 stores the supplied parameter in its own downstream path.",
+      "ownership": "The actor must remain valid through both services. The target is passed through without dereference in the root. 08acd698 tests the peer for null. No deallocation or retained ownership is asserted here.",
+      "readability": "The two resolutions have separate variables and the third parameter is visibly consumed at the end. Consolidating the declarations preserved the order and types in the submitted body.",
+      "reason": "Confirmed all 136 bytes and all 10 relocation sites in both trials, with two real links and exact objdiff. The disassembly at 08808a30 confirms reloads of pool, handle and final parameter in this order.",
+      "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+      "types": "ObjectPool is opaque. U is unsigned int and both resolved values are U pointers as in the retained task handler prototype. Applying ~256u to actor word 115 preserves the rest of the 32-bit value."
+    },
+    "088867a0": {
+      "abi": "One ScriptThread pointer enters the handler. 0886589c receives the cursor address, count 1 and shared parameter pointer. The single integer argument passed to 08991514 is narrowed to the low byte. Status is 0.",
+      "aliasing": "The collector receives the actual cursor subobject and separate parameter storage. Reading slot 0 only after collection allows its prior contents to be replaced.",
+      "decision": "accept",
+      "layout": "Cursor offset 16 agrees with the existing script thread. The parameter base uses the high and low fields for 08bc7408. Only the first collected word is consumed.",
+      "ownership": "The current thread and global parameter array must remain valid. The dispatch helper receives a scalar and the wrapper neither retains nor releases the input pointer.",
+      "readability": "The renamed dispatchByte entry describes the narrowing done here and retains the original statement order. The shared declarations are ordinary C linkage without code-generation shortcuts.",
+      "reason": "Compared the renamed body to the original handler, the collector ABI and callee 08991514. Both 64-byte trial objects preserve the five relocation sites. Rechecked the actual linked results and normalized objdiff.",
+      "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+      "types": "The shared U and int types preserve the 32-bit thread and parameter representation. The signed parameter is masked with 255 before forwarding. The downstream function masks a0 and checks it against 16."
+    },
+    "088c9e24": {
+      "abi": "The call at 08a065f8 passes a receiver and an index narrowed to eight bits. 088db3c4 uses the same a0 and masked a1. The wrapper returns the unsigned slot byte or 1 in v0.",
+      "aliasing": "Character storage permits a byte view. The service receives the same base as the subsequent load, so its slot change must be visible and the old value cannot be cached.",
+      "decision": "accept",
+      "layout": "The enable byte is at 0. Only indices 0 through 4 reach offsets 26268 through 26272. The service reads additional owner state and is treated as an external boundary.",
+      "ownership": "The caller owns a valid slot object for the entire call. Neither this wrapper nor its service argument transfers ownership. An enabled valid index needs a receiver suitable for refresh.",
+      "readability": "Names identify the read and service separately. The short circuit and the common fallback express both exit paths without manipulating generated output.",
+      "reason": "Verified the renamed source against the PR source at selection index 99, the single relocation at byte 48, both 92-byte trial bodies, both link bases and objdiff. The service precedes the success load and invalid indices bypass it.",
+      "source_sha256": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+      "types": "The unsigned char index is promoted safely for the bound and offset. A byte result above 127 becomes a positive int, as required by the original load."
+    },
+    "088ca700": {
+      "abi": "The call from 089b760c passes self in a0 and uses no result. One static call to 088db3c4 inside the loop passes self and the current zero-extended byte index.",
+      "aliasing": "All accesses use a single unsigned char view. Calls may change the flags or output byte. The source reads them after the loop and does not hoist the reads.",
+      "decision": "accept",
+      "layout": "Entry byte 0 gates the whole operation. Byte 26309 short-circuits the read of 26310. Offset 26319 receives 64 on override, otherwise the increment and possible 127 cap only below 127.",
+      "ownership": "A live writable backing object covers at least bytes 0 through 26319 and any further state used by the real service. The loop borrows it for five sequential calls, with no release.",
+      "readability": "The loop, override and two-step limit are visible in source. The helper is shared with the single-slot reader, and address-qualified names disambiguate both operations.",
+      "reason": "Checked the original body at 088ca700 and both 168-byte objects against their PR source, dual links and objdiff. Inputs 123 through 126 cause a transient byte above 127 before the final correction.",
+      "source_sha256": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+      "types": "The counter stops at 5. Arithmetic on the unsigned byte is promoted to int and its largest incremented value is 131. The subsequent clamp is safe and preserves the two distinct stores."
+    },
+    "08832f40": {
+      "abi": "08ae8650 supplies the receiver in a0 and discards the result. Both boundaries receive the derived pointer and index 1. The conditional setter receives 2 in a2.",
+      "aliasing": "The byte-addressed subrecord lies inside the owner. Its selected condition byte at +0x3bb is disjoint from the final aligned float field.",
+      "decision": "accept",
+      "layout": "Receiver+944 is the service base. Both 08b0d940 and 08b0d904 use that base plus 10 plus the index. The final store is at +1032.",
+      "ownership": "The receiver is borrowed and writable. Neither service receives ownership. Resetting the float must occur even when the condition is already set.",
+      "readability": "The separate read and write names describe the conditional transition. The fixed prefix and float member avoid inventing a layout for the rest of the owner.",
+      "reason": "Both gp objects retain the two calls and the 104-byte body. Only values 0 and 1 select the update before the unconditional float write.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "The signed int test preserves the negative guard and excludes 2 and above. The real reader zero-extends its byte. The suffix is a single-precision -2.0f."
+    },
+    "08861c90": {
+      "abi": "08a118a0 and 08a11fac provide four arguments. The helper receives the container and the fourth argument. Its nullable v0 selects the write path. Callers overwrite any incidental return.",
+      "aliasing": "The returned slot may alias the container entries. The entry writes stay below the count, which is loaded after the lookup and slot updates.",
+      "decision": "accept",
+      "layout": "Aligned Entry has stride 8 with the flag at +4. The 50-slot scan in 08861bfc independently establishes count at +400 and a null result if no flag is clear.",
+      "ownership": "The container owns the reusable entry. A failed search leaves the wrapper with no writes. No allocated storage changes hands.",
+      "readability": "Entry and Container expose the bounded array and nullable lookup. Field writes and count increment are easy to distinguish from the search.",
+      "reason": "Both 96-byte emissions agree with the original call and ordered handle, flag and count stores, including the skip branch for a full table.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "A signed 32-bit handle and an unsigned byte flag occupy different fields. Byte conversion applies to the count increment. The helper currently ignores the forwarded fourth argument."
+    },
+    "0887d108": {
+      "abi": "0887d43c supplies a0. The wrapper passes three receiver-relative addresses to 0887d228 in a0, a1 and a2, then returns without consuming a result.",
+      "aliasing": "All three pointers intentionally reference one receiver. The destination starts at +304, while source data starts at +16 and +64. None aliases the flags at +384.",
+      "decision": "accept",
+      "layout": "Use a 16-byte-aligned live receiver. The actual helper uses vector loads and stores, including its destination at +304+16. The reviewed prefix spans its +72 word as well.",
+      "ownership": "The helper borrows three interior pointers. The caller retains the allocation. A second invocation with the bit already set makes no call or store.",
+      "readability": "prepareOnce and prepareFields express the one-time setup without assembler barriers. The local flags snapshot makes the pre-call write explicit.",
+      "reason": "The paired 60-byte originals and linked slices agree. The check, bit write and three address arguments occur in that order, so the helper sees the new flag.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "Unsigned bit 1 in the 32-bit flags word is set with OR. Removing the submitted zero-length suffix does not move that field or any accessed bytes."
+    },
+    "08887e54": {
+      "abi": "089b6e14 provides an address in a0. The zero-argument guard returns a Boolean word, and the optional release call receives an explicit zero argument.",
+      "aliasing": "Byte access keeps neighboring bytes intact. The query has no receiver parameter. Clearing occurs after both service decisions, never via a broad word store.",
+      "decision": "accept",
+      "layout": "The only local field is byte +0 at the caller-provided base. State modified internally by 08aabaf4 belongs to that service.",
+      "ownership": "Borrowed guard storage remains valid through release. A zero guard bypasses both services. An active guard is cleared even if the query fails.",
+      "readability": "The provisional guard names capture the nested decision and distinguish the external release from clearing the local byte.",
+      "reason": "The 68-byte trial preserves both original service targets, the zero bypass and the unconditional clear on the active path.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "An unsigned byte tests the entire first lane, including the high bit. The query result from 08aabb88 is either zero or one. Clearing stores one zero byte."
+    },
+    "0889e57c": {
+      "abi": "0898b354 loads the owner in a0. Exactly one child pointer is passed to 08a1a2ec, and the wrapper normalizes its word result in v0.",
+      "aliasing": "The sole child pointer is read before calling. The service can update the child without an additional parent-pointer load or a second iteration.",
+      "decision": "accept",
+      "layout": "The first child occupies offset +8. The original loop compares against one, so the single-element array is sufficient and never indexed beyond zero.",
+      "ownership": "Require a live owner and nonnull child, because the real boundary reads byte zero immediately. The service manages its own child effects while this wrapper only observes status.",
+      "readability": "checkChildren retains the explicit one-iteration bound, making the array extent and early failure legible even with provisional owner fields.",
+      "reason": "The 96-byte paired trial and linked code confirm one service call followed by zero on failure and one after a successful iteration.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "The two prefix words are 32-bit unsigned. The result is int zero or one, even if a service supplies a noncanonical nonzero byte."
+    },
+    "088e4548": {
+      "abi": "088e5190 passes one receiver and branches on v0. 08906de4 reads only that receiver and returns 0 or 1. This one-argument alias has the same register contract as the accepted predicate.",
+      "aliasing": "The first field is sampled before calling, even when it is nonzero. The later +2228 field is read only after a false predicate, preserving the original observation order.",
+      "decision": "accept",
+      "layout": "The prefix reaches +2120 and the next 104 bytes after that word bring the state to +2228. The predicate also requires its internal aligned fields in the backed prefix.",
+      "ownership": "The owner stays live through the check. The wrapper takes no ownership and makes no field changes. The helper is an observation boundary.",
+      "readability": "The named result preserves the initial zero comparison separately from the fallback test for 0x37. The typed layout avoids integer-to-pointer conversion.",
+      "reason": "The 84-byte body preserves the original one-argument predicate and returns true only for an initially clear word plus either readiness or the exceptional state.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "Both outer fields are 32-bit words. Their equality tests are independent of sign. The helper Boolean fits the signed int result used here."
+    },
+    "08904a3c": {
+      "abi": "0890486c supplies context and node in a0 and a1. Only the node is forwarded to each lookup, with nullable neighbor addresses returned through v0.",
+      "aliasing": "Resolve both neighbors before any mutation. A shared neighbor is safe because the two writes target different halfwords. Read each source link in order, then clear the source pair.",
+      "decision": "accept",
+      "layout": "08b24720 resolves the link at +2 and 08b246f0 resolves +0. The current node and live returned nodes each require two halfword-aligned links at offsets zero and two.",
+      "ownership": "This only detaches a node. It neither owns nor frees its neighbors. The caller invokes 089048d4 separately after the unlink operation.",
+      "readability": "The lookup order and explicit null guards retain the distinction between the forward and backward neighbors. The two final stores clearly invalidate the source links.",
+      "reason": "Both 104-byte trials resolve the two lookup destinations in order, preserve the independent null branches and reproduce the final two sentinel stores.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "Both links are unsigned 16-bit fields. The sentinel 0xffff occupies exactly a halfword. Byte offset arithmetic selects the second halfword without signed index conversion."
+    },
+    "0890562c": {
+      "abi": "08905684 and 08905744 supply owner and entry in a0 and a1. The service takes the entry as its receiver and the integer 1 as its second argument.",
+      "aliasing": "The entry flag field is read after the service, preserving any changes that it makes. The byte offsets address live aligned unsigned and float fields, with separate owner and entry storage.",
+      "decision": "accept",
+      "layout": "The entry contains the flags at +472. The owner contains the float at +36. The receiver order agrees with both observed callers.",
+      "ownership": "The wrapper borrows both objects. The service may alter entry state, and both objects remain valid until the final owner write.",
+      "readability": "resetState exposes the service call, masked field replacement and sentinel assignment. No claim is made about unrelated entry fields.",
+      "reason": "Both 88-byte builds preserve the call before the flag load, change only bits 8..10 to 0x500 and write the negative float after the entry change.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "The flags use unsigned 32-bit masking. The reset value is exactly representable as a 32-bit float with bits 0xc47a0000."
+    },
+    "0890849c": {
+      "abi": "0884c9c8 and 088f79bc pass the actor in a0. The initial service receives -1, each release takes an Item pointer, and the final dispatch supplies kind 0 explicitly in a1.",
+      "aliasing": "The byte walk locates live Item subobjects, not arbitrary cast integer addresses. Each 28-byte record is distinct, aligned and within the backing inventory.",
+      "decision": "accept",
+      "layout": "item_stream/items.cpp places 13 items at +0x574 with a verified stride of 28. Only the first ten addresses, +0x574 through +0x670, are visited. The actor must also cover the external service fields.",
+      "ownership": "The owner remains allocated throughout all calls. releaseItem may release resources and reset fields in place. The outer loop never frees the actor or transfers the trailing three slots.",
+      "readability": "The explicit typed release and count of ten separate the item loop from the two actor operations. A distinct two-argument setPair call avoids the submitted incompatible one-argument wrapper.",
+      "reason": "The paired 112-byte output retains three call sites, the ordered ten-slot loop and the final explicit zero, with releaseItem bound to 08a40c70.",
+      "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+      "types": "The short loop counter ranges from 0 to 10 and all byte offsets fit a signed int. The clean_items::Item forward declaration matches the actual releaseItem definition."
+    }
+  },
+  "staged": {
+    "action_selectors/selectors.cpp": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+    "action_selectors/unit.json": "014a7266d521138de538ba68e1278ced7d1bed381b9f25ed60d7f8798402f444",
+    "radar_edits/radar.cpp": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+    "radar_edits/unit.json": "3a3f0ab210ea1919d77868066cf28fbf448e411b179530db9ec2f90633f0346e",
+    "script_actions/script.cpp": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+    "script_actions/unit.json": "ca39dcccef4c454824735a1e26491ad9d9593df38c1f265ed86a2fb526a0e11e",
+    "slot_updates/slots.cpp": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+    "slot_updates/unit.json": "822b14eb363424818257900b6d6ee4c87b6d700efea8c5bf3c976f97871be5f6",
+    "state_calls/state.cpp": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "state_calls/unit.json": "02ba1ed028befe3329d67c7aa506f4b8e3dfbc3646fe692fa071b21b1b6b941b"
+  },
+  "evidence": {
+    "action-selectors-0232a/trial-01/inputs.json": "df942765fff676b45e3b4f896214cf17bfbc20a9142e263f69ad7b7351a2e77f",
+    "action-selectors-0232a/proof.json": "00ea381d43de0ae7db27c8c8a09bb2991ab124708a66b51345aaafea856d5506",
+    "action-selectors-0232a-review/decisions.json": "3d2533f28574a8b138e91d43649a6bdb1f97c12d2dd293abfc3485b16c520f6f",
+    "radar-edits-0232a/trial-01/inputs.json": "cfe40e44f84ae19e838dadda2b352e445f35f7d67147b5e90e834a478e0458bd",
+    "radar-edits-0232a/proof.json": "147f71dae624cfd181cfba6f753b91d7934a2a87e6a5f39f67282ad9425f64ef",
+    "radar-edits-0232a-review/decisions.json": "f93853e69365be09227292e636ac3cc20ca71c3c4a1885e86e1a3d8607a1d9a6",
+    "script-actions-0232a/trial-01/inputs.json": "9baaa3166f84995088a43a56b921f154359dbcbda74dafcb4c2b23a58f99b7ac",
+    "script-actions-0232a/proof.json": "ecb13fe22aafb2dd117348440274cfa11c02bd07084323016f7e02d004be82d9",
+    "script-actions-0232a-review/decisions.json": "e7024ddf9b32764976931e0266ed3a89f292f8657434277eb7d7dd0f4b8545ca",
+    "slot-updates-0232a/trial-01/inputs.json": "34ddbba7fc5af4eda7212a71121e385acfb05caa1a27fd3822a7d2d12e6cdd2b",
+    "slot-updates-0232a/proof.json": "cf6b1dec4e9ee6ae109f56fa800098138fdac97410333ac91f59c2db3dbb4185",
+    "slot-updates-0232a-review/decisions.json": "ea94b3c10abb73b6c6ca392814349138ceb6b53541a7601d2231bf1d129bde9e",
+    "state-calls-0232a/trial-01/inputs.json": "4004e45a974dd95b7b172826fbdd42eccd8cda4ac547a6519cef8eae76fd65b2",
+    "state-calls-0232a/proof.json": "f4afca300239fdd06fb8a7baf5834a3450c3d0f61cd0e509b8f7085aedae8d5f",
+    "state-calls-0232a-review/decisions.json": "d2678f71699048d1e3bc7a6f2bdde534382679c96465bc1a09c95685fcd02623"
+  },
+  "channel": "local-families"
+}

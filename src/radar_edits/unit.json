@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "setLinkAlpha": "0880e374",
+    "setLinkFlag2": "0880e2f8",
+    "setLinkFlag8": "0880e1d8",
+    "setLinkFlagE0": "0880e3dc",
+    "setLinkMarker": "0880e240",
+    "setLinkWord": "0880e29c"
+  },
+  "imports": {
+    "validateLink": "0880e450"
+  },
+  "profiles": {
+    "radar.cpp": "gp"
+  },
+  "symbolic_review": []
+}

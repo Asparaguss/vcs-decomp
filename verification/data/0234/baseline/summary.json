@@ -1,0 +1,404 @@
+{
+  "complete_game": false,
+  "coverage": {
+    "all": {
+      "distinct_mapped_bytes": 3550820,
+      "exact_entries": 3228,
+      "m1_bytes": 470932,
+      "m2_bytes": 202132,
+      "mapped_entries": 10278,
+      "matched_bytes": 479276,
+      "physical_bytes": 3602092,
+      "raw_object_bytes": 47764,
+      "requires_binding_bytes": 431512,
+      "symbolic_entries": 1157,
+      "unmatched_bytes": 3122816
+    },
+    "game": {
+      "distinct_mapped_bytes": 110932,
+      "exact_entries": 148,
+      "m1_bytes": 32092,
+      "m2_bytes": 31152,
+      "mapped_entries": 284,
+      "matched_bytes": 32092,
+      "physical_bytes": 110992,
+      "raw_object_bytes": 1324,
+      "requires_binding_bytes": 30768,
+      "symbolic_entries": 139,
+      "unmatched_bytes": 78900
+    },
+    "library": {
+      "distinct_mapped_bytes": 1936,
+      "exact_entries": 0,
+      "m1_bytes": 0,
+      "m2_bytes": 0,
+      "mapped_entries": 242,
+      "matched_bytes": 0,
+      "physical_bytes": 1936,
+      "raw_object_bytes": 0,
+      "requires_binding_bytes": 0,
+      "symbolic_entries": 0,
+      "unmatched_bytes": 1936
+    },
+    "support": {
+      "distinct_mapped_bytes": 21936,
+      "exact_entries": 88,
+      "m1_bytes": 10276,
+      "m2_bytes": 10168,
+      "mapped_entries": 117,
+      "matched_bytes": 10300,
+      "physical_bytes": 21960,
+      "raw_object_bytes": 1728,
+      "requires_binding_bytes": 8572,
+      "symbolic_entries": 82,
+      "unmatched_bytes": 11660
+    },
+    "unknown": {
+      "distinct_mapped_bytes": 3416016,
+      "exact_entries": 2992,
+      "m1_bytes": 428564,
+      "m2_bytes": 160812,
+      "mapped_entries": 9635,
+      "matched_bytes": 436884,
+      "physical_bytes": 3451368,
+      "raw_object_bytes": 44712,
+      "requires_binding_bytes": 392172,
+      "symbolic_entries": 936,
+      "unmatched_bytes": 3014484
+    }
+  },
+  "denominator_version": 1,
+  "emulator": false,
+  "full_image_rebuilt": false,
+  "generated_switch_bytes": 19680,
+  "generated_switch_tables": 124,
+  "links": [
+    {
+      "base": "08804000",
+      "complete_image": false,
+      "elf_sha256": "983c0aba9078a389013b29e5b57382befa5f5c05c4d72d2a3bb047ee8ebce467",
+      "functions": 3228,
+      "input_sha256": "ef4f7f0232f94069809e7e27cec9dad1cfd634e2fc90d3f2d4eb3937c59c540f",
+      "linker_command": [
+        "zig",
+        "ld.lld",
+        "-m",
+        "elf32ltsmip",
+        "-T",
+        "slice.ld",
+        "-e",
+        "0",
+        "--no-relax",
+        "-o",
+        "slice.elf",
+        "slice.o",
+        "cases.o"
+      ],
+      "table_object": "0c08b7a71b70f3a391f852d769ab04b5bb06b81828cacaa629fe3dffc865a47a",
+      "table_payload": "cf83cde3768702f60ba45a8d5efda760652836d1543bf92955cd826a7e8417a5",
+      "table_words": 4920,
+      "text_sha256": "76a36e792cd0a358edd1dc4214ad3bfb5d754f02a0472be9ee2115950726e22d",
+      "unmapped_fill": "a5",
+      "used_original_fallback": false,
+      "words_compared": 119819
+    },
+    {
+      "base": "0880c000",
+      "complete_image": false,
+      "elf_sha256": "cf6a63437e1602e9f0b50ef5322dee00108016a42f46a996fafac0bd40aade7a",
+      "functions": 3228,
+      "input_sha256": "ef4f7f0232f94069809e7e27cec9dad1cfd634e2fc90d3f2d4eb3937c59c540f",
+      "linker_command": [
+        "zig",
+        "ld.lld",
+        "-m",
+        "elf32ltsmip",
+        "-T",
+        "slice.ld",
+        "-e",
+        "0",
+        "--no-relax",
+        "-o",
+        "slice.elf",
+        "slice.o",
+        "cases.o"
+      ],
+      "table_object": "0c08b7a71b70f3a391f852d769ab04b5bb06b81828cacaa629fe3dffc865a47a",
+      "table_payload": "ff67dc647a798a714e28dd58ded9e0c44027aa3444ca0153c903aa1d6484fec0",
+      "table_words": 4920,
+      "text_sha256": "0f44706111381c0dcad532f51231d5f6a350c52df22cb52f3966ca64ece59359",
+      "unmapped_fill": "a5",
+      "used_original_fallback": false,
+      "words_compared": 119819
+    }
+  ],
+  "normalized": {
+    "command": [
+      "objdiff-cli",
+      "diff",
+      "-1",
+      "target.o",
+      "-2",
+      "compiled.o",
+      "--format",
+      "json",
+      "-o",
+      "diff.json"
+    ],
+    "diagnostic": true,
+    "functions": 3228,
+    "normalized_exact": 3228,
+    "output_sha256": "758e109c4121b82ba3fdf4eb5341a56a00549350d813f6974f5fbb9a01b83905"
+  },
+  "provisional_compilation_units": true,
+  "retained_data_bytes": 0,
+  "retained_instruction_bytes": 0,
+  "section_counts": {
+    ".sceStub.text.InterruptManager": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.IoFileMgrForUser": {
+      "bytes": 152,
+      "catalogued": 128,
+      "entries": 19,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 24,
+      "unmatched": 152
+    },
+    ".sceStub.text.Kernel_Library": {
+      "bytes": 16,
+      "catalogued": 16,
+      "entries": 2,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 16
+    },
+    ".sceStub.text.LoadExecForUser": {
+      "bytes": 16,
+      "catalogued": 16,
+      "entries": 2,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 16
+    },
+    ".sceStub.text.ModuleMgrForUser": {
+      "bytes": 56,
+      "catalogued": 56,
+      "entries": 7,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 56
+    },
+    ".sceStub.text.StdioForUser": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.SysMemUserForUser": {
+      "bytes": 56,
+      "catalogued": 56,
+      "entries": 7,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 56
+    },
+    ".sceStub.text.ThreadManForUser": {
+      "bytes": 312,
+      "catalogued": 304,
+      "entries": 39,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 8,
+      "unmatched": 312
+    },
+    ".sceStub.text.UtilsForUser": {
+      "bytes": 48,
+      "catalogued": 24,
+      "entries": 6,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 24,
+      "unmatched": 48
+    },
+    ".sceStub.text.sceAtrac3plus": {
+      "bytes": 104,
+      "catalogued": 96,
+      "entries": 13,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 8,
+      "unmatched": 104
+    },
+    ".sceStub.text.sceAudio": {
+      "bytes": 88,
+      "catalogued": 56,
+      "entries": 11,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 32,
+      "unmatched": 88
+    },
+    ".sceStub.text.sceCtrl": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.sceDisplay": {
+      "bytes": 48,
+      "catalogued": 32,
+      "entries": 6,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 16,
+      "unmatched": 48
+    },
+    ".sceStub.text.sceGe_user": {
+      "bytes": 48,
+      "catalogued": 48,
+      "entries": 6,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 48
+    },
+    ".sceStub.text.sceMpeg": {
+      "bytes": 192,
+      "catalogued": 192,
+      "entries": 24,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 192
+    },
+    ".sceStub.text.sceNet": {
+      "bytes": 32,
+      "catalogued": 32,
+      "entries": 4,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 32
+    },
+    ".sceStub.text.sceNetAdhoc": {
+      "bytes": 112,
+      "catalogued": 112,
+      "entries": 14,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 112
+    },
+    ".sceStub.text.sceNetAdhocMatching": {
+      "bytes": 72,
+      "catalogued": 72,
+      "entries": 9,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 72
+    },
+    ".sceStub.text.sceNetAdhocctl": {
+      "bytes": 80,
+      "catalogued": 80,
+      "entries": 10,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 80
+    },
+    ".sceStub.text.scePower": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.sceRtc": {
+      "bytes": 24,
+      "catalogued": 16,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 8,
+      "unmatched": 24
+    },
+    ".sceStub.text.sceSasCore": {
+      "bytes": 168,
+      "catalogued": 104,
+      "entries": 21,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 64,
+      "unmatched": 168
+    },
+    ".sceStub.text.sceSuspendForUser": {
+      "bytes": 40,
+      "catalogued": 40,
+      "entries": 5,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 40
+    },
+    ".sceStub.text.sceUmdUser": {
+      "bytes": 64,
+      "catalogued": 64,
+      "entries": 8,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 64
+    },
+    ".sceStub.text.sceUtility": {
+      "bytes": 104,
+      "catalogued": 104,
+      "entries": 13,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 104
+    },
+    ".sceStub.text.sceWlanDrv": {
+      "bytes": 8,
+      "catalogued": 8,
+      "entries": 1,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 8
+    },
+    ".text": {
+      "bytes": 3600156,
+      "catalogued": 3584320,
+      "entries": 10036,
+      "matched": 479276,
+      "unassigned": 15836,
+      "uncatalogued": 15836,
+      "unmatched": 3120880
+    }
+  },
+  "source_attempts": 3232,
+  "unassigned_bytes": 15836,
+  "unmatched_attempts": 4
+}

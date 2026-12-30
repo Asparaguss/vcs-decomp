@@ -1,0 +1,14 @@
+{
+  "checks": 68,
+  "controls": 68,
+  "cpu_mhz": 333,
+  "credit": 0,
+  "effects": "2ff2afb1372d8120ab481b0f18d6d46bad699918f27c9d621bdd504cddbe1828",
+  "generator": "cc3b4c368e4b33f80a1350568608912aa692523053c0d1c305a710edf7ee37e3",
+  "input": "trial",
+  "manifest": "3053349d15a8b1b496db517580b49cff0241c9169371280271d9d0208aef3b04",
+  "result_sha256": "12a917acd5b617c61170c6f26285f22a46facbb7c11a0e32a954e437642afab9",
+  "retained_cache": true,
+  "rows_per_base": 28,
+  "workers": 2
+}

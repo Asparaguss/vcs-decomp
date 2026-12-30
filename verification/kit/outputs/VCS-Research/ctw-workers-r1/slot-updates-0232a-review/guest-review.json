@@ -1,0 +1,567 @@
+{
+  "cases": 28,
+  "contract_sha256": "32a54f1cc5a917e643cd2029b3d46d58ef4ea988858ea120dd00ddb348763a7b",
+  "credit": 0,
+  "decision": "accept",
+  "dependencies": {
+    "outputs/VCS-Research/headless-r1/runtime/PPSSPPHeadless": "607c909e19130801fa42ba3445ea3c7b16cd553ddf33f10749809ed4081a6711",
+    "outputs/VCS-Research/headless-r1/runtime/assets.zip": "4b8af5f4ece7d3598192e7495bac18f624527cbc8c99a27d9f99b2b6de054866",
+    "outputs/VCS-Research/snc-stack-vcs-r1/retained-guest/guest.py": "b815d1964ee311744b3bb121483c4f7ff1bcaab53639d678d40948ef7a70d5ac",
+    "outputs/VCS-Research/whole-engine-r1/lifted/blocks.py": "d3232eff4b2205c503aeeea1ace601c7aced2d66540129e3fc755e2f0b8b2d04",
+    "outputs/VCS-Research/whole-engine-r1/lifted/offsets.json": "70c6a5f3016d4401b55130f6d1a124716574cf155db747e7810af7b4f8116702",
+    "work/vcs/engine/clean/tools/linux_session.py": "2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53",
+    "work/vcs/engine/clean/tools/objects.py": "34ac5f600ebf7b29fcf3e170aa07437af46e08e9988bfb5d1df5bbdf95c262bd",
+    "work/vcs/engine/clean/tools/reference.py": "f49b55e64b903a8d7aaca45402fb423081a4ca5600e2c61e6fc594ff86e0dcd4",
+    "work/vcs/engine/clean/tools/regression_batch.py": "8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84",
+    "work/vcs/engine/reconstructed/stock_vm.py": "d15b4f445120a73ae5bd971075bd1d5d80691f94e52c197a81ee4c9d36a6b535",
+    "work/vcs/headless/bench.py": "b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb",
+    "work/vcs/headless/make_cases.py": "c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd"
+  },
+  "effects_pin": "2ff2afb1372d8120ab481b0f18d6d46bad699918f27c9d621bdd504cddbe1828",
+  "exercise": {
+    "credit": 0,
+    "images": {
+      "stock-01": 34,
+      "trial-01": 34,
+      "trial-02": 34
+    },
+    "observed_effects": "2ff2afb1372d8120ab481b0f18d6d46bad699918f27c9d621bdd504cddbe1828",
+    "offline_only": true,
+    "rows_per_base": 28,
+    "supplied_effects_checked": true
+  },
+  "files": {
+    "pu_inputs.py": "e94dfbb661ca8a2f817ca0042450c844b7749c1fb73a8cfd8901fa074d583c80",
+    "pu_packets.py": "3ff17b4b2fd80a275e7727f5bb4f04cc7381fa0358ed9a1b85f5b77fe6d4b1df",
+    "pu_rows.py": "4edf2a2082387c812d614456c97470543fd4723380ed2c32ac087d828e72dde1",
+    "run_cached.py": "d1a35cd0d43ae68e1c9b4f58e742de45df3f3f77ff0df8bbf8eac75a77d14e41",
+    "verify.py": "f03a8fb9f3a4abc20be391894e31d7b6ce553d20c43042d04e34855b2496a2e9"
+  },
+  "generator": "cc3b4c368e4b33f80a1350568608912aa692523053c0d1c305a710edf7ee37e3",
+  "images": 102,
+  "independent_review": {
+    "assessment": [
+      "Read tests cover disabled, enabled indices 0 to 4, rejection at 5 and high bytes 128 and 255. Refreshed unsigned results include 0, 127, 128, 194 and 255 and always differ from the original slot.",
+      "Update samples enable once and calls exactly 0 through 4 while active. Final and intermediate service changes exercise both flag bytes, disabling during refresh, and replacement levels. Watch words preserve adjacent lanes.",
+      "Short-circuit reads and byte writes are compared independently, including 122 to 127, transient 128 and 131 for initial 123 and 126, and no increment at 127, 128, 255. Collapsing the transient write fails the lifted trace even when final state agrees.",
+      "The live buffer is aligned and borrowed through offset 26319 in each fixture. The input index is restricted to the unsigned byte ABI. The refresh service is modeled, so these checks cover the wrappers only."
+    ],
+    "bases": {
+      "08804000": {
+        "blocks": {
+          "readSlot_088c9e24": [
+            "088c9e24",
+            "088c9e44",
+            "088c9e50",
+            "088c9e5c",
+            "088c9e68",
+            "088c9e6c"
+          ],
+          "updateSlots_088ca700": [
+            "088ca700",
+            "088ca71c",
+            "088ca720",
+            "088ca72c",
+            "088ca740",
+            "088ca74c",
+            "088ca758",
+            "088ca764",
+            "088ca774",
+            "088ca78c",
+            "088ca794"
+          ]
+        },
+        "cases": {
+          "readSlot_088c9e24": 10,
+          "updateSlots_088ca700": 18
+        },
+        "images": {
+          "readSlot_088c9e24": {
+            "calls": 1,
+            "gp": 0,
+            "relocated": "aef3f19f7313d4f521190743e31b4c84255ee8e82d3d1c337ef2bea3c24ee40a",
+            "size": 92,
+            "stock": "19cc38b77ae18eeacfcf60dec0265339d6a20a8294fdfcf0fef035f9a9e7c01c"
+          },
+          "updateSlots_088ca700": {
+            "calls": 1,
+            "gp": 0,
+            "relocated": "31a1a8a5c06dc57df8f9bbf1b05f59e53b37aa9ea1b0efaf624ed95f0b5a9143",
+            "size": 168,
+            "stock": "97d8dbf2fb3b445bac9aa00e94636a11e52658694470926a1ecaee2000c343c6"
+          }
+        },
+        "mutations": {
+          "Collapse two stores into one": {
+            "pc": "088ca774",
+            "rejected_rows": [
+              18,
+              19,
+              25,
+              27
+            ]
+          },
+          "Increment at saturation": {
+            "pc": "088ca764",
+            "rejected_rows": [
+              20
+            ]
+          },
+          "Omit fifth refresh": {
+            "pc": "088ca72c",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          },
+          "Only low bit of first flag": {
+            "pc": "088ca740",
+            "rejected_rows": [
+              12
+            ]
+          },
+          "Only low bit of second flag": {
+            "pc": "088ca74c",
+            "rejected_rows": [
+              13
+            ]
+          },
+          "Reject slot four": {
+            "pc": "088c9e44",
+            "rejected_rows": [
+              6
+            ]
+          },
+          "Require exact enable value one for updates": {
+            "pc": "088ca700",
+            "rejected_rows": [
+              14
+            ]
+          },
+          "Resample enable in loop": {
+            "pc": "088ca72c",
+            "rejected_rows": [
+              27
+            ]
+          },
+          "Reverse refresh order": {
+            "pc": "088ca720",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          },
+          "Set incorrect active level": {
+            "pc": "088ca758",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              23,
+              24
+            ]
+          },
+          "Sign extend refreshed byte": {
+            "pc": "088c9e5c",
+            "rejected_rows": [
+              4,
+              5,
+              6
+            ]
+          },
+          "Use only low enable bit": {
+            "pc": "088c9e24",
+            "rejected_rows": [
+              6
+            ]
+          },
+          "Use pre-refresh byte": {
+            "pc": "088c9e5c",
+            "rejected_rows": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "Wrong fallback result": {
+            "pc": "088c9e68",
+            "rejected_rows": [
+              0,
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "Wrong final clamped level": {
+            "pc": "088ca78c",
+            "rejected_rows": [
+              18,
+              19,
+              25,
+              27
+            ]
+          },
+          "Wrong index passed to refresh": {
+            "pc": "088c9e50",
+            "rejected_rows": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "Wrong level step": {
+            "pc": "088ca774",
+            "rejected_rows": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              25,
+              26,
+              27
+            ]
+          },
+          "Wrong receiver": {
+            "pc": "088ca720",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          }
+        },
+        "one_bit_negatives": 448,
+        "service_calls": {
+          "refreshSlot_088db3c4": 85
+        }
+      },
+      "0880c000": {
+        "blocks": {
+          "readSlot_088c9e24": [
+            "088c9e24",
+            "088c9e44",
+            "088c9e50",
+            "088c9e5c",
+            "088c9e68",
+            "088c9e6c"
+          ],
+          "updateSlots_088ca700": [
+            "088ca700",
+            "088ca71c",
+            "088ca720",
+            "088ca72c",
+            "088ca740",
+            "088ca74c",
+            "088ca758",
+            "088ca764",
+            "088ca774",
+            "088ca78c",
+            "088ca794"
+          ]
+        },
+        "cases": {
+          "readSlot_088c9e24": 10,
+          "updateSlots_088ca700": 18
+        },
+        "images": {
+          "readSlot_088c9e24": {
+            "calls": 1,
+            "gp": 0,
+            "relocated": "31ec7d435c2485bef740a1fe06962f57185e9e643b2df151266a9ea783e9b3c1",
+            "size": 92,
+            "stock": "19cc38b77ae18eeacfcf60dec0265339d6a20a8294fdfcf0fef035f9a9e7c01c"
+          },
+          "updateSlots_088ca700": {
+            "calls": 1,
+            "gp": 0,
+            "relocated": "d64c0a0bd4373f9a74b1c885e39b6e246c737a187f1e5036e9f9bd66e435fce2",
+            "size": 168,
+            "stock": "97d8dbf2fb3b445bac9aa00e94636a11e52658694470926a1ecaee2000c343c6"
+          }
+        },
+        "mutations": {
+          "Collapse two stores into one": {
+            "pc": "088ca774",
+            "rejected_rows": [
+              18,
+              19,
+              25,
+              27
+            ]
+          },
+          "Increment at saturation": {
+            "pc": "088ca764",
+            "rejected_rows": [
+              20
+            ]
+          },
+          "Omit fifth refresh": {
+            "pc": "088ca72c",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          },
+          "Only low bit of first flag": {
+            "pc": "088ca740",
+            "rejected_rows": [
+              12
+            ]
+          },
+          "Only low bit of second flag": {
+            "pc": "088ca74c",
+            "rejected_rows": [
+              13
+            ]
+          },
+          "Reject slot four": {
+            "pc": "088c9e44",
+            "rejected_rows": [
+              6
+            ]
+          },
+          "Require exact enable value one for updates": {
+            "pc": "088ca700",
+            "rejected_rows": [
+              14
+            ]
+          },
+          "Resample enable in loop": {
+            "pc": "088ca72c",
+            "rejected_rows": [
+              27
+            ]
+          },
+          "Reverse refresh order": {
+            "pc": "088ca720",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          },
+          "Set incorrect active level": {
+            "pc": "088ca758",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              23,
+              24
+            ]
+          },
+          "Sign extend refreshed byte": {
+            "pc": "088c9e5c",
+            "rejected_rows": [
+              4,
+              5,
+              6
+            ]
+          },
+          "Use only low enable bit": {
+            "pc": "088c9e24",
+            "rejected_rows": [
+              6
+            ]
+          },
+          "Use pre-refresh byte": {
+            "pc": "088c9e5c",
+            "rejected_rows": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "Wrong fallback result": {
+            "pc": "088c9e68",
+            "rejected_rows": [
+              0,
+              1,
+              7,
+              8,
+              9
+            ]
+          },
+          "Wrong final clamped level": {
+            "pc": "088ca78c",
+            "rejected_rows": [
+              18,
+              19,
+              25,
+              27
+            ]
+          },
+          "Wrong index passed to refresh": {
+            "pc": "088c9e50",
+            "rejected_rows": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "Wrong level step": {
+            "pc": "088ca774",
+            "rejected_rows": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              25,
+              26,
+              27
+            ]
+          },
+          "Wrong receiver": {
+            "pc": "088ca720",
+            "rejected_rows": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          }
+        },
+        "one_bit_negatives": 448,
+        "service_calls": {
+          "refreshSlot_088db3c4": 85
+        }
+      }
+    },
+    "contract_sha256": "32a54f1cc5a917e643cd2029b3d46d58ef4ea988858ea120dd00ddb348763a7b",
+    "decision": "accept",
+    "exercise": {
+      "manifests": {
+        "stock-01": "2b69929f6e55c37957d834ad972433054782a276ab642a4ce41f036b61a29e52",
+        "trial-01": "3053349d15a8b1b496db517580b49cff0241c9169371280271d9d0208aef3b04",
+        "trial-02": "87c6c569e2e38e557d78ed7a15e0d756477d1539bdf7a07c3840ef42584a0e0b"
+      },
+      "pin": "cc3b4c368e4b33f80a1350568608912aa692523053c0d1c305a710edf7ee37e3",
+      "result": {
+        "credit": 0,
+        "images": {
+          "stock-01": 34,
+          "trial-01": 34,
+          "trial-02": 34
+        },
+        "observed_effects": "2ff2afb1372d8120ab481b0f18d6d46bad699918f27c9d621bdd504cddbe1828",
+        "offline_only": true,
+        "rows_per_base": 28,
+        "supplied_effects_checked": true
+      }
+    },
+    "files": {
+      "pu_inputs.py": "e94dfbb661ca8a2f817ca0042450c844b7749c1fb73a8cfd8901fa074d583c80",
+      "pu_packets.py": "3ff17b4b2fd80a275e7727f5bb4f04cc7381fa0358ed9a1b85f5b77fe6d4b1df",
+      "pu_rows.py": "4edf2a2082387c812d614456c97470543fd4723380ed2c32ac087d828e72dde1",
+      "run_cached.py": "d1a35cd0d43ae68e1c9b4f58e742de45df3f3f77ff0df8bbf8eac75a77d14e41",
+      "verify.py": "f03a8fb9f3a4abc20be391894e31d7b6ce553d20c43042d04e34855b2496a2e9"
+    },
+    "generator_pin": "cc3b4c368e4b33f80a1350568608912aa692523053c0d1c305a710edf7ee37e3",
+    "group": "slot-updates-0232a",
+    "method": "Independent raw ELF relocation checks, complete row-level boundary and state model, preserved register and full-slot checks, 16 distinct one-bit faults per case, in-memory changes to lifted instructions. Only assertion failures count toward mutation detection.",
+    "model_sha256": "42f4ab6fa1e31b1d861cbab3b21fc3c30c675acde2befd99a4b7b3307231bb1d",
+    "proof_sha256": "cf6b1dec4e9ee6ae109f56fa800098138fdac97410333ac91f59c2db3dbb4185",
+    "prx_sha256": "85c5e172fa0207086b72a37649e9a10d47845f0866b0dee179c48d930e43d17f",
+    "review_file_sha256": "313ab163e42c624644147671047ed70b9ebcc93f736286bf32022ce8a15ad388",
+    "reviewer": "Codex review_wave_middle, independent source and guest reviewer",
+    "scope": "Review of the frozen guest only. Offline lifted replay and packet checks, with no live emulator run, clean-build credit or publication."
+  },
+  "independent_review_sha256": "46534253124a4882d2ae2e9d86197868ea0dc0b134cd47f7e957da25c95ed0ef",
+  "inputs": "34ddbba7fc5af4eda7212a71121e385acfb05caa1a27fd3822a7d2d12e6cdd2b",
+  "proof": "cf6b1dec4e9ee6ae109f56fa800098138fdac97410333ac91f59c2db3dbb4185",
+  "reviewer": "Codex review_wave_middle, independent source and guest reviewer",
+  "scope": "Offline guest validation at both link bases with modeled service boundaries. Live interpreter and JIT checks required separately.",
+  "source": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+  "summary": "ee8c094b63142ce69c769ce69807516f6d0c6168b9bb07e73a4a48716420e86a"
+}

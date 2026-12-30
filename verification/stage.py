@@ -1,4 +1,5 @@
 """Read-only input checks and creation of fresh, private build directories."""
+from dataclasses import dataclass
 from pathlib import Path
 import hashlib
 import json
@@ -68,10 +69,51 @@ def check_disc(iso, module, compatible):
     return result
 
 
-def metadata():
-    path = KIT / LAB / 'batch-local28/reviewed.json'
-    assert sha(path) == '3d43a2a73c4a7c75b61338add28102889294225d23ca6eb6604aa11ec8b57e29'
-    return read(path)
+@dataclass(frozen=True)
+class Checkpoint:
+    number: int
+    batch: str
+    registry: str
+    stage: str
+    functions: int
+    size: int
+    relocations: int
+    exact: int
+    matched: int
+    objects: int
+    stable: int
+    groups: int
+    cases: int
+    rejections: int
+
+    @property
+    def data(self):
+        return DATA if self.number == 232 else DATA / f'{self.number:04d}'
+
+    @property
+    def builds(self):
+        return (self.number - 1, self.number)
+
+    @property
+    def previous(self):
+        return self.number - 2
+
+    def metadata(self):
+        path = KIT / LAB / f'batch-{self.batch}/reviewed.json'
+        assert sha(path) == self.registry
+        meta = read(path)
+        assert meta['label'] == self.batch and meta['previous'] == self.previous
+        return meta
+
+
+FIRST = Checkpoint(232, 'local28',
+                   '3d43a2a73c4a7c75b61338add28102889294225d23ca6eb6604aa11ec8b57e29',
+                   '8f9fd0b4c9e56e6ebf630a324891ba824915f10519b072751c9b1c4acbb23025',
+                   57, 11748, 559, 3228, 479276, 590, 607, 6, 435, 3557)
+LATEST = Checkpoint(234, 'local29',
+                    '41e9dda151916228de634ddef60a24ad0b651087879b88c23da4da2075b67131',
+                    '1daac5b535c3114623a7b45deff9098728ab0fc5171487fa4763c6b5f61761d8',
+                    23, 2120, 47, 3251, 481396, 595, 612, 5, 173, 369)
 
 
 def put(source, dest, pin=None):
@@ -83,7 +125,8 @@ def put(source, dest, pin=None):
     assert sha(dest) == (pin or sha(source))
 
 
-def install(args, work, prior=False):
+def install(args, work, checkpoint=None):
+    prior = checkpoint is None
     old = read(KIT / OUT / 'build-0230/inputs.json')
     excluded = {KIT / OUT / 'build-0230', KIT / AUDIT / 'v2-build-0230.json'}
     def ignore(path, items):
@@ -111,11 +154,19 @@ def install(args, work, prior=False):
             assert reference.sha(raw) == pin
             with (snc / name).open('xb') as f:
                 f.write(raw)
+    # Only the historical evidence used by the guest readers goes in the new
+    # workspace. The actual preceding build is reproduced separately.
+    previous = LATEST.data / 'baseline'
+    if checkpoint == LATEST:
+        for name in ('inputs.json', 'symbols.json', 'summary.json'):
+            put(previous / name, work / OUT / 'build-0232' / name)
+        put(previous / 'v2-build-0232.json', work / AUDIT / 'v2-build-0232.json')
+    sources = old['sources'] if prior else read(previous / 'inputs.json')['sources']
     for path in (REPO / 'src').rglob('*'):
         if not path.is_file():
             continue
         rel = path.relative_to(REPO)
-        if prior and rel.as_posix() not in old['sources']:
+        if checkpoint != LATEST and rel.as_posix() not in sources:
             continue
         ordered = DATA / 'units' / path.relative_to(REPO / 'src')
         if ordered.is_file():
@@ -123,8 +174,8 @@ def install(args, work, prior=False):
             path = ordered
         put(path, work / CLEAN / rel)
     if not prior:
-        for name, group in metadata()['groups'].items():
-            cfg = DATA / 'trials' / (name + '.json')
+        for name, group in checkpoint.metadata()['groups'].items():
+            cfg = checkpoint.data / 'trials' / (name + '.json')
             assert sha(cfg) == group['source']['inputs']
             for key, pin in read(cfg)['files'].items():
                 put(work / CLEAN / 'src' / key, work / LAB / name / 'src' / key, pin)
@@ -139,23 +190,29 @@ def run(work, label, script, *args, isolated=False):
     print(label, 'passed', flush=True)
 
 
-def baseline(base, current):
-    run(base, 'pair-0229-0230', TOOLS / 'verify_pair.py', '--first', 229, '--jobs', 3)
-    proof = read(base / OUT / 'build-0230/reproduction.json')
-    assert proof['files'] == 601 and not proof['mismatches']
-    assert read(base / AUDIT / 'v2-build-0230.json')['rows'] == read(KIT / AUDIT / 'v2-build-0230.json')['rows']
-    for group in metadata()['groups'].values():
+def baseline(base, current, checkpoint):
+    if checkpoint == FIRST:
+        run(base, 'pair-0229-0230', TOOLS / 'verify_pair.py', '--first', 229, '--jobs', 3)
+        proof = read(base / OUT / 'build-0230/reproduction.json')
+        assert proof['files'] == 601 and not proof['mismatches']
+    number = checkpoint.previous
+    audit = AUDIT / f'v2-build-{number:04d}.json'
+    assert read(base / audit)['rows'] == read(current / audit)['rows']
+    for group in checkpoint.metadata()['groups'].values():
         key = CLEAN / 'src' / group['source']['unit']
         shutil.copytree(current / key, base / key)
-    run(base, 'iteration', TOOLS / 'iteration.py', 230, 'review')
+    run(base, 'iteration', TOOLS / 'iteration.py', number, 'review')
     report = read(base / OUT / 'iteration/review/report.json')
-    assert not report['lost'] and report['exact'] == 3228 and report['controls'] == 14
-    assert set(report['added']) == set(read(KIT / LAB / 'controls-local28/stage.json')['family'])
+    assert not report['lost'] and report['exact'] == checkpoint.exact and report['controls'] == 14
+    stage = KIT / LAB / f'controls-{checkpoint.batch}/stage.json'
+    assert sha(stage) == checkpoint.stage
+    assert set(report['added']) == set(read(stage)['family'])
 
 
-def build(current):
+def build(current, checkpoint):
     run(current, 'lift', CLEAN.parent / 'reconstructed/lift_stock.py')
-    for name, group in metadata()['groups'].items():
+    for name, group in checkpoint.metadata()['groups'].items():
         run(current, name, LAB / 'family_trial.py', name, group['source']['unit'], 'trial-01')
-    run(current, 'pair-0231-0232', TOOLS / 'verify_pair.py', '--first', 231, '--jobs', 3)
-    shutil.copytree(current / CLEAN / 'src', current / OUT / 'source-snapshots/build-0232/src')
+    first, last = checkpoint.builds
+    run(current, f'pair-{first:04d}-{last:04d}', TOOLS / 'verify_pair.py', '--first', first, '--jobs', 3)
+    shutil.copytree(current / CLEAN / 'src', current / OUT / f'source-snapshots/build-{last:04d}/src')

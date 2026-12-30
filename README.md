@@ -2,11 +2,11 @@
 
 A work-in-progress matching decompilation of **Grand Theft Auto: Vice City Stories** for the PlayStation Portable. The target is the US release, **ULUS10160 v1.03**. The goal is readable C++ that compiles to the same instructions as the original executable.
 
-**13.31% matched** · 479,276 of 3,602,092 executable bytes · 3,228 exact function entries
+**13.36% matched** · 481,396 of 3,602,092 executable bytes · 3,251 exact function entries
 
 [Browse the source](src/) · [Function index](progress.csv) · [Progress](docs/progress.md) · [Verification](docs/verification.md) · [Contributing](CONTRIBUTING.md)
 
-Checkpoint **0232** includes the reconstructed source and a [complete verification replay](docs/verification.md#checkpoint-verification). It cannot boot the game. No game image, game assets, original executable, SDK or compiler are included. The published totals can be checked with Python alone.
+Checkpoint **0234** includes the reconstructed source and a [complete verification replay](docs/verification.md#checkpoint-verification). It cannot boot the game. No game image, game assets, original executable, SDK or compiler are included. The published totals can be checked with Python alone.
 
 ## Where to start
 
@@ -33,7 +33,7 @@ This checks the source hashes and index, then recomputes coverage. With your own
 
 The count includes only entire functions that passed the project's verification process. Four additional entries in the source tree are [known mismatches](docs/progress.md#known-mismatches) and earn zero bytes. The percentage measures executable code. It says nothing about how much of the game is playable.
 
-The [full replay](docs/verification.md#checkpoint-verification) compiles the C++ twice, checks bytes and relocations, links at two addresses, compares objects with objdiff and runs isolated PPSSPPHeadless tests. A [disc compatibility check](docs/verification.md#disc-compatibility) is available before setup.
+The [full replay](docs/verification.md#checkpoint-verification) verifies checkpoints 0232 and 0234 in sequence. For each checkpoint it compiles the C++ twice, checks bytes and relocations, links at two addresses, compares objects with objdiff and runs isolated PPSSPPHeadless tests. A [disc compatibility check](docs/verification.md#disc-compatibility) is available before setup.
 
 The emulator uses the [default WSL2 distribution](docs/verification.md#choose-a-wsl2-distribution). Ubuntu and other compatible x86-64 distributions are supported. Add `--wsl-distro NAME` to select one for a single run.
 

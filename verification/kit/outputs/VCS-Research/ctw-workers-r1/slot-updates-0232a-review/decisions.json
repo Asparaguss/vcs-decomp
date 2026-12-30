@@ -1,0 +1,24 @@
+{
+  "088c9e24": {
+    "abi": "The call at 08a065f8 passes a receiver and an index narrowed to eight bits. 088db3c4 uses the same a0 and masked a1. The wrapper returns the unsigned slot byte or 1 in v0.",
+    "aliasing": "Character storage permits a byte view. The service receives the same base as the subsequent load, so its slot change must be visible and the old value cannot be cached.",
+    "decision": "accept",
+    "layout": "The enable byte is at 0. Only indices 0 through 4 reach offsets 26268 through 26272. The service reads additional owner state and is treated as an external boundary.",
+    "ownership": "The caller owns a valid slot object for the entire call. Neither this wrapper nor its service argument transfers ownership. An enabled valid index needs a receiver suitable for refresh.",
+    "readability": "Names identify the read and service separately. The short circuit and the common fallback express both exit paths without manipulating generated output.",
+    "reason": "Verified the renamed source against the PR source at selection index 99, the single relocation at byte 48, both 92-byte trial bodies, both link bases and objdiff. The service precedes the success load and invalid indices bypass it.",
+    "source_sha256": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+    "types": "The unsigned char index is promoted safely for the bound and offset. A byte result above 127 becomes a positive int, as required by the original load."
+  },
+  "088ca700": {
+    "abi": "The call from 089b760c passes self in a0 and uses no result. One static call to 088db3c4 inside the loop passes self and the current zero-extended byte index.",
+    "aliasing": "All accesses use a single unsigned char view. Calls may change the flags or output byte. The source reads them after the loop and does not hoist the reads.",
+    "decision": "accept",
+    "layout": "Entry byte 0 gates the whole operation. Byte 26309 short-circuits the read of 26310. Offset 26319 receives 64 on override, otherwise the increment and possible 127 cap only below 127.",
+    "ownership": "A live writable backing object covers at least bytes 0 through 26319 and any further state used by the real service. The loop borrows it for five sequential calls, with no release.",
+    "readability": "The loop, override and two-step limit are visible in source. The helper is shared with the single-slot reader, and address-qualified names disambiguate both operations.",
+    "reason": "Checked the original body at 088ca700 and both 168-byte objects against their PR source, dual links and objdiff. Inputs 123 through 126 cause a transient byte above 127 before the final correction.",
+    "source_sha256": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+    "types": "The counter stops at 5. Arithmetic on the unsigned byte is promoted to int and its largest incremented value is 131. The subsequent clamp is safe and preserves the two distinct stores."
+  }
+}

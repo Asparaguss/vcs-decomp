@@ -1,0 +1,792 @@
+{
+  "cases": 18,
+  "contract_sha256": "cb7713868f7cb7d11c20692eb35e1697aa43fee2510e531c648b60f7759b7672",
+  "credit": 0,
+  "decision": "accept",
+  "dependencies": {
+    "outputs/VCS-Research/headless-r1/runtime/PPSSPPHeadless": "607c909e19130801fa42ba3445ea3c7b16cd553ddf33f10749809ed4081a6711",
+    "outputs/VCS-Research/headless-r1/runtime/assets.zip": "4b8af5f4ece7d3598192e7495bac18f624527cbc8c99a27d9f99b2b6de054866",
+    "outputs/VCS-Research/snc-stack-vcs-r1/retained-guest/guest.py": "b815d1964ee311744b3bb121483c4f7ff1bcaab53639d678d40948ef7a70d5ac",
+    "outputs/VCS-Research/whole-engine-r1/lifted/blocks.py": "d3232eff4b2205c503aeeea1ace601c7aced2d66540129e3fc755e2f0b8b2d04",
+    "outputs/VCS-Research/whole-engine-r1/lifted/offsets.json": "70c6a5f3016d4401b55130f6d1a124716574cf155db747e7810af7b4f8116702",
+    "work/vcs/engine/clean/tools/linux_session.py": "2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53",
+    "work/vcs/engine/clean/tools/objects.py": "34ac5f600ebf7b29fcf3e170aa07437af46e08e9988bfb5d1df5bbdf95c262bd",
+    "work/vcs/engine/clean/tools/reference.py": "f49b55e64b903a8d7aaca45402fb423081a4ca5600e2c61e6fc594ff86e0dcd4",
+    "work/vcs/engine/clean/tools/regression_batch.py": "8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84",
+    "work/vcs/engine/reconstructed/stock_vm.py": "d15b4f445120a73ae5bd971075bd1d5d80691f94e52c197a81ee4c9d36a6b535",
+    "work/vcs/headless/bench.py": "b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb",
+    "work/vcs/headless/make_cases.py": "c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd"
+  },
+  "effects_pin": "46818aa0c307a9a9af129089c4d126fd22da784dbb4cfb1e17c588b559788c7a",
+  "exercise": {
+    "credit": 0,
+    "images": {
+      "stock-01": 34,
+      "trial-01": 34,
+      "trial-02": 34
+    },
+    "observed_effects": "46818aa0c307a9a9af129089c4d126fd22da784dbb4cfb1e17c588b559788c7a",
+    "offline_only": true,
+    "rows_per_base": 18,
+    "supplied_effects_checked": true
+  },
+  "files": {
+    "pa_inputs.py": "fe3818cc90679270761653596a1308225e1f44f500736e2c2d6b87c62ed1ba50",
+    "pa_packets.py": "44d6e92609faa44e8da6155779c71c4ed22226be28cdbf2ae08c82093bfe7b0e",
+    "pa_rows.py": "919ffda86efc7a083390a1f28f1b85c61dce2dd91561cfed5199fe6f805faffe",
+    "run_cached.py": "3ce64ee25f8dcb981cd21892a168e24626d837ed5730d7da307cc9301ffbee3c",
+    "verify.py": "9850fa91db43aba1147f17d60b1568172b17e48b424beeba858896f3714444c6"
+  },
+  "generator": "08b1c2416543483be311ba5034a20f134c2d69856d69b6051e3a777c1e50d706",
+  "images": 102,
+  "independent_review": {
+    "assessment": [
+      "Single and triple collectors receive the thread, address of cursor at +16, count and rebased 32-word array. Resolver replies checked from the actual fixture pools, bound 2, generation bytes, signed slot and 3344-byte stride.",
+      "The primary actor is live. Peer cases include both distinct orders, self and null. Service edits change the pool, second handle, actor flags, action state and final argument. Traces require the refreshed values and zero status.",
+      "Checks cover clearing only bit 8 before the action, zeroing +640 after the clear call, task 15, signed argument patterns and byte masking including 0x100, 0x80 and -1.",
+      "The raw PRX segment and linked immediates were decoded independently. All three handlers preserve s0 across the two uses and pass both relocated pointer and element checks. Additional reader and lifetime negative tests are reported separately.",
+      "These fixtures cover handler behavior with six modeled services. Injected edits test reloads and ordering and do not claim those services produce the injected changes during normal play. Invalid primary handles are outside the contract."
+    ],
+    "bases": {
+      "08804000": {
+        "blocks": {
+          "assignAction_08807fb0": [
+            "08807fb0",
+            "08807fd0",
+            "08807fdc",
+            "08807ff8",
+            "08808000"
+          ],
+          "assignPeerTask_08808a30": [
+            "08808a30",
+            "08808a58",
+            "08808a64",
+            "08808a74",
+            "08808a94",
+            "08808aa0"
+          ],
+          "dispatchByte_088867a0": [
+            "088867a0",
+            "088867c0",
+            "088867cc"
+          ]
+        },
+        "cases": {
+          "assignAction_08807fb0": 4,
+          "assignPeerTask_08808a30": 7,
+          "dispatchByte_088867a0": 7
+        },
+        "images": {
+          "assignAction_08807fb0": {
+            "calls": 3,
+            "gp": 1,
+            "parameter_address": "08bc7408",
+            "relocated": "576acf3e94e0783a63e6b6c4e4b17d9e868d0ddaefa730ee3947f0b9124da1c1",
+            "shared_lows": [
+              28,
+              40
+            ],
+            "size": 96,
+            "stock": "407d1fc64368dbdb0a4a7a95d401c91197800c2d31117d18e6d64d7556bd0d22"
+          },
+          "assignPeerTask_08808a30": {
+            "calls": 5,
+            "gp": 2,
+            "parameter_address": "08bc7408",
+            "relocated": "105c47d5e146a9cd87dd9b93d2bbdd8a66062477606b4d832eea2a103fa8aa88",
+            "shared_lows": [
+              16,
+              48
+            ],
+            "size": 136,
+            "stock": "fdb9eace9f93e4404f719c7cfe27e97ae7d74b2aa04a323987856c337be2f8df"
+          },
+          "dispatchByte_088867a0": {
+            "calls": 2,
+            "gp": 0,
+            "parameter_address": "08bc7408",
+            "relocated": "ce14db088e7453c2b039e2dd10ba86cf9e3409f6e4d6d45ed59ecf721d6bb768",
+            "shared_lows": [
+              28,
+              32
+            ],
+            "size": 64,
+            "stock": "f544aa53ba0e3662914dfbbe8fdc6eaec1ca5cf66f7eb68ac0d1c99c73dc52db"
+          }
+        },
+        "mutations": {
+          "Cache pool across first resolution": {
+            "pc": "08808a64",
+            "rejected_rows": [
+              8,
+              9,
+              10
+            ]
+          },
+          "Cache second handle across first resolution": {
+            "pc": "08808a64",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Clear adjacent action word": {
+            "pc": "08807ff8",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Clear bit nine instead of eight": {
+            "pc": "08807fdc",
+            "rejected_rows": [
+              0,
+              2
+            ]
+          },
+          "Collect only two parameters": {
+            "pc": "08808a30",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Collect three instead of one for dispatch": {
+            "pc": "088867a0",
+            "rejected_rows": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          "Drop high bit of dispatch byte": {
+            "pc": "088867c0",
+            "rejected_rows": [
+              16,
+              17
+            ]
+          },
+          "Leak upper dispatch byte": {
+            "pc": "088867c0",
+            "rejected_rows": [
+              12,
+              15,
+              17
+            ]
+          },
+          "Narrow task argument to byte": {
+            "pc": "08808a94",
+            "rejected_rows": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "Omit flag store before clear": {
+            "pc": "08807fdc",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Pass adjacent parameter base": {
+            "pc": "08808a30",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Pass the primary instead of peer": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "Read actor flags before second resolution": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Replace absent peer with primary": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              6,
+              10
+            ]
+          },
+          "Retain service action state": {
+            "pc": "08807ff8",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Return dispatch reply": {
+            "pc": "088867cc",
+            "rejected_rows": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          "Return final service reply": {
+            "pc": "08808aa0",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Reuse third parameter before task": {
+            "pc": "08808a94",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Use old pool after collector": {
+            "pc": "08807fd0",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Wrong action status": {
+            "pc": "08807ff8",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Wrong actor passed to clear": {
+            "pc": "08807fdc",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Wrong task identifier": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Wrong thread cursor address": {
+            "pc": "08807fb0",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        "one_bit_negatives": 288,
+        "service_calls": {
+          "applyParam_08ac5410": 7,
+          "assignTask_08acd698": 7,
+          "clearTarget_08ac7c60": 4,
+          "collectParameters_0886589c": 18,
+          "func_08991514": 7,
+          "resolveHandle_08b65c68": 18
+        },
+        "shared_address_negative_tests": {
+          "assignAction_08807fb0": {
+            "Branch back to second low": "shared backward branch",
+            "Branch before final low": "shared flow or unknown operation",
+            "Caller-saved upper register": "shared upper register",
+            "Change one low symbol": "Rejected by frozen reader",
+            "Clobber s0 during address forming": "shared clobber",
+            "Clobber s0 in middle": "shared clobber",
+            "Indirect tail": "shared tail",
+            "Move shared destination by four bytes": "shared script destination",
+            "Read first low through s1": "shared low register",
+            "Read second low through s1": "shared low register",
+            "Swap the two low sites": "Rejected by frozen reader"
+          },
+          "assignPeerTask_08808a30": {
+            "Branch back to second low": "shared backward branch",
+            "Branch before final low": "shared flow or unknown operation",
+            "Caller-saved upper register": "shared upper register",
+            "Change one low symbol": "Rejected by frozen reader",
+            "Clobber s0 during address forming": "shared clobber",
+            "Clobber s0 in middle": "shared clobber",
+            "Indirect tail": "shared tail",
+            "Move shared destination by four bytes": "shared script destination",
+            "Read first low through s1": "shared low register",
+            "Read second low through s1": "shared low register",
+            "Swap the two low sites": "Rejected by frozen reader"
+          },
+          "dispatchByte_088867a0": {
+            "Branch back to second low": "shared backward branch",
+            "Branch before final low": "shared flow or unknown operation",
+            "Caller-saved upper register": "shared upper register",
+            "Change one low symbol": "Rejected by frozen reader",
+            "Clobber s0 during address forming": "shared clobber",
+            "Clobber s0 in middle": "shared clobber",
+            "Indirect tail": "shared tail",
+            "Move shared destination by four bytes": "shared script destination",
+            "Read first low through s1": "shared low register",
+            "Read second low through s1": "shared low register",
+            "Swap the two low sites": "Rejected by frozen reader"
+          }
+        }
+      },
+      "0880c000": {
+        "blocks": {
+          "assignAction_08807fb0": [
+            "08807fb0",
+            "08807fd0",
+            "08807fdc",
+            "08807ff8",
+            "08808000"
+          ],
+          "assignPeerTask_08808a30": [
+            "08808a30",
+            "08808a58",
+            "08808a64",
+            "08808a74",
+            "08808a94",
+            "08808aa0"
+          ],
+          "dispatchByte_088867a0": [
+            "088867a0",
+            "088867c0",
+            "088867cc"
+          ]
+        },
+        "cases": {
+          "assignAction_08807fb0": 4,
+          "assignPeerTask_08808a30": 7,
+          "dispatchByte_088867a0": 7
+        },
+        "images": {
+          "assignAction_08807fb0": {
+            "calls": 3,
+            "gp": 1,
+            "parameter_address": "08bcf408",
+            "relocated": "0ef2f580bb90d688c7de62b38b7e4f99e2eeb7797c76e9c3a3383c1d376f5da1",
+            "shared_lows": [
+              28,
+              40
+            ],
+            "size": 96,
+            "stock": "407d1fc64368dbdb0a4a7a95d401c91197800c2d31117d18e6d64d7556bd0d22"
+          },
+          "assignPeerTask_08808a30": {
+            "calls": 5,
+            "gp": 2,
+            "parameter_address": "08bcf408",
+            "relocated": "d8a395e17f3e967388073d270968ee5ebb2ebe8feb5c2050ae3ad05d688e4f9b",
+            "shared_lows": [
+              16,
+              48
+            ],
+            "size": 136,
+            "stock": "fdb9eace9f93e4404f719c7cfe27e97ae7d74b2aa04a323987856c337be2f8df"
+          },
+          "dispatchByte_088867a0": {
+            "calls": 2,
+            "gp": 0,
+            "parameter_address": "08bcf408",
+            "relocated": "2c9df34840a80b705f87f731842374ab3eada8b8da717519f003b8b49a311b26",
+            "shared_lows": [
+              28,
+              32
+            ],
+            "size": 64,
+            "stock": "f544aa53ba0e3662914dfbbe8fdc6eaec1ca5cf66f7eb68ac0d1c99c73dc52db"
+          }
+        },
+        "mutations": {
+          "Cache pool across first resolution": {
+            "pc": "08808a64",
+            "rejected_rows": [
+              8,
+              9,
+              10
+            ]
+          },
+          "Cache second handle across first resolution": {
+            "pc": "08808a64",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Clear adjacent action word": {
+            "pc": "08807ff8",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Clear bit nine instead of eight": {
+            "pc": "08807fdc",
+            "rejected_rows": [
+              0,
+              2
+            ]
+          },
+          "Collect only two parameters": {
+            "pc": "08808a30",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Collect three instead of one for dispatch": {
+            "pc": "088867a0",
+            "rejected_rows": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          "Drop high bit of dispatch byte": {
+            "pc": "088867c0",
+            "rejected_rows": [
+              16,
+              17
+            ]
+          },
+          "Leak upper dispatch byte": {
+            "pc": "088867c0",
+            "rejected_rows": [
+              12,
+              15,
+              17
+            ]
+          },
+          "Narrow task argument to byte": {
+            "pc": "08808a94",
+            "rejected_rows": [
+              4,
+              5,
+              8,
+              9
+            ]
+          },
+          "Omit flag store before clear": {
+            "pc": "08807fdc",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Pass adjacent parameter base": {
+            "pc": "08808a30",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Pass the primary instead of peer": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              8,
+              9,
+              10
+            ]
+          },
+          "Read actor flags before second resolution": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Replace absent peer with primary": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              6,
+              10
+            ]
+          },
+          "Retain service action state": {
+            "pc": "08807ff8",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Return dispatch reply": {
+            "pc": "088867cc",
+            "rejected_rows": [
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          },
+          "Return final service reply": {
+            "pc": "08808aa0",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Reuse third parameter before task": {
+            "pc": "08808a94",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Use old pool after collector": {
+            "pc": "08807fd0",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Wrong action status": {
+            "pc": "08807ff8",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Wrong actor passed to clear": {
+            "pc": "08807fdc",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          "Wrong task identifier": {
+            "pc": "08808a74",
+            "rejected_rows": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          "Wrong thread cursor address": {
+            "pc": "08807fb0",
+            "rejected_rows": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        },
+        "one_bit_negatives": 288,
+        "service_calls": {
+          "applyParam_08ac5410": 7,
+          "assignTask_08acd698": 7,
+          "clearTarget_08ac7c60": 4,
+          "collectParameters_0886589c": 18,
+          "func_08991514": 7,
+          "resolveHandle_08b65c68": 18
+        },
+        "shared_address_negative_tests": {
+          "assignAction_08807fb0": {
+            "Branch back to second low": "shared backward branch",
+            "Branch before final low": "shared flow or unknown operation",
+            "Caller-saved upper register": "shared upper register",
+            "Change one low symbol": "Rejected by frozen reader",
+            "Clobber s0 during address forming": "shared clobber",
+            "Clobber s0 in middle": "shared clobber",
+            "Indirect tail": "shared tail",
+            "Move shared destination by four bytes": "shared script destination",
+            "Read first low through s1": "shared low register",
+            "Read second low through s1": "shared low register",
+            "Swap the two low sites": "Rejected by frozen reader"
+          },
+          "assignPeerTask_08808a30": {
+            "Branch back to second low": "shared backward branch",
+            "Branch before final low": "shared flow or unknown operation",
+            "Caller-saved upper register": "shared upper register",
+            "Change one low symbol": "Rejected by frozen reader",
+            "Clobber s0 during address forming": "shared clobber",
+            "Clobber s0 in middle": "shared clobber",
+            "Indirect tail": "shared tail",
+            "Move shared destination by four bytes": "shared script destination",
+            "Read first low through s1": "shared low register",
+            "Read second low through s1": "shared low register",
+            "Swap the two low sites": "Rejected by frozen reader"
+          },
+          "dispatchByte_088867a0": {
+            "Branch back to second low": "shared backward branch",
+            "Branch before final low": "shared flow or unknown operation",
+            "Caller-saved upper register": "shared upper register",
+            "Change one low symbol": "Rejected by frozen reader",
+            "Clobber s0 during address forming": "shared clobber",
+            "Clobber s0 in middle": "shared clobber",
+            "Indirect tail": "shared tail",
+            "Move shared destination by four bytes": "shared script destination",
+            "Read first low through s1": "shared low register",
+            "Read second low through s1": "shared low register",
+            "Swap the two low sites": "Rejected by frozen reader"
+          }
+        }
+      }
+    },
+    "contract_sha256": "cb7713868f7cb7d11c20692eb35e1697aa43fee2510e531c648b60f7759b7672",
+    "decision": "accept",
+    "exercise": {
+      "manifests": {
+        "stock-01": "e791ae60c13f176fa46b265b7a7e54c29e2dcdde63019133a6378853910fc8d3",
+        "trial-01": "7986f14d4a1b514308584aaf927803700e8ec24e6e8d65d1afa00265b1e94da5",
+        "trial-02": "bd4b282d1c7c049b4e5c9e64086c398a924dcbbc26a9d0e02468481842e29ff8"
+      },
+      "pin": "08b1c2416543483be311ba5034a20f134c2d69856d69b6051e3a777c1e50d706",
+      "result": {
+        "credit": 0,
+        "images": {
+          "stock-01": 34,
+          "trial-01": 34,
+          "trial-02": 34
+        },
+        "observed_effects": "46818aa0c307a9a9af129089c4d126fd22da784dbb4cfb1e17c588b559788c7a",
+        "offline_only": true,
+        "rows_per_base": 18,
+        "supplied_effects_checked": true
+      }
+    },
+    "files": {
+      "pa_inputs.py": "fe3818cc90679270761653596a1308225e1f44f500736e2c2d6b87c62ed1ba50",
+      "pa_packets.py": "44d6e92609faa44e8da6155779c71c4ed22226be28cdbf2ae08c82093bfe7b0e",
+      "pa_rows.py": "919ffda86efc7a083390a1f28f1b85c61dce2dd91561cfed5199fe6f805faffe",
+      "run_cached.py": "3ce64ee25f8dcb981cd21892a168e24626d837ed5730d7da307cc9301ffbee3c",
+      "verify.py": "9850fa91db43aba1147f17d60b1568172b17e48b424beeba858896f3714444c6"
+    },
+    "generator_pin": "08b1c2416543483be311ba5034a20f134c2d69856d69b6051e3a777c1e50d706",
+    "group": "script-actions-0232a",
+    "method": "Independent raw ELF relocation checks, complete row-level boundary and state model, preserved register and full-slot checks, 16 distinct one-bit faults per case, in-memory changes to lifted instructions. Only assertion failures count toward mutation detection.",
+    "model_sha256": "9a465807939e69f0c1df5b19a7905465bfeb339e2eec10155279bbf910ea7a40",
+    "proof_sha256": "ecb13fe22aafb2dd117348440274cfa11c02bd07084323016f7e02d004be82d9",
+    "prx_sha256": "85c5e172fa0207086b72a37649e9a10d47845f0866b0dee179c48d930e43d17f",
+    "review_file_sha256": "599b12f822f71e4c3fc81477e31f5f8659a9ac7d3e5f42e1334eb604f979ba02",
+    "reviewer": "Codex review_wave_middle, independent source and guest reviewer",
+    "scope": "Review of the frozen guest only. Offline lifted replay and packet checks, with no live emulator run, clean-build credit or publication."
+  },
+  "independent_review_sha256": "8099a999afd363179be8a799ede0eb7eead8db101d13291e6e07bae749839539",
+  "inputs": "9baaa3166f84995088a43a56b921f154359dbcbda74dafcb4c2b23a58f99b7ac",
+  "proof": "ecb13fe22aafb2dd117348440274cfa11c02bd07084323016f7e02d004be82d9",
+  "reviewer": "Codex review_wave_middle, independent source and guest reviewer",
+  "scope": "Offline guest validation at both link bases with modeled service boundaries. Live interpreter and JIT checks required separately.",
+  "source": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+  "summary": "e2b273d89b23c7dc929106ec1cadb0587995022f2f8c25d7a9727586e3582366"
+}

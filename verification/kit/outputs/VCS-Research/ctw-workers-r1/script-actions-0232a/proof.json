@@ -1,0 +1,225 @@
+{
+  "audit": "ff94fcb011ba3eecb63fc717c583d5f3f0e1cf3a0321b9b2b5abcfe206d69155",
+  "baseline": 232,
+  "boundaries": {
+    "applyParam_08ac5410": [
+      "08ac5410",
+      108,
+      "ff9e6d365226e15ef79bb74f6771531d541fccdf4701646082795353729979e1"
+    ],
+    "assignTask_08acd698": [
+      "08acd698",
+      2240,
+      "7d825cb5608c54487468e0bad3a1f44cd75c8d09301c3b12d5c031d59c19f8cc"
+    ],
+    "clearTarget_08ac7c60": [
+      "08ac7c60",
+      412,
+      "fa94d662b1eeec7f5b042e9e33e8b02fb0abcc3e760f070367981a9fa39a4aee"
+    ],
+    "collectParameters_0886589c": [
+      "0886589c",
+      188,
+      "901ac7fe2137c589c669e0f4ab02fdbb0c8e4b292b31a081f626c1a6733fba11"
+    ],
+    "func_08991514": [
+      "08991514",
+      60,
+      "a4b8db5ff42dadc1308cb20a02fa1f5c9b25aa0a9153abb557a81a4b8834b1ca"
+    ],
+    "resolveHandle_08b65c68": [
+      "08b65c68",
+      92,
+      "c4d4d3de60fc593c47dd3f5d5e034c9eae005668c8a08112cc5df53d94301a93"
+    ]
+  },
+  "caller_hash": "Per-caller SHA-256 over full indexed bodies, with each direct call site recorded in sites.",
+  "constants": {},
+  "controls": {
+    "src/clones03/script_gp.cpp": "534d38b58dbf04ae787e7a106a32f15654accc0593f95bb5353645c04645bc9d"
+  },
+  "credit": 0,
+  "data": [
+    "objectPool_08badef8",
+    "scriptParameters_08bc7408"
+  ],
+  "dependencies": {},
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Valid dispatcher and live primary actor. Distinct or aliased peer, including null.",
+  "effects": "Call arguments, order, GP, SP, saved registers, writes and output are modeled in the separate cases.",
+  "excluded": {},
+  "functions": {
+    "assignAction_08807fb0": "08807fb0",
+    "assignPeerTask_08808a30": "08808a30",
+    "dispatchByte_088867a0": "088867a0"
+  },
+  "generator": {
+    "mkproof.py": "e4bc5c198306ababe6f7d54cc849480c3cb7642c8371ff4c663d259dfcf83c80",
+    "spec": "4e695e2a28e57bbb302bb5f28c0c9a5d64e41c077f867cb77c49b944fd7f6caa"
+  },
+  "helper_data": {},
+  "helper_relocs": {},
+  "helpers": {},
+  "imports": {
+    "applyParam_08ac5410": "08ac5410",
+    "assignTask_08acd698": "08acd698",
+    "clearTarget_08ac7c60": "08ac7c60",
+    "collectParameters_0886589c": "0886589c",
+    "func_08991514": "08991514",
+    "objectPool_08badef8": "08badef8",
+    "resolveHandle_08b65c68": "08b65c68",
+    "scriptParameters_08bc7408": "08bc7408"
+  },
+  "inputs": "8d83d9a1bcb82833be8d938f5d26652d5567fb05a584e41094a4a9c9e014e8b9",
+  "local_helpers": {},
+  "object_sha": "697743d7e4dc4865f374d7d94e5ac05a98ea818417edb325f74714db57769ca8",
+  "peers": [],
+  "profiles": {
+    "script.cpp": "gp"
+  },
+  "relocs": {
+    "assignAction_08807fb0": [
+      [
+        24,
+        4,
+        "collectParameters_0886589c"
+      ],
+      [
+        8,
+        5,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        28,
+        6,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        32,
+        7,
+        "objectPool_08badef8"
+      ],
+      [
+        36,
+        4,
+        "resolveHandle_08b65c68"
+      ],
+      [
+        40,
+        6,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        64,
+        4,
+        "clearTarget_08ac7c60"
+      ]
+    ],
+    "assignPeerTask_08808a30": [
+      [
+        8,
+        5,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        16,
+        6,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        32,
+        4,
+        "collectParameters_0886589c"
+      ],
+      [
+        40,
+        7,
+        "objectPool_08badef8"
+      ],
+      [
+        44,
+        4,
+        "resolveHandle_08b65c68"
+      ],
+      [
+        48,
+        6,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        52,
+        7,
+        "objectPool_08badef8"
+      ],
+      [
+        60,
+        4,
+        "resolveHandle_08b65c68"
+      ],
+      [
+        92,
+        4,
+        "assignTask_08acd698"
+      ],
+      [
+        104,
+        4,
+        "applyParam_08ac5410"
+      ]
+    ],
+    "dispatchByte_088867a0": [
+      [
+        24,
+        4,
+        "collectParameters_0886589c"
+      ],
+      [
+        8,
+        5,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        28,
+        6,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        32,
+        6,
+        "scriptParameters_08bc7408"
+      ],
+      [
+        36,
+        4,
+        "func_08991514"
+      ]
+    ]
+  },
+  "roots": {
+    "08807fb0": {
+      "callers": {},
+      "size": 96,
+      "stock": "407d1fc64368dbdb0a4a7a95d401c91197800c2d31117d18e6d64d7556bd0d22"
+    },
+    "08808a30": {
+      "callers": {},
+      "size": 136,
+      "stock": "fdb9eace9f93e4404f719c7cfe27e97ae7d74b2aa04a323987856c337be2f8df"
+    },
+    "088867a0": {
+      "callers": {},
+      "size": 64,
+      "stock": "f544aa53ba0e3662914dfbbe8fdc6eaec1ca5cf66f7eb68ac0d1c99c73dc52db"
+    }
+  },
+  "sites": {
+    "08807fb0": [],
+    "08808a30": [],
+    "088867a0": []
+  },
+  "source": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+  "symbolic_review": [],
+  "trial_inputs": "9baaa3166f84995088a43a56b921f154359dbcbda74dafcb4c2b23a58f99b7ac",
+  "trial_summary": "e2b273d89b23c7dc929106ec1cadb0587995022f2f8c25d7a9727586e3582366",
+  "uncredited": {}
+}

@@ -1,0 +1,35 @@
+{
+  "0880a288": {
+    "abi": "21 direct callers include 088c68b4 supplying a1=18 and comparing v0 to 1. The first slot may carry a receiver, ignored as a PSP word. 089867f8 receives a0=a1&255, a1=255. Its int result survives the 16-byte frame.",
+    "aliasing": "Neither argument is dereferenced. The callee handles its own globals and the wrapper keeps no memory live across dispatch.",
+    "decision": "accept",
+    "layout": "No object layout is assumed. The low byte comes from masking a register, independent of host byte addressing.",
+    "ownership": "Only two scalar values cross the service boundary. The incoming first slot is never forwarded or retained.",
+    "readability": "dispatchLowByte makes the mask evident. The unused x preserves the first argument position without synthetic work.",
+    "reason": "The submitted expression survived import and root renaming. Both gp objects have the single JAL at +0xc to 089867f8. Exact stock slice, both linked bases and normalized objdiff agree.",
+    "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+    "types": "32-bit int preserves the incoming word. Masking by 0xff produces 0 through 255 without a signed-byte conversion. The callee tests both inputs as ints."
+  },
+  "0880a330": {
+    "abi": "Caller 088ca9dc sets a1 from s3 and uses v0. The wrapper ignores a0 and calls 08987958 with the unmodified second word in a0 and 255 in a1, restoring ra in its 16-byte frame.",
+    "aliasing": "No pointer interpretation of the first slot and no load through v. The direct call remains free to observe or change service state.",
+    "decision": "accept",
+    "layout": "All work is word-register movement and a constant. No target data offsets or stack argument block are inferred.",
+    "ownership": "The first word is discarded, the second is passed by value. No reference or lifetime extension is introduced.",
+    "readability": "dispatchDefault captures the fixed second service argument. The direct return distinguishes this wrapper from the byte-masked variant.",
+    "reason": "Original full-width forwarding remains intact. Both gp trials have a single +0xc call relocation to 08987958 and agree with the reference at both bases and under objdiff.",
+    "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+    "types": "A signed 32-bit value is consistent with the callee's slti test and full-word comparisons. The int return keeps the whole result before the caller masks it."
+  },
+  "0880a390": {
+    "abi": "Callers 088ca9c4 and 088db4a0 target this entry. At 088ca9c4 a1=7 and a2=s3. On success 08987958 receives a0=a2, a1=selector, returning v0. Rejection produces zero locally.",
+    "aliasing": "No memory operands arise from the three input words. The branch encloses the only external service, so rejection cannot observe the callee's globals.",
+    "decision": "accept",
+    "layout": "Selector extraction uses the logical low eight bits. The third word arrives in a2. There is no receiver or array layout to assume.",
+    "ownership": "The unused first slot is untouched, x is forwarded by value only on acceptance and the returned word carries no assumed ownership.",
+    "readability": "The named unused slot preserves calling position. The compact range check and explicit zero fallback make both branches reviewable.",
+    "reason": "The submitted shared prototype is deduplicated without changing the branch. Both gp trials bind the sole +0x18 JAL to 08987958. The entire conditional slice agrees at both bases and in objdiff.",
+    "source_sha256": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+    "types": "v & 255 always yields a nonnegative int before comparison with 8. x and the success result retain all 32 bits, including high bits."
+  }
+}

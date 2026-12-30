@@ -2,7 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 import re
-from stage import AUDIT, DATA, LAB, OUT, TOOLS, metadata, read, reference, run, save, sha, json, subprocess
+from stage import AUDIT, LAB, OUT, TOOLS, read, reference, run, save, sha, json, subprocess
 from review import corruptions, digest, generator, provenance, reviewed_stage
 import wsl_host
 
@@ -46,8 +46,8 @@ def check_images(folder, tests, historical):
         assert reference.sha(body.replace(suffix, prior)) == pin, key
 
 
-def campaign(work, name, label, replay=True):
-    group = metadata()['groups'][name]
+def campaign(work, name, label, checkpoint, replay=True):
+    group = checkpoint.metadata()['groups'][name]
     root = LAB / name / 'guest'
     folder = work / root / ('cached-' + label)
     if label == 'stock-01':
@@ -67,8 +67,8 @@ def campaign(work, name, label, replay=True):
     assert receipt['checks'] == receipt['controls'] == 68 and receipt['cpu_mhz'] == 333
     assert receipt['retained_cache'] and receipt['workers'] == 2 and receipt['credit'] == 0
     assert receipt['effects'] == group['effects'] and receipt['rows_per_base'] == group['rows']
-    assert doc['generator'] == generator(work, name, group)
-    provenance(work, group, doc['provenance'], label)
+    assert doc['generator'] == generator(work, name, group, checkpoint)
+    provenance(work, group, doc['provenance'], label, checkpoint)
     tests = doc['tests']
     assert len(tests) == 34
     for base in ('08804000', '0880c000'):
@@ -76,39 +76,40 @@ def campaign(work, name, label, replay=True):
         assert kinds == sorted(group['kinds'])
     shape = {k: {field: v for field, v in t.items() if field not in ('sha256', 'expected')}
              for k, t in tests.items()}
-    assert digest(shape) == read(DATA / 'guest-tests.json')[name]['tests']
-    check_images(folder, tests, read(DATA / 'guest-images.json')[name][label])
+    assert digest(shape) == read(checkpoint.data / 'guest-tests.json')[name]['tests']
+    check_images(folder, tests, read(checkpoint.data / 'guest-images.json')[name][label])
     return receipt
 
 
-def guests(work):
-    stage = reviewed_stage(work)
-    groups = metadata()['groups']
-    assert len(groups) == 6 and sum(g['rows'] for g in groups.values()) == 435
+def guests(work, checkpoint):
+    stage = reviewed_stage(work, checkpoint)
+    groups = checkpoint.metadata()['groups']
+    assert len(groups) == checkpoint.groups and sum(g['rows'] for g in groups.values()) == checkpoint.cases
     result = {}
     with session(work), ThreadPoolExecutor(3) as pool:
-        for label in ('stock-01', 'trial-01', 'trial-02', 'build-0231', 'build-0232'):
-            jobs = {k: pool.submit(campaign, work, k, label) for k in groups}
+        for label in ('stock-01', 'trial-01', 'trial-02', *(f'build-{n:04d}' for n in checkpoint.builds)):
+            jobs = {k: pool.submit(campaign, work, k, label, checkpoint) for k in groups}
             result[label] = {k: job.result() for k, job in jobs.items()}
             if label == 'trial-02':
-                save(work / 'rejections.json', corruptions(work, stage))
-    assert sum(v['checks'] for k, g in result.items() if k.startswith('build') for v in g.values()) == 816
-    assert sum(v['checks'] for k, g in result.items() if not k.startswith('build') for v in g.values()) == 1224
+                save(work / 'rejections.json', corruptions(work, stage, checkpoint))
+    assert sum(v['checks'] for k, g in result.items() if k.startswith('build') for v in g.values()) == 2 * checkpoint.groups * 68
+    assert sum(v['checks'] for k, g in result.items() if not k.startswith('build') for v in g.values()) == 3 * checkpoint.groups * 68
     save(work / 'guest-receipts.json', result)
 
 
-def controls(work):
-    pins = read(DATA / 'replay-controls.json')
-    original = read(DATA / 'controls.json')
+def controls(work, checkpoint):
+    label = f'build-{checkpoint.number:04d}'
+    pins = read(checkpoint.data / 'replay-controls.json')
+    original = read(checkpoint.data / 'controls.json')
     def execute(key):
         name, kind = key.split('-')
         if kind == 'primary':
             script = TOOLS / (name + ('_checks.py' if name == 'flow' else '_controls.py'))
-            output = OUT / 'iteration' / f'{name}-primary-build-0232.json'
+            output = OUT / 'iteration' / f'{name}-primary-{label}.json'
         else:
             script = AUDIT / (name + '_controls.py')
-            output = AUDIT / f'{name}-controls-build-0232.json'
-        run(work, key, script, 'build-0232', '--write')
+            output = AUDIT / f'{name}-controls-{label}.json'
+        run(work, key, script, label, '--write')
         assert sha(work / output) == pins[key]
         doc = read(work / output)
         count = doc.get('total', doc.get('rejected', doc.get('rejections')))
@@ -120,9 +121,9 @@ def controls(work):
     save(work / 'controls.json', counts)
 
 
-def regression(work):
-    run(work, 'regression', TOOLS / 'regression_batch.py', 232, 'public', '--lanes', 2, '--workers', 2)
-    result = read(work / OUT / 'headless/suite-0232-public/report.json')['result']
+def regression(work, checkpoint):
+    run(work, 'regression', TOOLS / 'regression_batch.py', checkpoint.number, 'public', '--lanes', 2, '--workers', 2)
+    result = read(work / OUT / f'headless/suite-{checkpoint.number:04d}-public/report.json')['result']
     assert result['checks'] == 140 and len(result['suites']) == 11
     assert sum(s['checks'] for s in result['suites'].values()) == 140
-    assert {k: v['checks'] for k, v in result['suites'].items()} == read(DATA / 'suites.json')
+    assert {k: v['checks'] for k, v in result['suites'].items()} == read(checkpoint.data / 'suites.json')

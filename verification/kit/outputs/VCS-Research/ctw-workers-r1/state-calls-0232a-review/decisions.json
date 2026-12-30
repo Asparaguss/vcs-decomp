@@ -1,0 +1,101 @@
+{
+  "08832f40": {
+    "abi": "08ae8650 supplies the receiver in a0 and discards the result. Both boundaries receive the derived pointer and index 1. The conditional setter receives 2 in a2.",
+    "aliasing": "The byte-addressed subrecord lies inside the owner. Its selected condition byte at +0x3bb is disjoint from the final aligned float field.",
+    "decision": "accept",
+    "layout": "Receiver+944 is the service base. Both 08b0d940 and 08b0d904 use that base plus 10 plus the index. The final store is at +1032.",
+    "ownership": "The receiver is borrowed and writable. Neither service receives ownership. Resetting the float must occur even when the condition is already set.",
+    "readability": "The separate read and write names describe the conditional transition. The fixed prefix and float member avoid inventing a layout for the rest of the owner.",
+    "reason": "Both gp objects retain the two calls and the 104-byte body. Only values 0 and 1 select the update before the unconditional float write.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "The signed int test preserves the negative guard and excludes 2 and above. The real reader zero-extends its byte. The suffix is a single-precision -2.0f."
+  },
+  "08861c90": {
+    "abi": "08a118a0 and 08a11fac provide four arguments. The helper receives the container and the fourth argument. Its nullable v0 selects the write path. Callers overwrite any incidental return.",
+    "aliasing": "The returned slot may alias the container entries. The entry writes stay below the count, which is loaded after the lookup and slot updates.",
+    "decision": "accept",
+    "layout": "Aligned Entry has stride 8 with the flag at +4. The 50-slot scan in 08861bfc independently establishes count at +400 and a null result if no flag is clear.",
+    "ownership": "The container owns the reusable entry. A failed search leaves the wrapper with no writes. No allocated storage changes hands.",
+    "readability": "Entry and Container expose the bounded array and nullable lookup. Field writes and count increment are easy to distinguish from the search.",
+    "reason": "Both 96-byte emissions agree with the original call and ordered handle, flag and count stores, including the skip branch for a full table.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "A signed 32-bit handle and an unsigned byte flag occupy different fields. Byte conversion applies to the count increment. The helper currently ignores the forwarded fourth argument."
+  },
+  "0887d108": {
+    "abi": "0887d43c supplies a0. The wrapper passes three receiver-relative addresses to 0887d228 in a0, a1 and a2, then returns without consuming a result.",
+    "aliasing": "All three pointers intentionally reference one receiver. The destination starts at +304, while source data starts at +16 and +64. None aliases the flags at +384.",
+    "decision": "accept",
+    "layout": "Use a 16-byte-aligned live receiver. The actual helper uses vector loads and stores, including its destination at +304+16. The reviewed prefix spans its +72 word as well.",
+    "ownership": "The helper borrows three interior pointers. The caller retains the allocation. A second invocation with the bit already set makes no call or store.",
+    "readability": "prepareOnce and prepareFields express the one-time setup without assembler barriers. The local flags snapshot makes the pre-call write explicit.",
+    "reason": "The paired 60-byte originals and linked slices agree. The check, bit write and three address arguments occur in that order, so the helper sees the new flag.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "Unsigned bit 1 in the 32-bit flags word is set with OR. Removing the submitted zero-length suffix does not move that field or any accessed bytes."
+  },
+  "08887e54": {
+    "abi": "089b6e14 provides an address in a0. The zero-argument guard returns a Boolean word, and the optional release call receives an explicit zero argument.",
+    "aliasing": "Byte access keeps neighboring bytes intact. The query has no receiver parameter. Clearing occurs after both service decisions, never via a broad word store.",
+    "decision": "accept",
+    "layout": "The only local field is byte +0 at the caller-provided base. State modified internally by 08aabaf4 belongs to that service.",
+    "ownership": "Borrowed guard storage remains valid through release. A zero guard bypasses both services. An active guard is cleared even if the query fails.",
+    "readability": "The provisional guard names capture the nested decision and distinguish the external release from clearing the local byte.",
+    "reason": "The 68-byte trial preserves both original service targets, the zero bypass and the unconditional clear on the active path.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "An unsigned byte tests the entire first lane, including the high bit. The query result from 08aabb88 is either zero or one. Clearing stores one zero byte."
+  },
+  "0889e57c": {
+    "abi": "0898b354 loads the owner in a0. Exactly one child pointer is passed to 08a1a2ec, and the wrapper normalizes its word result in v0.",
+    "aliasing": "The sole child pointer is read before calling. The service can update the child without an additional parent-pointer load or a second iteration.",
+    "decision": "accept",
+    "layout": "The first child occupies offset +8. The original loop compares against one, so the single-element array is sufficient and never indexed beyond zero.",
+    "ownership": "Require a live owner and nonnull child, because the real boundary reads byte zero immediately. The service manages its own child effects while this wrapper only observes status.",
+    "readability": "checkChildren retains the explicit one-iteration bound, making the array extent and early failure legible even with provisional owner fields.",
+    "reason": "The 96-byte paired trial and linked code confirm one service call followed by zero on failure and one after a successful iteration.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "The two prefix words are 32-bit unsigned. The result is int zero or one, even if a service supplies a noncanonical nonzero byte."
+  },
+  "088e4548": {
+    "abi": "088e5190 passes one receiver and branches on v0. 08906de4 reads only that receiver and returns 0 or 1. This one-argument alias has the same register contract as the accepted predicate.",
+    "aliasing": "The first field is sampled before calling, even when it is nonzero. The later +2228 field is read only after a false predicate, preserving the original observation order.",
+    "decision": "accept",
+    "layout": "The prefix reaches +2120 and the next 104 bytes after that word bring the state to +2228. The predicate also requires its internal aligned fields in the backed prefix.",
+    "ownership": "The owner stays live through the check. The wrapper takes no ownership and makes no field changes. The helper is an observation boundary.",
+    "readability": "The named result preserves the initial zero comparison separately from the fallback test for 0x37. The typed layout avoids integer-to-pointer conversion.",
+    "reason": "The 84-byte body preserves the original one-argument predicate and returns true only for an initially clear word plus either readiness or the exceptional state.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "Both outer fields are 32-bit words. Their equality tests are independent of sign. The helper Boolean fits the signed int result used here."
+  },
+  "08904a3c": {
+    "abi": "0890486c supplies context and node in a0 and a1. Only the node is forwarded to each lookup, with nullable neighbor addresses returned through v0.",
+    "aliasing": "Resolve both neighbors before any mutation. A shared neighbor is safe because the two writes target different halfwords. Read each source link in order, then clear the source pair.",
+    "decision": "accept",
+    "layout": "08b24720 resolves the link at +2 and 08b246f0 resolves +0. The current node and live returned nodes each require two halfword-aligned links at offsets zero and two.",
+    "ownership": "This only detaches a node. It neither owns nor frees its neighbors. The caller invokes 089048d4 separately after the unlink operation.",
+    "readability": "The lookup order and explicit null guards retain the distinction between the forward and backward neighbors. The two final stores clearly invalidate the source links.",
+    "reason": "Both 104-byte trials resolve the two lookup destinations in order, preserve the independent null branches and reproduce the final two sentinel stores.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "Both links are unsigned 16-bit fields. The sentinel 0xffff occupies exactly a halfword. Byte offset arithmetic selects the second halfword without signed index conversion."
+  },
+  "0890562c": {
+    "abi": "08905684 and 08905744 supply owner and entry in a0 and a1. The service takes the entry as its receiver and the integer 1 as its second argument.",
+    "aliasing": "The entry flag field is read after the service, preserving any changes that it makes. The byte offsets address live aligned unsigned and float fields, with separate owner and entry storage.",
+    "decision": "accept",
+    "layout": "The entry contains the flags at +472. The owner contains the float at +36. The receiver order agrees with both observed callers.",
+    "ownership": "The wrapper borrows both objects. The service may alter entry state, and both objects remain valid until the final owner write.",
+    "readability": "resetState exposes the service call, masked field replacement and sentinel assignment. No claim is made about unrelated entry fields.",
+    "reason": "Both 88-byte builds preserve the call before the flag load, change only bits 8..10 to 0x500 and write the negative float after the entry change.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "The flags use unsigned 32-bit masking. The reset value is exactly representable as a 32-bit float with bits 0xc47a0000."
+  },
+  "0890849c": {
+    "abi": "0884c9c8 and 088f79bc pass the actor in a0. The initial service receives -1, each release takes an Item pointer, and the final dispatch supplies kind 0 explicitly in a1.",
+    "aliasing": "The byte walk locates live Item subobjects, not arbitrary cast integer addresses. Each 28-byte record is distinct, aligned and within the backing inventory.",
+    "decision": "accept",
+    "layout": "item_stream/items.cpp places 13 items at +0x574 with a verified stride of 28. Only the first ten addresses, +0x574 through +0x670, are visited. The actor must also cover the external service fields.",
+    "ownership": "The owner remains allocated throughout all calls. releaseItem may release resources and reset fields in place. The outer loop never frees the actor or transfers the trailing three slots.",
+    "readability": "The explicit typed release and count of ten separate the item loop from the two actor operations. A distinct two-argument setPair call avoids the submitted incompatible one-argument wrapper.",
+    "reason": "The paired 112-byte output retains three call sites, the ordered ten-slot loop and the final explicit zero, with releaseItem bound to 08a40c70.",
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+    "types": "The short loop counter ranges from 0 to 10 and all byte offsets fit a signed int. The clean_items::Item forward declaration matches the actual releaseItem definition."
+  }
+}

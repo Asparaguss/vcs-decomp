@@ -1,0 +1,33 @@
+{
+  "functions": {
+    "addEntry_08861c90": "08861c90",
+    "checkChildren_0889e57c": "0889e57c",
+    "checkState_088e4548": "088e4548",
+    "clearGuard_08887e54": "08887e54",
+    "clearItems_0890849c": "0890849c",
+    "prepareOnce_0887d108": "0887d108",
+    "resetCondition_08832f40": "08832f40",
+    "resetState_0890562c": "0890562c",
+    "unlinkPair_08904a3c": "08904a3c"
+  },
+  "imports": {
+    "checkChild_08a1a2ec": "08a1a2ec",
+    "findEntry_08861bfc": "08861bfc",
+    "guardActive_08aabb88": "08aabb88",
+    "next_08b24720": "08b24720",
+    "prepareFields_0887d228": "0887d228",
+    "prev_08b246f0": "08b246f0",
+    "readCondition_08b0d940": "08b0d940",
+    "releaseGuard_08aabaf4": "08aabaf4",
+    "releaseItem": "08a40c70",
+    "selectItem_08907f9c": "08907f9c",
+    "setPair_0890816c": "0890816c",
+    "setState_0890f28c": "0890f28c",
+    "stateReady_08906de4": "08906de4",
+    "writeCondition_08b0d904": "08b0d904"
+  },
+  "profiles": {
+    "state.cpp": "gp"
+  },
+  "symbolic_review": []
+}

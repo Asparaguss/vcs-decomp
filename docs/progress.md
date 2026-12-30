@@ -1,13 +1,13 @@
-# Progress through checkpoint 0232
+# Progress through checkpoint 0234
 
-**479,276 of 3,602,092 executable bytes match (13.3055%).** The denominator covers the full executable code of ULUS10160 v1.03, including 1,936 bytes of import stubs and 15,836 bytes in unassigned ranges. The remaining 3,122,816 bytes have no credit.
+**481,396 of 3,602,092 executable bytes match (13.3643%).** The denominator covers the full executable code of ULUS10160 v1.03, including 1,936 bytes of import stubs and 15,836 bytes in unassigned ranges. The remaining 3,120,696 bytes have no credit.
 
 | Status in [progress.csv](../progress.csv) | Entries | Credited bytes |
 | --- | ---: | ---: |
 | `raw` — already identical in the compiler object without fixups | 999 | 47,764 |
-| `bound` — identical after resolving checked references | 2,229 | 431,512 |
+| `bound` — identical after resolving checked references | 2,252 | 433,632 |
 | `unmatched` — investigated and still different | 4 | 0 |
-| **Exact total** | **3,228** | **479,276** |
+| **Exact total** | **3,251** | **481,396** |
 
 The index covers the functions represented in this snapshot. Most of the still-unmatched executable has no row yet. Each row gives the original address, reconstructed name, original size in bytes, match status, source path, compiler profile, canonical address and symbolic review flag.
 
@@ -15,7 +15,7 @@ The index covers the functions represented in this snapshot. Most of the still-u
 
 Physical coverage counts each matched address once. For example, two copies of a function can both count if each copy passes at its own address. An external call does not give the callee any credit.
 
-Two additional measures group duplicate bodies by canonical address, taking original relocations and classification into account. **M1** counts 470,932 bytes of complete, distinct matched functions. **M2** counts the 202,132-byte subset with additional review of names, fields and symbolic dependencies. These measures overlap. Do not add them to physical coverage.
+Two additional measures group duplicate bodies by canonical address, taking original relocations and classification into account. **M1** counts 473,052 bytes of complete, distinct matched functions. **M2** counts the 202,132-byte subset with additional review of names, fields and symbolic dependencies. These measures overlap. Do not add them to physical coverage.
 
 ## Checkpoint history
 
@@ -34,9 +34,12 @@ Two additional measures group duplicate bodies by canonical address, taking orig
 | 0226 | 3,166 | 462,832 | +3,296 |
 | 0228 | 3,169 | 465,492 | +2,660 |
 | 0230 | 3,171 | 467,528 | +2,036 |
-| **0232** | **3,228** | **479,276** | **+11,748** |
+| 0232 | 3,228 | 479,276 | +11,748 |
+| **0234** | **3,251** | **481,396** | **+2,120** |
 
-Checkpoint 0232 adds radar destruction, the HUD timer, two startup functions and 53 functions from the embedded scripting system. The additions cover 559 relocation sites. See [verification](verification.md) for what was tested.
+Checkpoint 0234 integrates 23 functions adapted from [NoahBPeterson’s PR #2](https://github.com/Asparaguss/vcs-decomp/pull/2). The additions cover 47 relocation sites across [radar setters](../src/radar_edits/radar.cpp), [script actions](../src/script_actions/script.cpp), [action selectors](../src/action_selectors/selectors.cpp), [slot updates](../src/slot_updates/slots.cpp) and [state changes](../src/state_calls/state.cpp).
+
+Checkpoint 0232 added radar destruction, the HUD timer, two startup functions and 53 functions from the embedded scripting system. Those additions covered 559 relocation sites. See [verification](verification.md#final-audits-and-regressions) for the results of both checkpoints.
 
 ## Known mismatches
 

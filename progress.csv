@@ -65,6 +65,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08807cb8,returnToPool_08807cb8,32,bound,src/seeds01/pools_gp.cpp,gp,0x08807cb8,0
 0x08807cd8,lastEntry,60,bound,src/cost_queue/queue.cpp,gp,0x08807cd8,1
 0x08807f54,assignActorTask_08807f54,92,bound,src/seeds03/script_gp.cpp,gp,0x08807f54,0
+0x08807fb0,assignAction_08807fb0,96,bound,src/script_actions/script.cpp,gp,0x08807fb0,0
 0x088080e4,assignActorTask_088080e4,92,bound,src/clones03/script_gp.cpp,gp,0x08807f54,0
 0x08808400,assignPeerTask_08808400,124,bound,src/seeds03/script_gp.cpp,gp,0x08808400,0
 0x0880847c,assignPeerTask_0880847c,124,bound,src/clones03/script_gp.cpp,gp,0x0880847c,0
@@ -75,6 +76,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x088086e8,assignTargetTask_088086e8,124,bound,src/clones03/script_gp.cpp,gp,0x088086e8,0
 0x08808764,assignTargetTask_08808764,124,bound,src/clones03/script_gp.cpp,gp,0x08808764,0
 0x088087e0,assignTargetTask_088087e0,124,bound,src/clones03/script_gp.cpp,gp,0x088087e0,0
+0x08808a30,assignPeerTask_08808a30,136,bound,src/script_actions/script.cpp,gp,0x08808a30,0
 0x08808b74,assignTargetTask_08808b74,124,bound,src/clones03/script_gp.cpp,gp,0x08808b74,0
 0x08808bf0,assignPeerTask_08808bf0,124,bound,src/clones03/script_gp.cpp,gp,0x08808bf0,0
 0x08808c6c,assignPeerTask_08808c6c,124,bound,src/clones03/script_gp.cpp,gp,0x08808c6c,0
@@ -96,6 +98,9 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08809b44,openArchive,520,bound,src/collision/collision_exact.cpp,gp_fcm,0x08809b44,1
 0x08809d4c,resolveBankSlot,72,raw,src/collision/collision_exact.cpp,gp_fcm,0x08809d4c,1
 0x0880a280,empty_0880a280,8,raw,src/leaves/values.cpp,debug,0x08809fd0,0
+0x0880a288,dispatchLowByte,32,bound,src/action_selectors/selectors.cpp,gp,0x0880a288,0
+0x0880a330,dispatchDefault,32,bound,src/action_selectors/selectors.cpp,gp,0x0880a330,0
+0x0880a390,dispatchSelected,56,bound,src/action_selectors/selectors.cpp,gp,0x0880a390,0
 0x0880a3c8,leaf_0880a3c8,56,raw,src/local_0880a3c8/leaf.cpp,gp,0x0880a3c8,0
 0x0880a5ac,empty_0880a5ac,8,raw,src/leaves/values.cpp,debug,0x08809fd0,0
 0x0880a6dc,writeByte_0880a6dc,8,raw,src/leaves/bytes.cpp,debug,0x0880a6dc,0
@@ -112,6 +117,12 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x0880db5c,saveOverlayRows,100,bound,src/save_requests/requests.cpp,gp16,0x0880db5c,0
 0x0880dbc0,restoreOverlayRows,92,bound,src/save_restore/restore.cpp,gp16,0x0880dbc0,0
 0x0880dd60,clearRadarLinks,216,bound,src/radar_links/links.cpp,gp,0x0880dd60,1
+0x0880e1d8,setLinkFlag8,104,bound,src/radar_edits/radar.cpp,gp,0x0880e1d8,0
+0x0880e240,setLinkMarker,92,bound,src/radar_edits/radar.cpp,gp,0x0880e240,0
+0x0880e29c,setLinkWord,92,bound,src/radar_edits/radar.cpp,gp,0x0880e29c,0
+0x0880e2f8,setLinkFlag2,124,bound,src/radar_edits/radar.cpp,gp,0x0880e2f8,0
+0x0880e374,setLinkAlpha,104,bound,src/radar_edits/radar.cpp,gp,0x0880e374,0
+0x0880e3dc,setLinkFlagE0,116,bound,src/radar_edits/radar.cpp,gp,0x0880e3dc,0
 0x0880ea7c,empty_0880ea7c,8,raw,src/leaves/values.cpp,debug,0x08809fd0,0
 0x0880eb5c,writeFloat_0880eb5c,8,raw,src/leaves/floats.cpp,debug,0x0880eb5c,0
 0x0880ed24,leaf_0880ed24,140,raw,src/local_0880ed24/leaf.cpp,gp,0x0880ed24,0
@@ -298,6 +309,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08831598,destroyDerived_08831598,92,bound,src/clones01/destructors_gp.cpp,gp,0x08831598,0
 0x08831bf8,leaf_08831bf8,56,raw,src/local_08831bf8/leaf.cpp,gp,0x08831bf8,0
 0x08832d48,writeFloat_08832d48,8,raw,src/leaves/floats.cpp,debug,0x08832d48,0
+0x08832f40,resetCondition_08832f40,104,bound,src/state_calls/state.cpp,gp,0x08832f40,0
 0x08832fa8,restoreHingeMaximum_08832fa8,276,bound,src/frame_pose/pose.cpp,gp,0x08832fa8,0
 0x088330bc,restoreHingeMinimum_088330bc,276,bound,src/frame_pose/pose.cpp,gp,0x088330bc,0
 0x088336f4,indexModelParts_088336f4,60,bound,src/seeds09/fields_gp.cpp,gp,0x088336f4,0
@@ -517,6 +529,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08861814,constant_08861814,8,raw,src/leaves/values.cpp,debug,0x088301f4,0
 0x0886181c,constant_0886181c,8,raw,src/leaves/values.cpp,debug,0x088301f4,0
 0x08861c34,initialize_08861c34,40,bound,src/clones01/constructors_gp.cpp,gp,0x08861c34,0
+0x08861c90,addEntry_08861c90,96,bound,src/state_calls/state.cpp,gp,0x08861c90,0
 0x088623d0,destinationArgument,28,bound,src/script/script.cpp,gp,0x088623d0,1
 0x088626c0,detachThread,56,raw,src/script/script.cpp,gp,0x088626c0,1
 0x088626f8,prependThread,36,raw,src/script/script.cpp,gp,0x088626f8,1
@@ -647,6 +660,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08875058,destroyService_08875058,80,bound,src/clones01/destructors_gp.cpp,gp,0x08875058,0
 0x0887cccc,empty_0887cccc,8,raw,src/leaves/values.cpp,debug,0x08809fd0,0
 0x0887cd60,clearByte_0887cd60,8,bound,src/leaves/globals.cpp,gp,0x0887cd60,0
+0x0887d108,prepareOnce_0887d108,60,bound,src/state_calls/state.cpp,gp,0x0887d108,0
 0x0887eb38,serviceAction_0887eb38,52,bound,src/seeds07/services_gp.cpp,gp,0x0887eb38,0
 0x0887eb6c,serviceAction_0887eb6c,52,bound,src/clones07/services_gp.cpp,gp,0x0887eb6c,0
 0x0887f06c,destroyDerived_0887f06c,92,bound,src/clones01/destructors_gp.cpp,gp,0x0887f06c,0
@@ -687,6 +701,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08886548,addCounter_08886548,68,bound,src/clones03/script_gp.cpp,gp,0x08886548,0
 0x0888658c,setValue_0888658c,60,bound,src/clones03/script_gp.cpp,gp,0x0888658c,0
 0x08886710,consumeArguments_08886710,44,bound,src/clones03/script_gp.cpp,gp,0x088861c4,0
+0x088867a0,dispatchByte_088867a0,64,bound,src/script_actions/script.cpp,gp,0x088867a0,0
 0x088868b0,keepMaximum_088868b0,84,bound,src/clones03/script_gp.cpp,gp,0x088868b0,0
 0x08886904,keepMinimum_08886904,84,bound,src/seeds03/script_gp.cpp,gp,0x08886904,0
 0x08886958,keepMinimum_08886958,84,bound,src/clones03/script_gp.cpp,gp,0x08886958,0
@@ -728,6 +743,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08887b30,leaf_08887b30,80,raw,src/local_08887b30/leaf.cpp,gp,0x08887b30,0
 0x08887b80,copyLabel,48,raw,src/label_service/encoding.cpp,gp,0x08887b80,1
 0x08887cfc,leaf_08887cfc,200,raw,src/local_08887cfc/leaf.cpp,gp,0x08887cfc,0
+0x08887e54,clearGuard_08887e54,68,bound,src/state_calls/state.cpp,gp,0x08887e54,0
 0x08888050,clearByte_08888050,8,raw,src/leaves/bytes.cpp,debug,0x08888050,0
 0x08888058,clearResidentWord,8,raw,src/core/access.cpp,debug,0x08888058,0
 0x08888418,member_08888418,8,raw,src/leaves/pointers.cpp,debug,0x08888418,0
@@ -810,6 +826,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x0889e4d4,runScriptFile,48,bound,src/script_auxiliary/auxiliary.cpp,gp16,0x0889e4d4,0
 0x0889e504,runScriptChunk,48,bound,src/script_auxiliary/auxiliary.cpp,gp16,0x0889e504,0
 0x0889e534,runScriptText,72,bound,src/script_auxiliary/auxiliary.cpp,gp16,0x0889e534,0
+0x0889e57c,checkChildren_0889e57c,96,bound,src/state_calls/state.cpp,gp,0x0889e57c,0
 0x0889e6f4,destroyService_0889e6f4,80,bound,src/clones01/destructors_gp.cpp,gp,0x0889e6f4,0
 0x0889e8f8,firstModelLevel,44,bound,src/clump_tree/tree_binding.cpp,gp,0x0889e8f8,1
 0x0889e994,hasAnimation,60,bound,src/clump_tree/tree_binding.cpp,gp,0x0889e994,1
@@ -901,6 +918,8 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x088c8e10,leaf_088c8e10,100,raw,src/local_088c8e10/leaf.cpp,gp,0x088c8e10,0
 0x088c9184,writeByte_088c9184,8,raw,src/leaves/bytes.cpp,debug,0x088c9184,0
 0x088c922c,callWithObject_088c922c,32,bound,src/clones01/delegates_gp.cpp,gp,0x088c922c,0
+0x088c9e24,readSlot_088c9e24,92,bound,src/slot_updates/slots.cpp,gp,0x088c9e24,0
+0x088ca700,updateSlots_088ca700,168,bound,src/slot_updates/slots.cpp,gp,0x088ca700,0
 0x088ca7a8,constant_088ca7a8,8,raw,src/leaves/values.cpp,debug,0x088301f4,0
 0x088dc198,destroyPair_088dc198,76,bound,src/clones07/cleanup_gp.cpp,gp,0x088dc198,0
 0x088de240,leaf_088de240,120,bound,src/gp_controls/gp_088de240.cpp,gp,0x088de240,0
@@ -937,6 +956,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x088e43c8,constant_088e43c8,8,raw,src/leaves/values.cpp,debug,0x088e43c8,0
 0x088e43d0,constant_088e43d0,8,raw,src/leaves/values.cpp,debug,0x088614ac,0
 0x088e43d8,constant_088e43d8,8,raw,src/leaves/values.cpp,debug,0x088301f4,0
+0x088e4548,checkState_088e4548,84,bound,src/state_calls/state.cpp,gp,0x088e4548,0
 0x088e4a4c,growWordTripleRecords,544,bound,src/record_growth/grow.cpp,gp,0x088e4a4c,0
 0x088f3420,ageTimers,92,bound,src/game_clock/clock.cpp,gp_alias0,0x088f3420,1
 0x088f8200,destroyPair_088f8200,76,bound,src/clones07/cleanup_gp.cpp,gp,0x088dc198,0
@@ -948,6 +968,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x089041b8,forward_089041b8,28,bound,src/clones01/delegates_gp.cpp,gp,0x089041b8,0
 0x089041d4,acceptsType_089041d4,132,bound,src/clones01/types_gp.cpp,gp,0x089041d4,0
 0x089047b0,zeroByte_089047b0,20,raw,src/clones05/tags_gp.cpp,gp,0x08821bd8,0
+0x08904a3c,unlinkPair_08904a3c,104,bound,src/state_calls/state.cpp,gp,0x08904a3c,0
 0x08904aa4,leaf_08904aa4,152,raw,src/local_08904aa4/leaf.cpp,gp,0x08904aa4,0
 0x08904c10,leaf_08904c10,32,raw,src/local_08904c10/leaf.cpp,gp,0x08904c10,0
 0x08904c40,leaf_08904c40,44,raw,src/local_08904c40/leaf.cpp,gp,0x08904c40,0
@@ -959,6 +980,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x08905378,readWord_08905378,8,bound,src/leaves/globals.cpp,gp,0x08830890,0
 0x08905380,writeWord_08905380,8,raw,src/leaves/words.cpp,debug,0x08905380,0
 0x08905388,readWord_08905388,8,raw,src/leaves/words.cpp,debug,0x08905388,0
+0x0890562c,resetState_0890562c,88,bound,src/state_calls/state.cpp,gp,0x0890562c,0
 0x08905a28,identity_08905a28,8,raw,src/leaves/values.cpp,debug,0x08830794,0
 0x08905a44,leaf_08905a44,28,raw,src/local_08905a44/leaf.cpp,gp,0x08905a44,0
 0x08905a60,member_08905a60,8,raw,src/leaves/pointers.cpp,debug,0x088307ac,0
@@ -1005,6 +1027,7 @@ address,name,bytes,status,source,profile,canonical,symbolic
 0x0890819c,setPendingItem,32,bound,src/item_stream/items.cpp,gp,0x0890819c,0
 0x089081bc,requestPendingItem,236,bound,src/item_stream/items.cpp,gp,0x089081bc,0
 0x089082a8,itemSlot,32,bound,src/item_stream/items.cpp,gp,0x089082a8,0
+0x0890849c,clearItems_0890849c,112,bound,src/state_calls/state.cpp,gp,0x0890849c,0
 0x08908e78,writeWord_08908e78,8,raw,src/leaves/words.cpp,debug,0x08908e78,0
 0x08909054,readWord_08909054,8,raw,src/leaves/words.cpp,debug,0x08909054,0
 0x08909300,applyPair_08909300,44,bound,src/clones07/members_gp.cpp,gp,0x08909300,0

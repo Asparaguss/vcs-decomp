@@ -1,0 +1,35 @@
+{
+  "08807fb0": {
+    "abi": "Single ScriptThread pointer in a0, int status 0 in v0. The collector takes thread, cursor, count 1 and parameter base. The resolver returns an actor pointer and 08ac7c60 consumes it in a0.",
+    "aliasing": "Thread, pool, global parameters and actor represent live typed objects. The collector can replace the parameter value. The actor is read and written in its unsigned word view with a reload boundary at the clear call.",
+    "decision": "accept",
+    "layout": "The cursor is at offset 16, slot 0 starts at 08bc7408 and pool pointer 08badef8 is GP-relative. The flag at +460 is changed before clearTarget. The word at +640 is zeroed afterward.",
+    "ownership": "A successful first handle resolution and an actor remaining live through clearTarget are required. The root borrows the actor and does not own it. An invalid first handle is outside this contract.",
+    "readability": "The code keeps parameter collection, resolution, flag update, callback and final clear as separate statements. The shared declarations match the existing handler family.",
+    "reason": "Checked 96 bytes, seven ordered relocations, 08ac7c60 use of the actor and the same pre-call flag operation at 08819248. Original and merged source bodies agree. Both emitted objects, objdiff and links at both bases passed.",
+    "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+    "types": "The ScriptThread layout, unsigned actor word type, opaque ObjectPool and 32 signed parameter words match clones03/script_gp.cpp. The unsigned mask clears only bit 8."
+  },
+  "08808a30": {
+    "abi": "The collector receives count 3. Two separate calls to 08b65c68 pass the pool and signed handles. The task receives actor, integer 15 and the second result in a0,a1,a2. The parameter helper receives actor and a signed word. Status is 0.",
+    "aliasing": "The parameter buffer can change across calls. The second pool and handle are loaded after the first resolution, and slot 2 is loaded after assignment. No restrict assumptions separate actor and target.",
+    "decision": "accept",
+    "layout": "The cursor is the fifth thread word, parameters are at 08bc7408, +4 and +8. The only root actor write is to byte offset 460. 08ac5410 stores the supplied parameter in its own downstream path.",
+    "ownership": "The actor must remain valid through both services. The target is passed through without dereference in the root. 08acd698 tests the peer for null. No deallocation or retained ownership is asserted here.",
+    "readability": "The two resolutions have separate variables and the third parameter is visibly consumed at the end. Consolidating the declarations preserved the order and types in the submitted body.",
+    "reason": "Confirmed all 136 bytes and all 10 relocation sites in both trials, with two real links and exact objdiff. The disassembly at 08808a30 confirms reloads of pool, handle and final parameter in this order.",
+    "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+    "types": "ObjectPool is opaque. U is unsigned int and both resolved values are U pointers as in the retained task handler prototype. Applying ~256u to actor word 115 preserves the rest of the 32-bit value."
+  },
+  "088867a0": {
+    "abi": "One ScriptThread pointer enters the handler. 0886589c receives the cursor address, count 1 and shared parameter pointer. The single integer argument passed to 08991514 is narrowed to the low byte. Status is 0.",
+    "aliasing": "The collector receives the actual cursor subobject and separate parameter storage. Reading slot 0 only after collection allows its prior contents to be replaced.",
+    "decision": "accept",
+    "layout": "Cursor offset 16 agrees with the existing script thread. The parameter base uses the high and low fields for 08bc7408. Only the first collected word is consumed.",
+    "ownership": "The current thread and global parameter array must remain valid. The dispatch helper receives a scalar and the wrapper neither retains nor releases the input pointer.",
+    "readability": "The renamed dispatchByte entry describes the narrowing done here and retains the original statement order. The shared declarations are ordinary C linkage without code-generation shortcuts.",
+    "reason": "Compared the renamed body to the original handler, the collector ABI and callee 08991514. Both 64-byte trial objects preserve the five relocation sites. Rechecked the actual linked results and normalized objdiff.",
+    "source_sha256": "fd18d287684aeaa3f5a190120e948a2bc5d5196f967b4a3306a23b6ef365bbe0",
+    "types": "The shared U and int types preserve the 32-bit thread and parameter representation. The signed parameter is masked with 255 before forwarding. The downstream function masks a0 and checks it against 16."
+  }
+}

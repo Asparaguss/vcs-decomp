@@ -1,0 +1,286 @@
+{
+  "audit": "ff94fcb011ba3eecb63fc717c583d5f3f0e1cf3a0321b9b2b5abcfe206d69155",
+  "baseline": 232,
+  "boundaries": {
+    "validateLink": [
+      "0880e450",
+      84,
+      "16fb87f64e8fec91a7aad9db8a01488b0b03a78f60ba081957542076ad133ab0"
+    ]
+  },
+  "caller_hash": "Per-caller SHA-256 over full indexed bodies, with each direct call site recorded in sites.",
+  "constants": {},
+  "controls": {
+    "src/radar/radar_draw.cpp": "1bb03872edea8e0e2e9329e75d0dc86e6cac356fa8369bf137c1d5de459ee789"
+  },
+  "credit": 0,
+  "data": [],
+  "dependencies": {},
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Packed low half below 75 or -1. Radar object live through byte 6851.",
+  "effects": "Call arguments, order, GP, SP, saved registers, writes and output are modeled in the separate cases.",
+  "excluded": {},
+  "functions": {
+    "setLinkAlpha": "0880e374",
+    "setLinkFlag2": "0880e2f8",
+    "setLinkFlag8": "0880e1d8",
+    "setLinkFlagE0": "0880e3dc",
+    "setLinkMarker": "0880e240",
+    "setLinkWord": "0880e29c"
+  },
+  "generator": {
+    "mkproof.py": "e4bc5c198306ababe6f7d54cc849480c3cb7642c8371ff4c663d259dfcf83c80",
+    "spec": "976bbb4f2805417006dcec975f31ac4e33588649b790a2fbbdb4f7f0f61f6b11"
+  },
+  "helper_data": {},
+  "helper_relocs": {},
+  "helpers": {},
+  "imports": {
+    "validateLink": "0880e450"
+  },
+  "inputs": "8d83d9a1bcb82833be8d938f5d26652d5567fb05a584e41094a4a9c9e014e8b9",
+  "local_helpers": {},
+  "object_sha": "dd9e163949c94decb475b7fa71a23ae4fe9ceb2cad7550ca6a935f912777296f",
+  "peers": [],
+  "profiles": {
+    "radar.cpp": "gp"
+  },
+  "relocs": {
+    "setLinkAlpha": [
+      [
+        20,
+        4,
+        "validateLink"
+      ]
+    ],
+    "setLinkFlag2": [
+      [
+        20,
+        4,
+        "validateLink"
+      ]
+    ],
+    "setLinkFlag8": [
+      [
+        20,
+        4,
+        "validateLink"
+      ]
+    ],
+    "setLinkFlagE0": [
+      [
+        20,
+        4,
+        "validateLink"
+      ]
+    ],
+    "setLinkMarker": [
+      [
+        20,
+        4,
+        "validateLink"
+      ]
+    ],
+    "setLinkWord": [
+      [
+        20,
+        4,
+        "validateLink"
+      ]
+    ]
+  },
+  "roots": {
+    "0880e1d8": {
+      "callers": {
+        "08823b0c": [
+          268,
+          "7c1118341cc8113e85da267e66488133b0d007ef6ea439f6776f9c64482b037a"
+        ]
+      },
+      "size": 104,
+      "stock": "0746e0bf31d4923cc1b9897913f330357b24e2110097cf6dec1ddbf9b6dc5c14"
+    },
+    "0880e240": {
+      "callers": {
+        "08823b0c": [
+          268,
+          "7c1118341cc8113e85da267e66488133b0d007ef6ea439f6776f9c64482b037a"
+        ],
+        "0887eba0": [
+          508,
+          "8f0ef2a484d1bc32b50b54cf7e956d5699f9246b0f47df96800612cc8a88074e"
+        ],
+        "0887ed9c": [
+          508,
+          "0046f91287b3c1efc7aa028c77271de13dce66194e689e9bf25587d9ca89ba5a"
+        ],
+        "08a79310": [
+          376,
+          "fde10143fb05e12056078a29b9bd9d5aa3ecb8352d19fc849ee9a5db5334e02d"
+        ],
+        "08a79488": [
+          376,
+          "609c0e0ea5ae0a03cc5d0388bdce408914a61a9d94d8098c36ff9377ae7e6468"
+        ],
+        "08a79600": [
+          376,
+          "544443f7cdba4ed9d379c6fde6c5cc59a268284090a7912ca692fccb00d219b6"
+        ],
+        "08a798ac": [
+          376,
+          "9ec7f7d2bf78c380f764b1608d9a8ac4f5e8490206470f2ab6804d7ef88ee8b8"
+        ],
+        "08b16340": [
+          240,
+          "fa7aa3e2a2f1dfcbcf260240486bd65dfeafed3be70d41c7a41478b456c80536"
+        ],
+        "08b24acc": [
+          680,
+          "bf79cb6bac30370c55a3a12aefebd34b7bfe76d740a39e3c2d85be38cb7177bd"
+        ],
+        "08b24d74": [
+          348,
+          "1dbc1906fb421e9ef2b5a8b7e2c2b968476134e291abbcdd5f54747989d798cb"
+        ],
+        "08b25630": [
+          1496,
+          "224a6b04d8d3de6d5be83a105f45a2014cc2781aaf3363b918fde3a9f90cdccc"
+        ]
+      },
+      "size": 92,
+      "stock": "b8d805e8975a787a3c0df0dd42c96c59dfd98dcac23acfbe14fb13516afd5d19"
+    },
+    "0880e29c": {
+      "callers": {
+        "08a78b98": [
+          100,
+          "ac6cfbfdd19627affd25d3a2da9e6999c3595a7f3f1b8067c7dc8b273fba1248"
+        ]
+      },
+      "size": 92,
+      "stock": "dc26ca2449409ae1f7b0805462112ab4c6a0a2873bf37203de403018de98afeb"
+    },
+    "0880e2f8": {
+      "callers": {
+        "08a78bfc": [
+          100,
+          "398911fb28cee461a5d5c20e1a63d374504f14094f5895f2a85756276132aa8d"
+        ]
+      },
+      "size": 124,
+      "stock": "82a80bdd43d2df21d5d1a9bd61bf3d7082773e44697a902f360e103b7e250b44"
+    },
+    "0880e374": {
+      "callers": {
+        "08823b0c": [
+          268,
+          "7c1118341cc8113e85da267e66488133b0d007ef6ea439f6776f9c64482b037a"
+        ],
+        "08a78db4": [
+          100,
+          "d7ad98e5ab97b637f9d8c6d993cfbff6ecdae8303aca9530444b0d85594bb3e5"
+        ],
+        "08a78e18": [
+          268,
+          "12749da52e1235cb0a935fc0b7852026d5681d3cbc9b6f8ba2df0a35efdda8f2"
+        ],
+        "08a78f24": [
+          268,
+          "8e0b5f1413d90a1e8233c476863b5ca5781fcf584388dc61cc02137ca4fbbfd9"
+        ],
+        "08a79030": [
+          268,
+          "18a8dd4770f690c69f164288a376800021a6ee7198ca7d038ce0a20524f4b7b7"
+        ],
+        "08a7913c": [
+          368,
+          "b829e44341bd3e62cd8f84b47453a4c2f78c51dd9c6637d91f1831ffeb71e4ef"
+        ],
+        "08a79778": [
+          308,
+          "40a971da440ecea67523c0b451bf490d94fa8071649bec8c5752abb6d23a42f3"
+        ],
+        "08b24924": [
+          424,
+          "831d9dc363435bf15dea293dfac58151ede0479bc0337ba87ae379d784b4b09e"
+        ],
+        "08b24acc": [
+          680,
+          "bf79cb6bac30370c55a3a12aefebd34b7bfe76d740a39e3c2d85be38cb7177bd"
+        ],
+        "08b24d74": [
+          348,
+          "1dbc1906fb421e9ef2b5a8b7e2c2b968476134e291abbcdd5f54747989d798cb"
+        ],
+        "08b25630": [
+          1496,
+          "224a6b04d8d3de6d5be83a105f45a2014cc2781aaf3363b918fde3a9f90cdccc"
+        ]
+      },
+      "size": 104,
+      "stock": "36f7ee9e0c9566cb3e0beb7ebef47814b71c5136161c36d7543aa50778a31d38"
+    },
+    "0880e3dc": {
+      "callers": {
+        "08a792ac": [
+          100,
+          "28c80e2b03a547befa6167849780c58c8c7a088770407c222a82f6848a5c29e1"
+        ]
+      },
+      "size": 116,
+      "stock": "edf42f96357887204a34a66acaa4c7f8e9e45b22a46145a9fd47131fb500357f"
+    }
+  },
+  "sites": {
+    "0880e1d8": [
+      "08823bb4"
+    ],
+    "0880e240": [
+      "08823bd8",
+      "0887ecd8",
+      "0887ed30",
+      "0887ed5c",
+      "0887eed4",
+      "0887ef2c",
+      "0887ef58",
+      "08a7943c",
+      "08a795b4",
+      "08a7972c",
+      "08a799d8",
+      "08b16408",
+      "08b24bc8",
+      "08b24e74",
+      "08b25774",
+      "08b25818"
+    ],
+    "0880e29c": [
+      "08a78bdc"
+    ],
+    "0880e2f8": [
+      "08a78c40"
+    ],
+    "0880e374": [
+      "08823bfc",
+      "08a78df8",
+      "08a78ee8",
+      "08a78ff4",
+      "08a79100",
+      "08a79264",
+      "08a7986c",
+      "08b249dc",
+      "08b24bec",
+      "08b24e98",
+      "08b25798",
+      "08b2583c",
+      "08b25bb0"
+    ],
+    "0880e3dc": [
+      "08a792f0"
+    ]
+  },
+  "source": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+  "symbolic_review": [],
+  "trial_inputs": "cfe40e44f84ae19e838dadda2b352e445f35f7d67147b5e90e834a478e0458bd",
+  "trial_summary": "9abf016d2c732a075c1e8b0816634d46008b8ccb791e355e43f173684d313360",
+  "uncredited": {}
+}

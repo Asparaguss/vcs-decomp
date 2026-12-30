@@ -1,0 +1,469 @@
+{
+  "audit": "ff94fcb011ba3eecb63fc717c583d5f3f0e1cf3a0321b9b2b5abcfe206d69155",
+  "baseline": 232,
+  "boundaries": {
+    "checkChild_08a1a2ec": [
+      "08a1a2ec",
+      92,
+      "f584af7083f1233ecb784718f41e72b07d23dd46f5ae29a6813a7f238e88377a"
+    ],
+    "findEntry_08861bfc": [
+      "08861bfc",
+      56,
+      "b32c56bd71690b510bf5c2a94e8e1799aa2f649bac792b5c2aa7e086a879e4de"
+    ],
+    "guardActive_08aabb88": [
+      "08aabb88",
+      44,
+      "f0d7b050d4fb3a952d2b102f96a15b762dce25ce55d5e936e8a6442020cea6fc"
+    ],
+    "next_08b24720": [
+      "08b24720",
+      48,
+      "0d441c68cdb6b5eb2dfd2723e69f316afaac3f83925126b0cb19e72587b3ef79"
+    ],
+    "prepareFields_0887d228": [
+      "0887d228",
+      104,
+      "00e4d3b9419adefb44d15f2884b56394e9cb3a4d61f315d6a4a68a65f1fc59a3"
+    ],
+    "prev_08b246f0": [
+      "08b246f0",
+      48,
+      "89c6da944eb6f55e7753ca2e9fea3ae8c629d59263bb9851482ea664d44f6895"
+    ],
+    "readCondition_08b0d940": [
+      "08b0d940",
+      12,
+      "ff6302554bf340e06c97db22c67d33c25e43858a7971fd180165007d8db4cdcf"
+    ],
+    "releaseGuard_08aabaf4": [
+      "08aabaf4",
+      60,
+      "cefa03569d29c80397c25f2cc019ad016fd9d1127ce213d914e2f347710964ab"
+    ],
+    "releaseItem": [
+      "08a40c70",
+      196,
+      "2b442ee577517235a489f2a4aac999a39de503b08b056e16576c46f35f78ec4a"
+    ],
+    "selectItem_08907f9c": [
+      "08907f9c",
+      228,
+      "ddaec1296a9536598b9e1dd4b24770b7833ade28d09e9063a50d2401f4e927db"
+    ],
+    "setPair_0890816c": [
+      "0890816c",
+      48,
+      "ea014eeba7115816a87397e48c3612e55a3ec0a46d272706725a3e5660c31aaa"
+    ],
+    "setState_0890f28c": [
+      "0890f28c",
+      60,
+      "e84307d6631fc3c8311e9fd2c91c363496fe1b5558d6a554cdfe0c1dc17232c3"
+    ],
+    "stateReady_08906de4": [
+      "08906de4",
+      84,
+      "d266e563c510c126635afbda6a944da989709c52452ec0651731194443656159"
+    ],
+    "writeCondition_08b0d904": [
+      "08b0d904",
+      60,
+      "40ee7e53692d6235f352bd47af2648de36042b3f7a172a27ce23fa0a066c0ada"
+    ]
+  },
+  "caller_hash": "Per-caller SHA-256 over full indexed bodies, with each direct call site recorded in sites.",
+  "constants": {},
+  "controls": {
+    "src/item_stream/items.cpp": "edef613d4efc4940f68965497164e25a98e3a5aeab43a88b8085fb9e32e46104"
+  },
+  "credit": 0,
+  "data": [],
+  "dependencies": {},
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Aligned live receiver, nonoverlapping views unless explicitly aliased in tests. Calls are service boundaries.",
+  "effects": "Call arguments, order, GP, SP, saved registers, writes and output are modeled in the separate cases.",
+  "excluded": {},
+  "functions": {
+    "addEntry_08861c90": "08861c90",
+    "checkChildren_0889e57c": "0889e57c",
+    "checkState_088e4548": "088e4548",
+    "clearGuard_08887e54": "08887e54",
+    "clearItems_0890849c": "0890849c",
+    "prepareOnce_0887d108": "0887d108",
+    "resetCondition_08832f40": "08832f40",
+    "resetState_0890562c": "0890562c",
+    "unlinkPair_08904a3c": "08904a3c"
+  },
+  "generator": {
+    "mkproof.py": "e4bc5c198306ababe6f7d54cc849480c3cb7642c8371ff4c663d259dfcf83c80",
+    "spec": "2e72f7b1aa7fa1812cd7966cd8b583a97f9e87a6b52b11c8a4c8288f08bc41d3"
+  },
+  "helper_data": {},
+  "helper_relocs": {},
+  "helpers": {},
+  "imports": {
+    "checkChild_08a1a2ec": "08a1a2ec",
+    "findEntry_08861bfc": "08861bfc",
+    "guardActive_08aabb88": "08aabb88",
+    "next_08b24720": "08b24720",
+    "prepareFields_0887d228": "0887d228",
+    "prev_08b246f0": "08b246f0",
+    "readCondition_08b0d940": "08b0d940",
+    "releaseGuard_08aabaf4": "08aabaf4",
+    "releaseItem": "08a40c70",
+    "selectItem_08907f9c": "08907f9c",
+    "setPair_0890816c": "0890816c",
+    "setState_0890f28c": "0890f28c",
+    "stateReady_08906de4": "08906de4",
+    "writeCondition_08b0d904": "08b0d904"
+  },
+  "inputs": "8d83d9a1bcb82833be8d938f5d26652d5567fb05a584e41094a4a9c9e014e8b9",
+  "local_helpers": {},
+  "object_sha": "f3b3b2caa1aeb7bb1aaee03530c7a90d77195be19f00877f4598ab6fee9c3c82",
+  "peers": [],
+  "profiles": {
+    "state.cpp": "gp"
+  },
+  "relocs": {
+    "addEntry_08861c90": [
+      [
+        32,
+        4,
+        "findEntry_08861bfc"
+      ]
+    ],
+    "checkChildren_0889e57c": [
+      [
+        24,
+        4,
+        "checkChild_08a1a2ec"
+      ]
+    ],
+    "checkState_088e4548": [
+      [
+        24,
+        4,
+        "stateReady_08906de4"
+      ]
+    ],
+    "clearGuard_08887e54": [
+      [
+        24,
+        4,
+        "guardActive_08aabb88"
+      ],
+      [
+        40,
+        4,
+        "releaseGuard_08aabaf4"
+      ]
+    ],
+    "clearItems_0890849c": [
+      [
+        24,
+        4,
+        "selectItem_08907f9c"
+      ],
+      [
+        48,
+        4,
+        "releaseItem"
+      ],
+      [
+        84,
+        4,
+        "setPair_0890816c"
+      ]
+    ],
+    "prepareOnce_0887d108": [
+      [
+        40,
+        4,
+        "prepareFields_0887d228"
+      ]
+    ],
+    "resetCondition_08832f40": [
+      [
+        28,
+        4,
+        "readCondition_08b0d940"
+      ],
+      [
+        64,
+        4,
+        "writeCondition_08b0d904"
+      ]
+    ],
+    "resetState_0890562c": [
+      [
+        28,
+        4,
+        "setState_0890f28c"
+      ]
+    ],
+    "unlinkPair_08904a3c": [
+      [
+        20,
+        4,
+        "next_08b24720"
+      ],
+      [
+        32,
+        4,
+        "prev_08b246f0"
+      ]
+    ]
+  },
+  "roots": {
+    "08832f40": {
+      "callers": {
+        "08ae8650": [
+          72,
+          "9b5857fc15dd38276787817d5a9ae980a84ccc939f98527f1ec685b1f8a2d631"
+        ]
+      },
+      "size": 104,
+      "stock": "61586e158ab56c58fc16d53f521a2983b7a2908529157bd51f3124e9ac6d67dc"
+    },
+    "08861c90": {
+      "callers": {
+        "08a118a0": [
+          504,
+          "2f3bfaf64b91e463c7da130c303fa084d9948482fc4dc4e394c712d78d4ea52b"
+        ],
+        "08a11fac": [
+          496,
+          "0bdb072082cab8a7228ac5367b03d5f26a3a6cb4829602934a3ec0043df631f7"
+        ],
+        "08ae6aac": [
+          512,
+          "42f5a66b67ddceb2f0e030d0f5f05c9d00a9356507455739de8eba626d811548"
+        ],
+        "08aebee8": [
+          1432,
+          "9237302c650bd158bf821b261a19775ca0762d1b6481fa65de8ec4c8cfd43f00"
+        ],
+        "08b27530": [
+          552,
+          "3bc39906d01617459727dd8b567bd5fd3d37d65ad708cfb530f509b30cbd992c"
+        ],
+        "08b29514": [
+          684,
+          "d899d82586293209317728bda22c81a835e70011a762aabcbe7fc7f38760719f"
+        ],
+        "08b297c0": [
+          768,
+          "0ff1564297e419d35f2753e2bd383e595945ade18f4e9304f3fee8937f5874ab"
+        ],
+        "08b2b7d0": [
+          692,
+          "863882b2a5a85ac0fbbc202afdc230977558cda1e4850c4e6b83b4e4d4bd2dbc"
+        ],
+        "08b2d458": [
+          528,
+          "3e8d16159c8d20716632a280036470f87c7a2e06d8e66f099d6e3aac63e45eb5"
+        ],
+        "08b2d668": [
+          492,
+          "6f6e22c3b3cb70da1547859b19f48ba67950089dbf82ca8388051fbf4139d7f1"
+        ],
+        "08b2e1a0": [
+          740,
+          "3229a13c8ab2fb8aad12cf172b55511664e8b9a97969bfdc8967e884acb3c8c6"
+        ],
+        "08b2e760": [
+          616,
+          "979b5451137ff8e778ad556c5c4961b230bb665a0365c36612f28acf58aa6d7e"
+        ],
+        "08b2ef40": [
+          632,
+          "a450268333186eaa045e4fa0e8440aae8cef8304252f12146f230458d61b3c1b"
+        ],
+        "08b2f350": [
+          616,
+          "dc0eedb322e945f1d68a70eb3e36508ade100063a41edda1cab327bfb28d7c5a"
+        ],
+        "08b31844": [
+          992,
+          "18857c3674f4e81134513d90d4777d49853ae0a14ecb534091e8865392ca8833"
+        ],
+        "08b31c24": [
+          1088,
+          "becbed7d0fc5a795689e46da0d0960b550ccda748f78f4642c74961982e730dd"
+        ],
+        "08b32064": [
+          1052,
+          "ca9d7e9a550341efcd46678255d55375bba3ec2322098bcdfb8571e84e5a03b6"
+        ],
+        "08b32974": [
+          968,
+          "a257534e37bc3255146cc486e466dcfa717e93d96bcde7875908bcf4631511d8"
+        ]
+      },
+      "size": 96,
+      "stock": "37fced91964011419f34fc77c29569f61e9afaf94290b1f3b657c479221cd869"
+    },
+    "0887d108": {
+      "callers": {
+        "0887d43c": [
+          1176,
+          "535277ed7c891a9c510959faed3ea5db26abab978fb06c1711baa9f0d7e481e4"
+        ]
+      },
+      "size": 60,
+      "stock": "ff7d73ca92650b00494d28095318321c9c41c409dc4c90cc7b86232058a3e385"
+    },
+    "08887e54": {
+      "callers": {
+        "089b6e14": [
+          216,
+          "28b305a789f8b762a20e9478841e13c889ab1adb8fdc08c0418e754fa0b6a53b"
+        ]
+      },
+      "size": 68,
+      "stock": "03f5ac75633efd1262d50c893837ef4d667541fd6534584ae6101a85a7e0a429"
+    },
+    "0889e57c": {
+      "callers": {
+        "0898b354": [
+          212,
+          "fc07f3f59a895db44fac6d92713779080fae70d03b62e6034cda297db0aee905"
+        ]
+      },
+      "size": 96,
+      "stock": "fafc585be2a318caf0129510966a4eb91c49f516c5f550948bf7270bdc7200d8"
+    },
+    "088e4548": {
+      "callers": {
+        "088e5190": [
+          1420,
+          "6ad99b17ddc15ab0c9f3790f2c2f05129469df9e8a6fbcf3cbe2437a35366511"
+        ]
+      },
+      "size": 84,
+      "stock": "870526a756057f03ea3daf661157ad0895c3f1417bac76217dd060e6ac55b4a6"
+    },
+    "08904a3c": {
+      "callers": {
+        "0890486c": [
+          104,
+          "fe0222e377969bf85d604c304f641e05f0654dd4b3d0d88a9a01ab2c558295d4"
+        ]
+      },
+      "size": 104,
+      "stock": "1574ae0217acbb9164e5a7cee4c8edb3f09066ae4595117bc68c292a7101743b"
+    },
+    "0890562c": {
+      "callers": {
+        "08905684": [
+          192,
+          "b052b32a76e1c17c4346a09ac68c31b8d2e1dd740a6389b65cbda7cfc57e11cc"
+        ],
+        "08905744": [
+          192,
+          "607709a6b5741fb0e83c17b036d800f0a74bc9f5ee3e856f388afd26e2052322"
+        ],
+        "08905824": [
+          280,
+          "d3bad561ba820a0767e07f8fec1e3599e7e47eba4d680431030abf9f30efdf16"
+        ]
+      },
+      "size": 88,
+      "stock": "34adae159f6101e4d033d24829137e879b99b88d82574a0389a45ccf42c6f40f"
+    },
+    "0890849c": {
+      "callers": {
+        "0884c9c8": [
+          288,
+          "6304d5244083199aa081678d0807d433ac03e490bcd890171486db06aa9fc33c"
+        ],
+        "088f79bc": [
+          1076,
+          "a303772c94cc6a325b77aa533be373dffa131ad68ec0a7217ab340323e43e037"
+        ],
+        "08905fec": [
+          768,
+          "528c7564d26115a06d51a06ca878f55dcf05461c7d84bef8466c2b75185ee59c"
+        ],
+        "0896740c": [
+          2852,
+          "b1337d6410a4bf0310d6b9b4759c81dc3e574349d5f0a20ec91e1fbde20bae1a"
+        ],
+        "08968320": [
+          616,
+          "1a57ea22e46cc7534c6331b770c5c5c16f42eb8a523e43c6d8883d08012ceefe"
+        ],
+        "08b2bfa0": [
+          144,
+          "8ea3f76b07422a2b5c6f670dd29b13dad8174fe5040ae45565810b2e2bd3c9cf"
+        ]
+      },
+      "size": 112,
+      "stock": "9e2b851d00bdf6158f608d3f68335ee2d76c9ec97aa88526612a13df348e7451"
+    }
+  },
+  "sites": {
+    "08832f40": [
+      "08ae867c"
+    ],
+    "08861c90": [
+      "08a11a58",
+      "08a1215c",
+      "08ae6c54",
+      "08aec438",
+      "08b27694",
+      "08b27708",
+      "08b2974c",
+      "08b29a5c",
+      "08b2ba24",
+      "08b2d614",
+      "08b2d804",
+      "08b2e410",
+      "08b2e954",
+      "08b2f144",
+      "08b2f520",
+      "08b31be8",
+      "08b3200c",
+      "08b3242c",
+      "08b32cd8"
+    ],
+    "0887d108": [
+      "0887d544",
+      "0887d768"
+    ],
+    "08887e54": [
+      "089b6e3c"
+    ],
+    "0889e57c": [
+      "0898b384"
+    ],
+    "088e4548": [
+      "088e54e0"
+    ],
+    "08904a3c": [
+      "089048a0"
+    ],
+    "0890562c": [
+      "089056b4",
+      "08905774",
+      "0890589c"
+    ],
+    "0890849c": [
+      "0884cac4",
+      "088f7db4",
+      "089060e0",
+      "089675e4",
+      "08967a80",
+      "08967b94",
+      "08968478",
+      "08b2c014"
+    ]
+  },
+  "source": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+  "symbolic_review": [],
+  "trial_inputs": "4004e45a974dd95b7b172826fbdd42eccd8cda4ac547a6519cef8eae76fd65b2",
+  "trial_summary": "6597fe6ffe40ba3f485803f94ee0b9c1ce05b549567ba2c787b84a9bc06ef8c3",
+  "uncredited": {}
+}

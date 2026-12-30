@@ -1,0 +1,181 @@
+{
+  "audit": "ff94fcb011ba3eecb63fc717c583d5f3f0e1cf3a0321b9b2b5abcfe206d69155",
+  "baseline": 232,
+  "boundaries": {
+    "dispatchByte_089867f8": [
+      "089867f8",
+      152,
+      "174dbf132dddaff79819a3744bfda43da7bca43cae60a56e78137a42855d978a"
+    ],
+    "dispatchValue_08987958": [
+      "08987958",
+      684,
+      "842c9a9be082ceaa753e0a152fd1d0aa6c119cd5d16f11c8f12380d46e43a1a5"
+    ]
+  },
+  "caller_hash": "Per-caller SHA-256 over full indexed bodies, with each direct call site recorded in sites.",
+  "constants": {},
+  "controls": {},
+  "credit": 0,
+  "data": [],
+  "dependencies": {},
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Three signed integer dispatch wrappers with low-byte selection.",
+  "effects": "Call arguments, order, GP, SP, saved registers, writes and output are modeled in the separate cases.",
+  "excluded": {},
+  "functions": {
+    "dispatchDefault": "0880a330",
+    "dispatchLowByte": "0880a288",
+    "dispatchSelected": "0880a390"
+  },
+  "generator": {
+    "mkproof.py": "e4bc5c198306ababe6f7d54cc849480c3cb7642c8371ff4c663d259dfcf83c80",
+    "spec": "6749a7e812c0a129a415cc11445ae31aa3ff2632cf12842e7d606de0a3f0154a"
+  },
+  "helper_data": {},
+  "helper_relocs": {},
+  "helpers": {},
+  "imports": {
+    "dispatchByte_089867f8": "089867f8",
+    "dispatchValue_08987958": "08987958"
+  },
+  "inputs": "8d83d9a1bcb82833be8d938f5d26652d5567fb05a584e41094a4a9c9e014e8b9",
+  "local_helpers": {},
+  "object_sha": "5efebd581d54a130c21c6a53f140df734afebfd52971986d25a2627170416b77",
+  "peers": [],
+  "profiles": {
+    "selectors.cpp": "gp"
+  },
+  "relocs": {
+    "dispatchDefault": [
+      [
+        12,
+        4,
+        "dispatchValue_08987958"
+      ]
+    ],
+    "dispatchLowByte": [
+      [
+        12,
+        4,
+        "dispatchByte_089867f8"
+      ]
+    ],
+    "dispatchSelected": [
+      [
+        24,
+        4,
+        "dispatchValue_08987958"
+      ]
+    ]
+  },
+  "roots": {
+    "0880a288": {
+      "callers": {
+        "088c686c": [
+          624,
+          "e35f3b322e8a0a83096b5acefb85235f395d010936b51245a7175517af564bef"
+        ],
+        "088cad84": [
+          928,
+          "dacfeb8de94daec589dff39fde9b2f5271620fc6b0f09263efade8bbbfe65a06"
+        ],
+        "088cb7b0": [
+          5612,
+          "94ab5588889e9da894a2df3c6d1e30c58d2e9be6818ba29a545a7ec56c2ffcd1"
+        ],
+        "088ccd9c": [
+          1984,
+          "26b530411acbbee78cbd0aa838e7cc6e35f2707c18d51fe890a97b71bb3af026"
+        ],
+        "088cdba4": [
+          2736,
+          "7218c282120b14b97bb686cdd03b15fe0beeea002d5b942d082a1d431a56fb91"
+        ],
+        "088d3090": [
+          6752,
+          "51221abcef29cd86dc11eeb5037faaac6b7f8f51aba451a1ec9e56ed80f0935c"
+        ],
+        "088d4af0": [
+          11692,
+          "3148233ba8593578012553854d580e94b002f7669dfae5c9f02678c0bdca0827"
+        ],
+        "088d8c28": [
+          4468,
+          "79173c6843bbb8a5a67cc0d1955204009f31aacc7bfef7f3ab8b5833a4bc9443"
+        ],
+        "089b6e14": [
+          216,
+          "28b305a789f8b762a20e9478841e13c889ab1adb8fdc08c0418e754fa0b6a53b"
+        ],
+        "089b8068": [
+          96,
+          "d91edeadfcddd14204a78dd8418ac16e68bd0381bc7b576254d6336007e12063"
+        ]
+      },
+      "size": 32,
+      "stock": "b43408af78e86d9acb58e982cb5e80f055d3731fe34221f68f6a96fafdde6e6e"
+    },
+    "0880a330": {
+      "callers": {
+        "088ca814": [
+          1392,
+          "e6986f39cde95492cde3497bf5ab6513228a60fd8911014b21a4447fcc2420c8"
+        ]
+      },
+      "size": 32,
+      "stock": "38b4351f34075226d23ec6a4afe07a10e431dae1a5a829a28784ecc18c261436"
+    },
+    "0880a390": {
+      "callers": {
+        "088ca814": [
+          1392,
+          "e6986f39cde95492cde3497bf5ab6513228a60fd8911014b21a4447fcc2420c8"
+        ],
+        "088db3c4": [
+          1860,
+          "fdb8e5c8bdb4acc8c87f97b6b2cbcb99ca5eae7a462980017d6a660f67f4a2ea"
+        ]
+      },
+      "size": 56,
+      "stock": "57d8a7634bc86bc49f22d54b459f5edce1feae2e2759fd4cb73667c9ec1aca4e"
+    }
+  },
+  "sites": {
+    "0880a288": [
+      "088c68b4",
+      "088cadc4",
+      "088cadec",
+      "088caf4c",
+      "088cb960",
+      "088cb9ac",
+      "088cbec8",
+      "088cce04",
+      "088cdd20",
+      "088d3aac",
+      "088d3b60",
+      "088d3c04",
+      "088d65bc",
+      "088d65f8",
+      "088d6740",
+      "088d677c",
+      "088d688c",
+      "088d68c8",
+      "088d9214",
+      "089b6e90",
+      "089b8084"
+    ],
+    "0880a330": [
+      "088ca9dc"
+    ],
+    "0880a390": [
+      "088ca9c4",
+      "088db4a0"
+    ]
+  },
+  "source": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+  "symbolic_review": [],
+  "trial_inputs": "df942765fff676b45e3b4f896214cf17bfbc20a9142e263f69ad7b7351a2e77f",
+  "trial_summary": "a19995ddc0d51258411f154024949c78414962bb586b5e17c11dbf8b39e75c2f",
+  "uncredited": {}
+}

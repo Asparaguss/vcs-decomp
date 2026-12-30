@@ -26,11 +26,11 @@ python tools/check.py --reference /path/to/ULUS10160_EBOOT.BIN
 | Address of the first instruction | `0x08804000` |
 | File offset of the first instruction | `0x80` |
 
-The tool verifies the whole module digest before reading the 3,232 target ranges in [progress.csv](../progress.csv). This establishes the identity of the comparison target, including the four ranges still being worked on.
+The tool verifies the whole module digest before reading the 3,255 target ranges in [progress.csv](../progress.csv). This establishes the identity of the comparison target, including the four ranges still being worked on.
 
 ## 3. Compare compiler output
 
-The checkpoint uses the unmodified **SN Systems PSP SNC 1.2.7503.0** toolchain. The compiler version and global settings used to build the retail game remain unconfirmed. This snapshot records 24 [compiler profiles](../config/profiles.json) across 590 C++ translation units.
+The checkpoint uses the unmodified **SN Systems PSP SNC 1.2.7503.0** toolchain. The compiler version and global settings used to build the retail game remain unconfirmed. This snapshot records 24 [compiler profiles](../config/profiles.json) across 595 C++ translation units.
 
 On Windows, with your own installation of the checkpoint compiler, run a single translation unit first. Replace the sample path with the path to your driver.
 
@@ -59,7 +59,7 @@ The comparison covers named entries in the index. It does not compare the entire
 
 ## Checkpoint verification
 
-The [verification runner](../verification/run.py) replays the tests for checkpoint **0232**. It rebuilds the prior baseline, stages the six reviewed groups, checks the review records, runs both clean builds and independent audits, and executes the original guest challenges, corruption tests and regressions. Independent human or agent review is still required for any new source or harness. A replay awards no new credit.
+One invocation of the [verification runner](../verification/run.py) rebuilds the 0230 baseline, verifies **0232** with its six reviewed groups, then uses that result as the baseline for the five groups added in **0234**. Each checkpoint requires its own review records, two clean builds, independent audits, guest tests, corruption checks and regressions. Independent human or agent review is still required for any new source or harness. A replay awards no new credit.
 
 ### Disc compatibility
 
@@ -115,7 +115,7 @@ Place the following inputs outside the checkout. The runner checks the [pinned S
 | [objdiff 3.8.3](https://github.com/encounter/objdiff/releases/tag/v3.8.3) | Windows x86-64 CLI executable |
 | [Zig 0.13.0](https://ziglang.org/download/#release-0.13.0) | Windows x86-64 `zig.exe` |
 
-Keep paths short for the legacy assembler. Choose a new work directory outside the clone on a Windows drive visible to WSL, with at least 15 GB free. The following command uses the same `$disc` arguments as above.
+Keep paths short for the legacy assembler. Choose a new work directory outside the clone on a Windows drive visible to WSL. Allow about 25 GB of free space for the baseline, both checkpoints and temporary files. The following command uses the same `$disc` arguments as above.
 
 ```powershell
 python -I -B verification/run.py @disc `
@@ -126,7 +126,7 @@ python -I -B verification/run.py @disc `
 
 To select a specific distribution, append `--wsl-distro Ubuntu` to the full command, substituting the name from `wsl.exe --list --verbose`. A preflight selection applies only to that invocation. Append `--compatible-disc` if the separate compatibility check succeeded.
 
-Success creates `passed.json` in the work directory and records the distribution under `wsl_distro`. On failure, inspect `b/logs` for the baseline or `c/logs` for the current checkpoint. Keep the whole directory private. It contains local inputs, compiler tools, test programs and diagnostic output. Reruns require a fresh directory.
+After both checkpoints pass, the runner writes `passed.json` in the work directory. Its `checkpoints` field contains separate results for 0232 and 0234. The `wsl_distro` field records the selected distribution. On failure, inspect `b/logs` for the 0230 baseline, `c/logs` for 0232 or `d/logs` for 0234. Keep the whole directory private. It contains local inputs, compiler tools, test programs and diagnostic output. Reruns require a fresh directory.
 
 The [verification manifest](../verification/manifest.json) pins the harness and fixtures. Original instruction and memory views are regenerated from the supplied module. Twelve historical SNC object fixtures are included for the independent audit. All non-debug sections, symbols, instructions and relocations are checked across checkouts. Same-directory repeat builds retain the original timestamp-only exception. Guest result markers depend on local provenance. The runner checks each fresh marker and the full guest image, accounting for the changing token only in diagnostic strings during a separate historical comparison.
 
@@ -190,6 +190,11 @@ A faulty implementation that assumes four occupied slots passes the first case. 
 
 Maintainers repeat the full build twice without caches, audit both outputs independently, compare the stable files and confirm that no previous match was lost. Deliberate corruptions must be rejected and all regression suites must pass before the checkpoint receives credit.
 
-The 0231/0232 builds agreed on 607 stable files. Both audits passed. The new groups passed 1,224 pilot checks and 816 linked checks. All 3,557 deliberately corrupted preflight inputs were rejected. Six corruption suites and 140 regression checks across 11 suites passed.
+| Clean builds | Stable files in agreement | Pilot checks passed | Linked checks passed | Preflight inputs rejected as expected |
+| --- | ---: | ---: | ---: | ---: |
+| 0231 and 0232 | 607 | 1,224 | 816 | 3,557 |
+| 0233 and 0234 | 612 | 1,020 | 680 | 369 |
 
-These tests cover selected routines with modeled dependencies. The startup tests assume aligned input. This checkpoint includes no whole-game run, hardware validation or complete executable rebuild.
+Both independent audits passed for each pair of builds. Each checkpoint also passed six corruption suites and 140 regression checks across 11 suites.
+
+These tests cover selected routines with modeled dependencies. The startup tests assume aligned input. Neither checkpoint includes a whole-game run, hardware validation or complete executable rebuild.

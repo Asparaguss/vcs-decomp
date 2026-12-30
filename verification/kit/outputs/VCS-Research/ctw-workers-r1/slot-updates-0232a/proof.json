@@ -1,0 +1,93 @@
+{
+  "audit": "ff94fcb011ba3eecb63fc717c583d5f3f0e1cf3a0321b9b2b5abcfe206d69155",
+  "baseline": 232,
+  "boundaries": {
+    "refreshSlot_088db3c4": [
+      "088db3c4",
+      1860,
+      "fdb8e5c8bdb4acc8c87f97b6b2cbcb99ca5eae7a462980017d6a660f67f4a2ea"
+    ]
+  },
+  "caller_hash": "Per-caller SHA-256 over full indexed bodies, with each direct call site recorded in sites.",
+  "constants": {},
+  "controls": {},
+  "credit": 0,
+  "data": [],
+  "dependencies": {},
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Live writable slot buffer through byte 26319. Index is an unsigned byte.",
+  "effects": "Call arguments, order, GP, SP, saved registers, writes and output are modeled in the separate cases.",
+  "excluded": {},
+  "functions": {
+    "readSlot_088c9e24": "088c9e24",
+    "updateSlots_088ca700": "088ca700"
+  },
+  "generator": {
+    "mkproof.py": "e4bc5c198306ababe6f7d54cc849480c3cb7642c8371ff4c663d259dfcf83c80",
+    "spec": "a17a2b9667d87d5ac9c6e05523774895e4a613e6828f43b91139fb507e43aac2"
+  },
+  "helper_data": {},
+  "helper_relocs": {},
+  "helpers": {},
+  "imports": {
+    "refreshSlot_088db3c4": "088db3c4"
+  },
+  "inputs": "8d83d9a1bcb82833be8d938f5d26652d5567fb05a584e41094a4a9c9e014e8b9",
+  "local_helpers": {},
+  "object_sha": "9d3569975bd4232a0d1f99c06f2db4c0d05d7b1ffd346d6ecde13a94ed7860b9",
+  "peers": [],
+  "profiles": {
+    "slots.cpp": "gp"
+  },
+  "relocs": {
+    "readSlot_088c9e24": [
+      [
+        48,
+        4,
+        "refreshSlot_088db3c4"
+      ]
+    ],
+    "updateSlots_088ca700": [
+      [
+        36,
+        4,
+        "refreshSlot_088db3c4"
+      ]
+    ]
+  },
+  "roots": {
+    "088c9e24": {
+      "callers": {
+        "08a065d8": [
+          64,
+          "ea8c562d54ec58b29c96fc501abd4dbf766f4bef493e0a1400556e3608896229"
+        ]
+      },
+      "size": 92,
+      "stock": "19cc38b77ae18eeacfcf60dec0265339d6a20a8294fdfcf0fef035f9a9e7c01c"
+    },
+    "088ca700": {
+      "callers": {
+        "089b760c": [
+          640,
+          "4aa371f7d3e76b2645d06cb2aa3c60e85c15bb41a3eb7569fe1acee3dead7cc2"
+        ]
+      },
+      "size": 168,
+      "stock": "97d8dbf2fb3b445bac9aa00e94636a11e52658694470926a1ecaee2000c343c6"
+    }
+  },
+  "sites": {
+    "088c9e24": [
+      "08a065f8"
+    ],
+    "088ca700": [
+      "089b7804"
+    ]
+  },
+  "source": "7930da096cebc47eb1e4275077fe19b4a6fe251e390f6c020f03594488671288",
+  "symbolic_review": [],
+  "trial_inputs": "34ddbba7fc5af4eda7212a71121e385acfb05caa1a27fd3822a7d2d12e6cdd2b",
+  "trial_summary": "ee8c094b63142ce69c769ce69807516f6d0c6168b9bb07e73a4a48716420e86a",
+  "uncredited": {}
+}

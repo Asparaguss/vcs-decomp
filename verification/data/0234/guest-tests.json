@@ -1,0 +1,27 @@
+{
+  "action-selectors-0232a": {
+    "original": "43dc1ccac67b6bf4d252daa4f9e07ac911b74ffb2deb673d17713ff89e53c4eb",
+    "portable": "8ccaf0318785d14e7bd510d8d8c337549ae1ddcd8ade63990d95f828bfe06bba",
+    "tests": "fc6b8ff0361e500ef55ee3e01bbe00077f57e0675964c5a1aba5e3ce34c12d52"
+  },
+  "radar-edits-0232a": {
+    "original": "dd67f4621f2750bead0eeeca15d43c56a04581126ac30e8bac7bff3ff571b92f",
+    "portable": "a75b75b53c127aee32d03f8760f5f2a6c608a3e212d5f707c024657addffa6bc",
+    "tests": "954cd16cd58b9b6b98d739b65e54075e7b9cacdf5fb62fa9fb8fb457174952a7"
+  },
+  "script-actions-0232a": {
+    "original": "fe3818cc90679270761653596a1308225e1f44f500736e2c2d6b87c62ed1ba50",
+    "portable": "8904e26b9ce9eba57b4b827b30c515bdce3dad7670333d95d589a4127505c118",
+    "tests": "34854cebc3b49c46d7921bdc6962b1fb325f0de5175ec181633fbf5c62e288d6"
+  },
+  "slot-updates-0232a": {
+    "original": "e94dfbb661ca8a2f817ca0042450c844b7749c1fb73a8cfd8901fa074d583c80",
+    "portable": "b3ebdb51c0e2f9cc56ebb4cb02f9e5e801f82f081e5c6a6730fb6feecc4e95ea",
+    "tests": "f9f1b307bee401f29050efc55367578033909f158501ea49e4112f465273cac1"
+  },
+  "state-calls-0232a": {
+    "original": "135e92969ea7cf8a17547d235b6a651871b1e52ba488996e05be0f7fa9a1d151",
+    "portable": "af4d9e56ac69997c8277f8114626acaba660f4fe2ecc1be3c79945398710eeff",
+    "tests": "45464c68b48a3f2deeeac10a71bd9e9d6f8419eb70082eafe3ae316cf98cf6f7"
+  }
+}

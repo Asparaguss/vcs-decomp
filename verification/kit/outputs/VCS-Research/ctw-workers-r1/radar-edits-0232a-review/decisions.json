@@ -1,0 +1,68 @@
+{
+  "0880e1d8": {
+    "abi": "08823bb4 supplies the radar pointer from gp+0x16dc, packed a1 and a2=1. The unsigned byte is masked into s1 while validateLink at 0880e450 receives a0/a1. No caller result is required.",
+    "aliasing": "The signed byte load and store target the same flags member after validation. The function caches the input bit, never a pre-call flags value.",
+    "decision": "accept",
+    "layout": "The unified view starts 75 links at 624. A 48-byte stride and flags offset 32 give 0x290+48*i. The validator uses generation at 0x29a+48*i and returns -1 or the bounded slot under the handle contract.",
+    "ownership": "The live aligned radar is borrowed for the edit. The caller must supply -1 or a low half below 75 because validation does not bound the index. Rejection leaves flags untouched.",
+    "readability": "Flag8 names the mask. Clearing just bit 3 and replacing it with the low bit of v is explicit, including the zero case.",
+    "reason": "The submitted member edit and byte parameter survive consolidation. Both gp trials bind the sole +0x14 call to 0880e450, match stock and both links, and score exact in objdiff.",
+    "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+    "types": "Unsigned Byte agrees with andi 255. Signed flags promote before masking. The shifted operand is 0 or 1, and retaining bit 7 keeps the final signed-byte value representable."
+  },
+  "0880e240": {
+    "abi": "16 direct calls include 08823bd8 loading a1 from the handle and a2=15. The full third word is retained across the two-argument validator at 0880e450. Void matches use by the caller.",
+    "aliasing": "The only write is an sb to the marker after validation. No wider read or store aliases alpha or the adjacent generation halfword.",
+    "decision": "accept",
+    "layout": "Marker at link+41 plus the common 0x270 start gives 0x299+48*i. The generation begins at +42. The expanded trailing radar fields do not affect that offset.",
+    "ownership": "A live slot remains owned by the radar. The packed low half must select 0..74 unless the packed word is -1. A stale generation yields no marker write.",
+    "readability": "The explicit -1 guard separates failed validation from the single named marker assignment. The body is unchanged from the submission.",
+    "reason": "The service and narrow store sequence match both repeated gp trials. The one JAL at +0x14 resolves to 0880e450. Reference, dual-base slices and normalized objdiff all agree.",
+    "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+    "types": "v is a 32-bit int. Narrowing to signed char is target-defined outside its signed range. The pinned SNC emits low-byte sb, exactly as observed, without relying on signed arithmetic overflow."
+  },
+  "0880e29c": {
+    "abi": "08a78bdc loads the full third word from 4(s0) and replaces v0 after the call. The edit passes self and the packed value to 0880e450, preserving a2 in s0 across validation.",
+    "aliasing": "The int store uses the first declared link member, with no reinterpretation of the adjacent kind, handle or generation fields. Validation precedes that store.",
+    "decision": "accept",
+    "layout": "The word begins at 0x270+48*i. Both the start and stride are multiples of four, satisfying sw alignment for a properly aligned radar.",
+    "ownership": "The operation replaces a scalar on borrowed storage. It assumes a sentinel or low half within the 75-slot array. No slot is acquired or released and a rejected handle causes no write.",
+    "readability": "word0 accurately describes the observed field without assigning undocumented meaning. The guard exposes exactly when the assignment occurs.",
+    "reason": "The unchanged submitted word assignment yields one +0x14 relocation to 0880e450 and one aligned sw on success. Both gp trials match all bytes, linked slices at both bases and objdiff.",
+    "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+    "types": "The int member and int value carry the same 32-bit word. There is no narrowing, pointer construction, shift or value arithmetic."
+  },
+  "0880e2f8": {
+    "abi": "08a78c40 passes a full lw into a2. The caller sets its own v0 afterward. self and packed go to 0880e450, with the original a2 saved for a full-word comparison to 1.",
+    "aliasing": "Both branches read and modify the same signed flags byte after the validator returns. One branch clears bit 1 and returns, preventing the set branch from undoing it.",
+    "decision": "accept",
+    "layout": "The two paths use identical lb and sb positions at self+0x290+48*i. The common flags member is at +32 in the same 48-byte link as the generation at +42.",
+    "ownership": "Only a validated borrowed entry is edited. The -1 sentinel and generation failure are no-ops. The caller must keep nonsentinel low indices below 75.",
+    "readability": "The explicit equality check accurately records the inverted behavior. It makes the distinction between 1 and a nonzero value such as 257 visible.",
+    "reason": "The original branch and return structure remains intact. Both gp trials preserve the +0x14 JAL to 0880e450, exact full-word comparison and both byte updates. Both linked bases and objdiff pass.",
+    "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+    "types": "A 32-bit int is essential for the equality test. Promoted signed flags retain their sign bit when only bit 1 changes, so both results fit signed char."
+  },
+  "0880e374": {
+    "abi": "13 direct calls include 08823bfc with a2=3. The 16-byte frame preserves the radar and full input across validateLink(self, packed) at 0880e450. No return value is consumed.",
+    "aliasing": "The override byte is read after the service even on validation failure. On success alpha alone is stored. Override, marker and generation occupy disjoint bytes.",
+    "decision": "accept",
+    "layout": "The combined Radar declaration resolves the prior competing definitions. Links end at 4224, padding reaches byte 6851 (0x1ac3), and alpha is at 624+48*i+40 (0x298+48*i).",
+    "ownership": "A readable live radar through byte 6851 is required even with packed=-1. Other low halves must be below 75. The edit borrows the object and skips the store on stale or sentinel handles.",
+    "readability": "The named override is checked between validation and the -1 guard, faithfully keeping the unusual read order. The larger shared type is isolated in clean_radar_edits.",
+    "reason": "The merged type matches this submission's long view and resolves the earlier layout hold. Both gp objects retain the sole +0x14 call to 0880e450 and post-call lbu. Linked slices and objdiff are exact.",
+    "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+    "types": "An unsigned byte tests any nonzero override. Assigning the int to unsigned alpha keeps the low eight bits by defined conversion, or stores exactly 1 under override."
+  },
+  "0880e3dc": {
+    "abi": "08a792f0 supplies a2 from a word load. The caller replaces v0 afterward. The callee preserves the input as a full word across the a0/a1 validator call at 0880e450.",
+    "aliasing": "The post-validation read and write are to a single flags byte. No old flag bits are cached across the call and no neighboring fields are overwritten.",
+    "decision": "accept",
+    "layout": "Link base 0x270 plus signed flags at +0x20 gives 0x290. The stock shift/add index multiplies by 48. The result is within the common 75-link array for accepted handles.",
+    "ownership": "The radar is borrowed and never retained. The validator returns -1 for sentinel or generation mismatch. Other low halves must be less than 75 before calling it.",
+    "readability": "The E0 mask and low-three-bit extraction clearly separate preserved bits 0..4 and replaced bits 5..7. The guard retains the original early return.",
+    "reason": "The submitted byte-cast and mask expression survives merging. Both gp trials show the exact +0x14 service relocation, shift and sb, matching stock, both link bases and normalized objdiff.",
+    "source_sha256": "ae023915c8a2f8a60193a65970707a250af1e55dede020775be8dd55a884cfb4",
+    "types": "Byte conversion followed by &7 bounds the left shift to 0..224. Assignment to signed char may narrow outside its signed range. Both pinned SNC trials implement the target low-byte result."
+  }
+}

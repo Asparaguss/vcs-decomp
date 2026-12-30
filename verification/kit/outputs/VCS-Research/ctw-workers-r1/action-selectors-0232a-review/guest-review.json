@@ -1,0 +1,467 @@
+{
+  "cases": 27,
+  "contract_sha256": "b6e3b72eea69dd5bb6ef2fda4746bfb5739edcdc90f8e030c3bcabaa7621ea6c",
+  "credit": 0,
+  "decision": "accept",
+  "dependencies": {
+    "outputs/VCS-Research/headless-r1/runtime/PPSSPPHeadless": "607c909e19130801fa42ba3445ea3c7b16cd553ddf33f10749809ed4081a6711",
+    "outputs/VCS-Research/headless-r1/runtime/assets.zip": "4b8af5f4ece7d3598192e7495bac18f624527cbc8c99a27d9f99b2b6de054866",
+    "outputs/VCS-Research/snc-stack-vcs-r1/retained-guest/guest.py": "b815d1964ee311744b3bb121483c4f7ff1bcaab53639d678d40948ef7a70d5ac",
+    "outputs/VCS-Research/whole-engine-r1/lifted/blocks.py": "d3232eff4b2205c503aeeea1ace601c7aced2d66540129e3fc755e2f0b8b2d04",
+    "outputs/VCS-Research/whole-engine-r1/lifted/offsets.json": "70c6a5f3016d4401b55130f6d1a124716574cf155db747e7810af7b4f8116702",
+    "work/vcs/engine/clean/tools/linux_session.py": "2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53",
+    "work/vcs/engine/clean/tools/objects.py": "34ac5f600ebf7b29fcf3e170aa07437af46e08e9988bfb5d1df5bbdf95c262bd",
+    "work/vcs/engine/clean/tools/reference.py": "f49b55e64b903a8d7aaca45402fb423081a4ca5600e2c61e6fc594ff86e0dcd4",
+    "work/vcs/engine/clean/tools/regression_batch.py": "8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84",
+    "work/vcs/engine/reconstructed/stock_vm.py": "d15b4f445120a73ae5bd971075bd1d5d80691f94e52c197a81ee4c9d36a6b535",
+    "work/vcs/headless/bench.py": "b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb",
+    "work/vcs/headless/make_cases.py": "c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd"
+  },
+  "effects_pin": "4fc4f0c53e50005beb0b4aaed74801ebce7f1908cfa4d12e9d3a133eb67f60c4",
+  "exercise": {
+    "credit": 0,
+    "images": {
+      "stock-01": 34,
+      "trial-01": 34,
+      "trial-02": 34
+    },
+    "observed_effects": "4fc4f0c53e50005beb0b4aaed74801ebce7f1908cfa4d12e9d3a133eb67f60c4",
+    "offline_only": true,
+    "rows_per_base": 27,
+    "supplied_effects_checked": true
+  },
+  "files": {
+    "ps_inputs.py": "43dc1ccac67b6bf4d252daa4f9e07ac911b74ffb2deb673d17713ff89e53c4eb",
+    "ps_packets.py": "f60909aeb40b12123ec9e57aa9c0edb487e40e9951cd609a81c73322b48b918a",
+    "ps_rows.py": "27580ca26495189ccae3b953348f9cc7dc5be523ee3c76186d64e9b4a1d6ca5e",
+    "run_cached.py": "f3c13a993c3668a804e4555e0b0f52c9ad2b3716ebe8a5e1aa626052855ed981",
+    "verify.py": "2cc6c3c5bc930e16dc39b1933074439b903bf153d3f9d050960d3d421ad75796"
+  },
+  "generator": "83ab13df2cbd2ac2fef715eda9ec997c6cf09558f7d8763454f176af1efc0dab",
+  "images": 102,
+  "independent_review": {
+    "bases": {
+      "08804000": {
+        "calls_per_root": {
+          "dispatchDefault": 8,
+          "dispatchLowByte": 8,
+          "dispatchSelected": 6
+        },
+        "instruction_words": {
+          "dispatchDefault": 8,
+          "dispatchLowByte": 8,
+          "dispatchSelected": 14
+        },
+        "mutations": {
+          "Default sends 254": {
+            "new": "340500fe",
+            "offset": "0x10",
+            "old": "340500ff",
+            "root": "dispatchDefault",
+            "rows": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "via": "argument"
+          },
+          "Default truncates the full argument": {
+            "new": "30a400ff",
+            "offset": "0x4",
+            "old": "00a02025",
+            "root": "dispatchDefault",
+            "rows": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "via": "argument"
+          },
+          "Low byte passes the full argument": {
+            "new": "00a02025",
+            "offset": "0x4",
+            "old": "30a400ff",
+            "root": "dispatchLowByte",
+            "rows": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "via": "argument"
+          },
+          "Low byte selects the other service": {
+            "new": "0e261e56",
+            "offset": "0xc",
+            "old": "0e2619fe",
+            "root": "dispatchLowByte",
+            "rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "via": "service"
+          },
+          "Low byte uses the ignored receiver": {
+            "new": "308400ff",
+            "offset": "0x4",
+            "old": "30a400ff",
+            "root": "dispatchLowByte",
+            "rows": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "via": "argument"
+          },
+          "Selected accepts tag 8": {
+            "new": "28a70009",
+            "offset": "0x8",
+            "old": "28a70008",
+            "root": "dispatchSelected",
+            "rows": [
+              19,
+              24
+            ],
+            "via": "overrun"
+          },
+          "Selected forgets to mask upper bits": {
+            "new": "00000000",
+            "offset": "0x4",
+            "old": "30a500ff",
+            "root": "dispatchSelected",
+            "rows": [
+              21,
+              23
+            ],
+            "via": "service"
+          },
+          "Selected ignores a2": {
+            "new": "00000000",
+            "offset": "0x14",
+            "old": "00c02025",
+            "root": "dispatchSelected",
+            "rows": [
+              16,
+              17,
+              18,
+              21,
+              22,
+              23
+            ],
+            "via": "argument"
+          },
+          "Selected rejects tag 7": {
+            "new": "28a70007",
+            "offset": "0x8",
+            "old": "28a70008",
+            "root": "dispatchSelected",
+            "rows": [
+              18,
+              22,
+              23
+            ],
+            "via": "service"
+          },
+          "Selected returns 1 for rejection": {
+            "new": "34020001",
+            "offset": "0x28",
+            "old": "00001025",
+            "root": "dispatchSelected",
+            "rows": [
+              19,
+              20,
+              24,
+              25,
+              26
+            ],
+            "via": "return"
+          },
+          "Selected truncates reply to a byte": {
+            "new": "304200ff",
+            "offset": "0x24",
+            "old": "00000000",
+            "root": "dispatchSelected",
+            "rows": [
+              16,
+              18
+            ],
+            "via": "return"
+          }
+        },
+        "per_row_negative_controls": 16,
+        "positive_rows": 27,
+        "raw_root_sha256s": {
+          "dispatchDefault": "16b47a227eb81bf7d9c2cfd93374fbaf14b4cbee5448889ee617b86088ae1a26",
+          "dispatchLowByte": "2107526b3c8daaceef2244e55ab7ae8a14c875519b41bcac4634f79c0827fb4f",
+          "dispatchSelected": "51056dd0d2a3985d4aa3ec573ca2dc7085d19d30b7b7b0f5bbb83f8e5c15220b"
+        },
+        "root_calls": 22
+      },
+      "0880c000": {
+        "calls_per_root": {
+          "dispatchDefault": 8,
+          "dispatchLowByte": 8,
+          "dispatchSelected": 6
+        },
+        "instruction_words": {
+          "dispatchDefault": 8,
+          "dispatchLowByte": 8,
+          "dispatchSelected": 14
+        },
+        "mutations": {
+          "Default sends 254": {
+            "new": "340500fe",
+            "offset": "0x10",
+            "old": "340500ff",
+            "root": "dispatchDefault",
+            "rows": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "via": "argument"
+          },
+          "Default truncates the full argument": {
+            "new": "30a400ff",
+            "offset": "0x4",
+            "old": "00a02025",
+            "root": "dispatchDefault",
+            "rows": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "via": "argument"
+          },
+          "Low byte passes the full argument": {
+            "new": "00a02025",
+            "offset": "0x4",
+            "old": "30a400ff",
+            "root": "dispatchLowByte",
+            "rows": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "via": "argument"
+          },
+          "Low byte selects the other service": {
+            "new": "0e263e56",
+            "offset": "0xc",
+            "old": "0e2639fe",
+            "root": "dispatchLowByte",
+            "rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "via": "service"
+          },
+          "Low byte uses the ignored receiver": {
+            "new": "308400ff",
+            "offset": "0x4",
+            "old": "30a400ff",
+            "root": "dispatchLowByte",
+            "rows": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "via": "argument"
+          },
+          "Selected accepts tag 8": {
+            "new": "28a70009",
+            "offset": "0x8",
+            "old": "28a70008",
+            "root": "dispatchSelected",
+            "rows": [
+              19,
+              24
+            ],
+            "via": "overrun"
+          },
+          "Selected forgets to mask upper bits": {
+            "new": "00000000",
+            "offset": "0x4",
+            "old": "30a500ff",
+            "root": "dispatchSelected",
+            "rows": [
+              21,
+              23
+            ],
+            "via": "service"
+          },
+          "Selected ignores a2": {
+            "new": "00000000",
+            "offset": "0x14",
+            "old": "00c02025",
+            "root": "dispatchSelected",
+            "rows": [
+              16,
+              17,
+              18,
+              21,
+              22,
+              23
+            ],
+            "via": "argument"
+          },
+          "Selected rejects tag 7": {
+            "new": "28a70007",
+            "offset": "0x8",
+            "old": "28a70008",
+            "root": "dispatchSelected",
+            "rows": [
+              18,
+              22,
+              23
+            ],
+            "via": "service"
+          },
+          "Selected returns 1 for rejection": {
+            "new": "34020001",
+            "offset": "0x28",
+            "old": "00001025",
+            "root": "dispatchSelected",
+            "rows": [
+              19,
+              20,
+              24,
+              25,
+              26
+            ],
+            "via": "return"
+          },
+          "Selected truncates reply to a byte": {
+            "new": "304200ff",
+            "offset": "0x24",
+            "old": "00000000",
+            "root": "dispatchSelected",
+            "rows": [
+              16,
+              18
+            ],
+            "via": "return"
+          }
+        },
+        "per_row_negative_controls": 16,
+        "positive_rows": 27,
+        "raw_root_sha256s": {
+          "dispatchDefault": "d9b0e66eafea402c930289df05128f5952e62ead778f518aee725199b9defb8c",
+          "dispatchLowByte": "15f3b130bc3dcf865bc56c458d1573511907ba383bbaf1e33c6f4459749860ff",
+          "dispatchSelected": "37d8add7b7b8ed11e3fad614dcd6fe8f6cabaa07213aeaca3659b5a5e93fa417"
+        },
+        "root_calls": 22
+      }
+    },
+    "checks": [
+      "Compared the five files to the pinned contract and templates byte for byte and verified the compact sorted generator digest, input proof, reader, model inclusion, oracle, and supplied effects. The independent stock PRX, both GP objects, all nine direct call fixups across these groups, both link bases and objdiff were reviewed separately against the staged sources.",
+      "Regenerated all 34 images per origin offline in memory. All effects match across stock and both trials. Each row has sixteen distinct single-bit disagreements. The generated validation requires an unchanged positive input and exactly the prescribed difference for each negative image. The receipt code requires CPU 333 MHz, the pinned runtime and all 68 interpreter and JIT checks per origin.",
+      "Independently interpreted packet instructions from each wrapper call through the embedded root, service bridge and observer to the caller's result and cursor stores. Compared complete measured slot bytes, ordered root stores, ordinary reads, service PC, arguments, return site, SP and GP. Tracked instruction fetches for every root. The same linked root bytes were independently verified for both trials at each base. The generated lifted replay additionally poisons volatile state at service boundaries.",
+      "Mutation tests replace one root instruction at fetch time only in this offline interpreter. Each change must cause a mismatch in the recorded slot region or branch to the trace failure label at each base. Listed row indices are zero-based, with the same witnesses at both bases. No on-disk executable was altered.",
+      "Each base exercises 8 low-byte rows, 8 full-word default rows and 11 selector rows. Six selected calls succeed and five reject locally with zero. Every event has the contracted two word arguments and returns a scripted 32-bit result. The only root write is the saved return address.",
+      "The cases distinguish full and truncated values, argument positions, service identity, 255 defaults, the 7/8 boundary, high-bit and negative selector inputs and the full signed return range. Rejection permits no observer entry and advancing either cursor is visible in the complete slot.",
+      "All 30 root words were fetched. Eleven injected faults were detected at both bases, including the trace failure for a new call on selector 8 and missing calls when 7 is rejected. Return truncation and the wrong service both produce observable slot differences."
+    ],
+    "contract_sha256": "b6e3b72eea69dd5bb6ef2fda4746bfb5739edcdc90f8e030c3bcabaa7621ea6c",
+    "credit": 0,
+    "decision": "accept",
+    "decision_scope": "Accept this exact generator for subsequent verification.",
+    "effects": "4fc4f0c53e50005beb0b4aaed74801ebce7f1908cfa4d12e9d3a133eb67f60c4",
+    "exercise": {
+      "credit": 0,
+      "images": {
+        "stock-01": 34,
+        "trial-01": 34,
+        "trial-02": 34
+      },
+      "observed_effects": "4fc4f0c53e50005beb0b4aaed74801ebce7f1908cfa4d12e9d3a133eb67f60c4",
+      "offline_only": true,
+      "rows_per_base": 27,
+      "supplied_effects_checked": true
+    },
+    "files": {
+      "ps_inputs.py": "43dc1ccac67b6bf4d252daa4f9e07ac911b74ffb2deb673d17713ff89e53c4eb",
+      "ps_packets.py": "f60909aeb40b12123ec9e57aa9c0edb487e40e9951cd609a81c73322b48b918a",
+      "ps_rows.py": "27580ca26495189ccae3b953348f9cc7dc5be523ee3c76186d64e9b4a1d6ca5e",
+      "run_cached.py": "f3c13a993c3668a804e4555e0b0f52c9ad2b3716ebe8a5e1aa626052855ed981",
+      "verify.py": "2cc6c3c5bc930e16dc39b1933074439b903bf153d3f9d050960d3d421ad75796"
+    },
+    "generator": "83ab13df2cbd2ac2fef715eda9ec997c6cf09558f7d8763454f176af1efc0dab",
+    "generator_pin": "83ab13df2cbd2ac2fef715eda9ec997c6cf09558f7d8763454f176af1efc0dab",
+    "group": "action-selectors-0232a",
+    "limitations": [
+      "Both external dispatchers are observed services. Scripted replies stress word forwarding and do not claim these exact values are produced by real game state. The unused first slot is tested as a PSP argument word and no receiver semantics are inferred.",
+      "Offline source and fixture review only. The bounded packet interpreter stops before the guest comparison loop. It does not test PSP boot, actual CPU speed or JIT behavior. The full PPSSPPHeadless campaigns and checkpoint gates are still required."
+    ],
+    "model_sha256": "ffd95f5395ae85d7bc91e7b31620762b4abacb631b20e681cdb6d790010ded6c",
+    "mutation_count_per_base": 11,
+    "offline_only": true,
+    "origins": {
+      "stock-01": {
+        "controlled_differences": 864,
+        "images": 34,
+        "manifest": "ce33a4352a5be10d597e11b71e9f287aa82b8868269c8938827d2052365bd6c9"
+      },
+      "trial-01": {
+        "controlled_differences": 864,
+        "images": 34,
+        "manifest": "a9291a70fe3404c9d837af1a9b06f36026d32db270dfe92ba4f127ad93bf11c7"
+      },
+      "trial-02": {
+        "controlled_differences": 864,
+        "images": 34,
+        "manifest": "354763273f6b8c1a8c978420ca81cef3f006305f965f5cdb09c8a149bad2bf14"
+      }
+    },
+    "proof": "00ea381d43de0ae7db27c8c8a09bb2991ab124708a66b51345aaafea856d5506",
+    "reviewer": "review_wave_start"
+  },
+  "independent_review_sha256": "71c2754aabf79381f18d7de50087d375bf41d3ed46d05d627a00705200eb0310",
+  "inputs": "df942765fff676b45e3b4f896214cf17bfbc20a9142e263f69ad7b7351a2e77f",
+  "proof": "00ea381d43de0ae7db27c8c8a09bb2991ab124708a66b51345aaafea856d5506",
+  "reviewer": "review_wave_start",
+  "scope": "Offline guest validation at both link bases with modeled service boundaries. Live interpreter and JIT checks required separately.",
+  "source": "a9ff73a0f5293debf7062b0239f7974fd07350b2985e9c85d5d8c0fe5933f8fe",
+  "summary": "a19995ddc0d51258411f154024949c78414962bb586b5e17c11dbf8b39e75c2f"
+}

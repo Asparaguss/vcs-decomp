@@ -74,9 +74,9 @@ def report(rows):
     m1 = {r["canonical"]: int(r["bytes"]) for r in exact}
     m2 = {r["canonical"]: int(r["bytes"]) for r in exact if r["symbolic"] == "1"}
     totals = len(rows), len(exact), matched, raw, sum(m1.values()), sum(m2.values())
-    require(totals == (3232, 3228, 479276, 47764, 470932, 202132),
-            f"Checkpoint 0232 totals differ: {totals}")
-    print(f"0232   {matched:,} / {EXECUTABLE:,} executable bytes ({matched / EXECUTABLE:.4%})")
+    require(totals == (3255, 3251, 481396, 47764, 473052, 202132),
+            f"Checkpoint 0234 totals differ: {totals}")
+    print(f"0234   {matched:,} / {EXECUTABLE:,} executable bytes ({matched / EXECUTABLE:.4%})")
     print(f"       {len(exact):,} exact entries, {len(rows) - len(exact)} unmatched")
     print(f"       {raw:,} raw + {matched - raw:,} bound bytes")
     print(f"       {sum(m1.values()):,} M1 bytes, {sum(m2.values()):,} M2 bytes")

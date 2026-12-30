@@ -1,0 +1,1140 @@
+{
+  "cases": 46,
+  "contract_sha256": "63b235c0973a1a0d7fe4425c4bd191943117952e78155d1520a9bd1d780dd6f4",
+  "credit": 0,
+  "decision": "accept",
+  "dependencies": {
+    "outputs/VCS-Research/headless-r1/runtime/PPSSPPHeadless": "607c909e19130801fa42ba3445ea3c7b16cd553ddf33f10749809ed4081a6711",
+    "outputs/VCS-Research/headless-r1/runtime/assets.zip": "4b8af5f4ece7d3598192e7495bac18f624527cbc8c99a27d9f99b2b6de054866",
+    "outputs/VCS-Research/snc-stack-vcs-r1/retained-guest/guest.py": "b815d1964ee311744b3bb121483c4f7ff1bcaab53639d678d40948ef7a70d5ac",
+    "outputs/VCS-Research/whole-engine-r1/lifted/blocks.py": "d3232eff4b2205c503aeeea1ace601c7aced2d66540129e3fc755e2f0b8b2d04",
+    "outputs/VCS-Research/whole-engine-r1/lifted/offsets.json": "70c6a5f3016d4401b55130f6d1a124716574cf155db747e7810af7b4f8116702",
+    "work/vcs/engine/clean/tools/linux_session.py": "2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53",
+    "work/vcs/engine/clean/tools/objects.py": "34ac5f600ebf7b29fcf3e170aa07437af46e08e9988bfb5d1df5bbdf95c262bd",
+    "work/vcs/engine/clean/tools/reference.py": "f49b55e64b903a8d7aaca45402fb423081a4ca5600e2c61e6fc594ff86e0dcd4",
+    "work/vcs/engine/clean/tools/regression_batch.py": "8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84",
+    "work/vcs/engine/reconstructed/stock_vm.py": "d15b4f445120a73ae5bd971075bd1d5d80691f94e52c197a81ee4c9d36a6b535",
+    "work/vcs/headless/bench.py": "b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb",
+    "work/vcs/headless/make_cases.py": "c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd"
+  },
+  "effects_pin": "e6a0e32da1d5aa13115465e306abbf92d75a8dee3f5c62d15650d8fb2484d53c",
+  "exercise": {
+    "credit": 0,
+    "images": {
+      "stock-01": 34,
+      "trial-01": 34,
+      "trial-02": 34
+    },
+    "observed_effects": "e6a0e32da1d5aa13115465e306abbf92d75a8dee3f5c62d15650d8fb2484d53c",
+    "offline_only": true,
+    "rows_per_base": 46,
+    "supplied_effects_checked": true
+  },
+  "files": {
+    "pt_inputs.py": "135e92969ea7cf8a17547d235b6a651871b1e52ba488996e05be0f7fa9a1d151",
+    "pt_packets.py": "8e02a5377dc6bde7fc71e53244e0dabcc2bcf5de896b273ddb140d1a088690d5",
+    "pt_rows.py": "317bcd565ce3ceebe4c8b6695be33ad00e5e10afa0e1e9633c1b31f518c691e3",
+    "run_cached.py": "7991672e21e42f66ed1ffb634b5cf63cc2b57d0714d96745a72580372dd3aaac",
+    "verify.py": "b04d653f0298f727148ff00c2ed58365e621329bfe7aa59a4a1ea91206674498"
+  },
+  "generator": "2cc9111121f5955814d640b4e639ece077bd12f4e9d2d24e4123a3db36802635",
+  "images": 102,
+  "independent_review": {
+    "check_script_sha256": "5a0080be7ddf89bbfb1fdb1f4745b1a48d91c3b4c883910b8115cff1e83b9b69",
+    "checks": [
+      "Rehashed the 5 projected guest files, contract, model, proof, private 0232 audit, trial inputs, normalized objects, summaries, source, full callers at 37 direct sites and bodies behind all 14 boundaries. Verified 16-byte frames and spill slots from the actual prologues.",
+      "Projected only the local reviewed Python modules. Rebuilt 34 different images per origin in memory and checked their hashes, generator digest and effects. The relocated stock and both trials supplied identical linked bodies at each base. No live runner was started.",
+      "Reviewed the fixture packet validator, pinned retained guest, reader, verifier and cache launcher. Calls preserve shifted GP and adjusted SP. The fixtures log arguments, return sites, four pre-call words, scripted replies and edits. The slot check covers bytes, frame remnants, preserved registers, guards and negative fault locations.",
+      "Cross-checked per-case outcomes against the nine wrapper contracts and lifted stock replay. At each base all 45 root blocks and 14 service sites executed, with 73 service events. All 46 rows independently reproduced 16 distinct one-bit faults each. No helper, global, callback or copied-code substitution was present.",
+      "Replayed all clean cases before injection, with an inert subclass, and again after restoring the original class. Only explicit row-identified mismatches in order, events, writes, reads or result counted as mutant rejections. Every variant had to be rejected by the same cases for the same reasons at both bases."
+    ],
+    "contract_sha256": "63b235c0973a1a0d7fe4425c4bd191943117952e78155d1520a9bd1d780dd6f4",
+    "coverage": {
+      "08804000": {
+        "blocks": 45,
+        "cases": 46,
+        "faults": 736,
+        "rows_per_root": {
+          "addEntry_08861c90": 5,
+          "checkChildren_0889e57c": 4,
+          "checkState_088e4548": 10,
+          "clearGuard_08887e54": 4,
+          "clearItems_0890849c": 2,
+          "prepareOnce_0887d108": 6,
+          "resetCondition_08832f40": 5,
+          "resetState_0890562c": 5,
+          "unlinkPair_08904a3c": 5
+        },
+        "service_events": {
+          "checkChild_08a1a2ec": 4,
+          "findEntry_08861bfc": 5,
+          "guardActive_08aabb88": 3,
+          "next_08b24720": 5,
+          "prepareFields_0887d228": 3,
+          "prev_08b246f0": 5,
+          "readCondition_08b0d940": 5,
+          "releaseGuard_08aabaf4": 2,
+          "releaseItem": 20,
+          "selectItem_08907f9c": 2,
+          "setPair_0890816c": 2,
+          "setState_0890f28c": 5,
+          "stateReady_08906de4": 10,
+          "writeCondition_08b0d904": 2
+        },
+        "sites": 14
+      },
+      "0880c000": {
+        "blocks": 45,
+        "cases": 46,
+        "faults": 736,
+        "rows_per_root": {
+          "addEntry_08861c90": 5,
+          "checkChildren_0889e57c": 4,
+          "checkState_088e4548": 10,
+          "clearGuard_08887e54": 4,
+          "clearItems_0890849c": 2,
+          "prepareOnce_0887d108": 6,
+          "resetCondition_08832f40": 5,
+          "resetState_0890562c": 5,
+          "unlinkPair_08904a3c": 5
+        },
+        "service_events": {
+          "checkChild_08a1a2ec": 4,
+          "findEntry_08861bfc": 5,
+          "guardActive_08aabb88": 3,
+          "next_08b24720": 5,
+          "prepareFields_0887d228": 3,
+          "prev_08b246f0": 5,
+          "readCondition_08b0d940": 5,
+          "releaseGuard_08aabaf4": 2,
+          "releaseItem": 20,
+          "selectItem_08907f9c": 2,
+          "setPair_0890816c": 2,
+          "setState_0890f28c": 5,
+          "stateReady_08906de4": 10,
+          "writeCondition_08b0d904": 2
+        },
+        "sites": 14
+      }
+    },
+    "credit": 0,
+    "decision": "accept",
+    "draft": "laptop-candidates/pr2-wave-0232/state/draft02",
+    "effects_sha256": "e6a0e32da1d5aa13115465e306abbf92d75a8dee3f5c62d15650d8fb2484d53c",
+    "files": {
+      "pt_inputs.py": "135e92969ea7cf8a17547d235b6a651871b1e52ba488996e05be0f7fa9a1d151",
+      "pt_packets.py": "8e02a5377dc6bde7fc71e53244e0dabcc2bcf5de896b273ddb140d1a088690d5",
+      "pt_rows.py": "317bcd565ce3ceebe4c8b6695be33ad00e5e10afa0e1e9633c1b31f518c691e3",
+      "run_cached.py": "7991672e21e42f66ed1ffb634b5cf63cc2b57d0714d96745a72580372dd3aaac",
+      "verify.py": "b04d653f0298f727148ff00c2ed58365e621329bfe7aa59a4a1ea91206674498"
+    },
+    "generator": "2cc9111121f5955814d640b4e639ece077bd12f4e9d2d24e4123a3db36802635",
+    "generator_pin": "2cc9111121f5955814d640b4e639ece077bd12f4e9d2d24e4123a3db36802635",
+    "group": "state-calls-0232a",
+    "limitations": [
+      "Acceptance is confined to this pinned offline guest. Services are observed script boundaries. Their internal algorithms, global effects and arbitrary live gameplay are outside this review.",
+      "Negative condition, count wrap, some noncanonical replies and service edits are deliberate stresses. The traces establish the response of the wrappers to those scripts only.",
+      "Lifted replay compares ordinary reads as a set and stack writes as a multiset. Service observations and edits probe ordering where relevant. The injected behaviors change in-memory replay only. They are separate from the 16 packet controls per case.",
+      "Live pinned PPSSPPHeadless interpreter and JIT runs at 333 MHz, integration, audit and full regression gates still belong to the integration owner."
+    ],
+    "model_sha256": "c1bd00006cec7c59d66accb9852412cfe7c7b477c16fb7035d651c52c7299dff",
+    "mutation_format": "Each pair is the zero-based case within that root followed by the mismatch that rejected it. Other rows may be unaffected by that mutation.",
+    "mutation_variants": 27,
+    "mutations": {
+      "08832f40": {
+        "condition excludes one": {
+          "08804000": [
+            [
+              1,
+              "order"
+            ]
+          ],
+          "0880c000": [
+            [
+              1,
+              "order"
+            ]
+          ]
+        },
+        "write selector": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ]
+        },
+        "wrong float -2": {
+          "08804000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ]
+        }
+      },
+      "08861c90": {
+        "entry lookup argument": {
+          "08804000": [
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ]
+        },
+        "saturating count": {
+          "08804000": [
+            [
+              4,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              4,
+              "writes"
+            ]
+          ]
+        }
+      },
+      "0887d108": {
+        "outside flag preparation": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ]
+        },
+        "set bit too late": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ]
+        }
+      },
+      "08887e54": {
+        "guard argument": {
+          "08804000": [
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ]
+          ]
+        },
+        "guard clear word": {
+          "08804000": [
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ]
+          ]
+        },
+        "guard low bit only": {
+          "08804000": [
+            [
+              3,
+              "order"
+            ]
+          ],
+          "0880c000": [
+            [
+              3,
+              "order"
+            ]
+          ]
+        }
+      },
+      "0889e57c": {
+        "child identity": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ]
+          ]
+        },
+        "raw child reply": {
+          "08804000": [
+            [
+              2,
+              "return"
+            ],
+            [
+              3,
+              "return"
+            ]
+          ],
+          "0880c000": [
+            [
+              2,
+              "return"
+            ],
+            [
+              3,
+              "return"
+            ]
+          ]
+        }
+      },
+      "088e4548": {
+        "state narrowed": {
+          "08804000": [
+            [
+              1,
+              "return"
+            ]
+          ],
+          "0880c000": [
+            [
+              1,
+              "return"
+            ]
+          ]
+        },
+        "state receiver": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ],
+            [
+              5,
+              "events"
+            ],
+            [
+              6,
+              "events"
+            ],
+            [
+              7,
+              "events"
+            ],
+            [
+              8,
+              "events"
+            ],
+            [
+              9,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ],
+            [
+              5,
+              "events"
+            ],
+            [
+              6,
+              "events"
+            ],
+            [
+              7,
+              "events"
+            ],
+            [
+              8,
+              "events"
+            ],
+            [
+              9,
+              "events"
+            ]
+          ]
+        },
+        "state recomputed": {
+          "08804000": [
+            [
+              0,
+              "return"
+            ],
+            [
+              2,
+              "return"
+            ],
+            [
+              3,
+              "return"
+            ],
+            [
+              4,
+              "return"
+            ],
+            [
+              6,
+              "return"
+            ],
+            [
+              7,
+              "return"
+            ],
+            [
+              8,
+              "return"
+            ],
+            [
+              9,
+              "return"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "return"
+            ],
+            [
+              2,
+              "return"
+            ],
+            [
+              3,
+              "return"
+            ],
+            [
+              4,
+              "return"
+            ],
+            [
+              6,
+              "return"
+            ],
+            [
+              7,
+              "return"
+            ],
+            [
+              8,
+              "return"
+            ],
+            [
+              9,
+              "return"
+            ]
+          ]
+        },
+        "unconditional state read": {
+          "08804000": [
+            [
+              2,
+              "reads"
+            ],
+            [
+              3,
+              "reads"
+            ],
+            [
+              6,
+              "reads"
+            ],
+            [
+              7,
+              "reads"
+            ],
+            [
+              8,
+              "reads"
+            ],
+            [
+              9,
+              "reads"
+            ]
+          ],
+          "0880c000": [
+            [
+              2,
+              "reads"
+            ],
+            [
+              3,
+              "reads"
+            ],
+            [
+              6,
+              "reads"
+            ],
+            [
+              7,
+              "reads"
+            ],
+            [
+              8,
+              "reads"
+            ],
+            [
+              9,
+              "reads"
+            ]
+          ]
+        }
+      },
+      "08904a3c": {
+        "link halfword": {
+          "08804000": [
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ]
+        },
+        "wrong node": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ]
+        },
+        "wrong sentinel": {
+          "08804000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ]
+        }
+      },
+      "0890562c": {
+        "flag mask": {
+          "08804000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ]
+        },
+        "reset selector": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ],
+            [
+              2,
+              "events"
+            ],
+            [
+              3,
+              "events"
+            ],
+            [
+              4,
+              "events"
+            ]
+          ]
+        },
+        "stale flags": {
+          "08804000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ]
+        },
+        "wrong float -1000": {
+          "08804000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "writes"
+            ],
+            [
+              1,
+              "writes"
+            ],
+            [
+              2,
+              "writes"
+            ],
+            [
+              3,
+              "writes"
+            ],
+            [
+              4,
+              "writes"
+            ]
+          ]
+        }
+      },
+      "0890849c": {
+        "final selection": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ]
+        },
+        "initial selection": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ]
+        },
+        "item stride": {
+          "08804000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "events"
+            ],
+            [
+              1,
+              "events"
+            ]
+          ]
+        },
+        "one fewer item": {
+          "08804000": [
+            [
+              0,
+              "order"
+            ],
+            [
+              1,
+              "order"
+            ]
+          ],
+          "0880c000": [
+            [
+              0,
+              "order"
+            ],
+            [
+              1,
+              "order"
+            ]
+          ]
+        }
+      }
+    },
+    "offline_only": true,
+    "origins": {
+      "stock": {
+        "distinct_ELF_count": 34,
+        "manifest_sha256": "73e3d6b5112f47bd7555cf794919cc3b02ba9bcf64a8c0ab52e9b9e9decc44bc"
+      },
+      "trial-1": {
+        "distinct_ELF_count": 34,
+        "manifest_sha256": "40e0ad3b82367198e37aac4adf435d2965158a56e7ceb102e43c3068e592f2a4"
+      },
+      "trial-2": {
+        "distinct_ELF_count": 34,
+        "manifest_sha256": "cbc0ebe40d6271775b27fd9bb1c7d4235002a5011c9905872be319166f5b5a98"
+      }
+    },
+    "proof_sha256": "f4afca300239fdd06fb8a7baf5834a3450c3d0f61cd0e509b8f7085aedae8d5f",
+    "rejected_mutant_rows_per_base": 97,
+    "rejected_variants_per_base": 27,
+    "reviewer": "Independent review agent review_wave_end",
+    "semantic_checks": {
+      "08832f40": "Check field +955 and calls on 0 and 1, skips on 2 and 255, plus a signed -1 stress reply. The -2.0 bit pattern at +1032 is unconditional.",
+      "08861c90": "Locate the first clear flag in 50 eight-byte entries, including 0, middle, 49 and null. Check handle and byte writes, no count update on failure and artificial byte wrap at 255.",
+      "0887d108": "Observe the set bit before the call and skip when already set. All three matrix buffer arguments are 16-byte aligned, inside the slot and distinct.",
+      "08887e54": "Inactive guard, query false, query true and high-bit-only guard paths are distinct. Verify release argument zero and the final one-byte clear after scripted writes.",
+      "0889e57c": "Use a live non-null child stored at +8. Test the initializer path and a pre-marked child. Normalization of non-unit replies must yield 1.",
+      "088e4548": "Cross product of initial +2120, status and +2228 including the 0x37 and 0x137 distinction. Changing +2120 during the call tests the saved prior value. Status 1 includes realistic +2228=40 with clear masks and positive scalar. Extra replies stress the isolated wrapper.",
+      "08904a3c": "Both lookup calls receive the same second argument before stores. Cover four null combinations plus a shared neighbor, separate halfword updates and both 0xffff sentinels. IDs 1 and 2 distinguish the separate pools.",
+      "0890562c": "Require the entry argument and selector 1, read flags after the edit, preserve bits outside 0x700, replace with 0x500, and write exactly -1000.0 to owner +36.",
+      "0890849c": "Verify selection -1, ten releases at actor+0x574+28*i, then final selector zero. The backing area includes +0xca8 and the remaining three slots stay untouched."
+    },
+    "source_sha256": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b"
+  },
+  "independent_review_sha256": "92f6eb3386ff8e24f05c7dedac75222f49cef4300e22a6f5e2a48fe7086c6a16",
+  "inputs": "4004e45a974dd95b7b172826fbdd42eccd8cda4ac547a6519cef8eae76fd65b2",
+  "proof": "f4afca300239fdd06fb8a7baf5834a3450c3d0f61cd0e509b8f7085aedae8d5f",
+  "reviewer": "Independent review agent review_wave_end",
+  "scope": "Offline guest validation at both link bases with modeled service boundaries. Live interpreter and JIT checks required separately.",
+  "source": "3343fabcf4206d4bfa32dcc3866b908957d27a66e5e9a1bf557bfcc9851c101b",
+  "summary": "6597fe6ffe40ba3f485803f94ee0b9c1ce05b549567ba2c787b84a9bc06ef8c3"
+}

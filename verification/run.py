@@ -9,7 +9,7 @@ if not __debug__ or not sys.flags.isolated or not sys.dont_write_bytecode:
     raise RuntimeError('Run python -I -B verification/run.py with assertions enabled')
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from stage import DATA, KIT, REPO, OUT, install, check_disc, build, baseline, read, save, sha
+from stage import FIRST, LATEST, REPO, install, check_disc, build, baseline, read, save, sha
 import campaign
 import review
 import wsl_host
@@ -70,28 +70,35 @@ def main():
     def snapshot():
         subprocess.run([sys.executable, '-I', '-B', REPO / 'tools/check.py', '--reference', args.module], check=True)
     snapshot()
-    base, current = work / 'b', work / 'c'
-    install(args, base, prior=True)
-    install(args, current)
-    baseline(base, current)
-    build(current)
-    review.builds(current, base)
-    campaign.guests(current)
-    campaign.controls(current)
-    campaign.regression(current)
-    review.reviewed_stage(current)
-    review.builds(current, base)
+    base = work / 'b'
+    install(args, base)
+    history = {}
+    for checkpoint, folder in ((FIRST, 'c'), (LATEST, 'd')):
+        current = work / folder
+        install(args, current, checkpoint)
+        baseline(base, current, checkpoint)
+        build(current, checkpoint)
+        review.builds(current, base, checkpoint)
+        campaign.guests(current, checkpoint)
+        campaign.controls(current, checkpoint)
+        campaign.regression(current, checkpoint)
+        review.reviewed_stage(current, checkpoint)
+        review.builds(current, base, checkpoint)
+        history[f'{checkpoint.number:04d}'] = dict(
+            stable_files=checkpoint.stable, reviewed_functions=checkpoint.functions,
+            pilot_checks=3 * 68 * checkpoint.groups, linked_checks=2 * 68 * checkpoint.groups,
+            preflight_rejections=checkpoint.rejections, controls=read(current / 'controls.json'),
+            regressions=read(checkpoint.data / 'suites.json'), matched_bytes=checkpoint.matched,
+            exact_entries=checkpoint.exact)
+        base = current
     snapshot()
     assert check_kit() == kit_pin
     assert sha(args.module) == identity['module_sha256'] and sha(args.iso) == identity['sha256']
-    report = dict(checkpoint='0232', passed=True, wsl_distro=distro, whole_disc_exact=identity['whole_disc_exact'],
+    report = dict(checkpoint='0234', passed=True, wsl_distro=distro, whole_disc_exact=identity['whole_disc_exact'],
                   disc=identity['sha256'], module=identity['module_sha256'], kit=kit_pin,
-                  stable_files=607, reviewed_functions=57, pilot_checks=1224, linked_checks=816,
-                  preflight_rejections=3557, controls=read(current / 'controls.json'),
-                  regressions=read(DATA / 'suites.json'), matched_bytes=479276, exact_entries=3228,
-                  whole_game_tested=False, new_credit=0)
+                  checkpoints=history, whole_game_tested=False, new_credit=0, **history['0234'])
     save(work / 'passed.json', report)
-    print('Checkpoint 0232 replay passed.', work / 'passed.json')
+    print('Checkpoints 0232 and 0234 replay passed.', work / 'passed.json')
     if not identity['whole_disc_exact']:
         print('Compatible input only. Whole-disc SHA-256 differs from the reference.')
 
