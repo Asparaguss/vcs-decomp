@@ -1,0 +1,34 @@
+{
+  "functions": {
+    "changeImmediateFormat": "08aeea94",
+    "drawImmediateIndexed": "08aee8e0",
+    "endImmediate": "08aee8d0",
+    "offsetVertices": "08aee568",
+    "prepareImmediate": "08aee610",
+    "setImmediateMatrix": "08aee49c",
+    "spriteTexels": "08aedec8"
+  },
+  "imports": {
+    "copyList": "089645dc",
+    "geDisplay": "08bc7370",
+    "immediateCount": "08bb1dbc",
+    "immediateFormat": "08bb1dc0",
+    "immediateMatrix": "08e82ef0",
+    "immediateShift": "08bb3ba0",
+    "immediateVertices": "08bb1db8",
+    "readWord_08b21418": "08b21418",
+    "writeImmediateMatrix": "08aee70c"
+  },
+  "profiles": {
+    "ge_immediate.cpp": "gp16"
+  },
+  "symbolic_review": [
+    "spriteTexels",
+    "setImmediateMatrix",
+    "offsetVertices",
+    "prepareImmediate",
+    "endImmediate",
+    "drawImmediateIndexed",
+    "changeImmediateFormat"
+  ]
+}

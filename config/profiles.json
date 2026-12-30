@@ -1,0 +1,137 @@
+{
+  "O2": [
+    "-O2"
+  ],
+  "debug": [
+    "-O2",
+    "-g"
+  ],
+  "gp": [
+    "-O2",
+    "-g",
+    "-G8"
+  ],
+  "gp16": [
+    "-O2",
+    "-g",
+    "-G16"
+  ],
+  "gp16_sched0": [
+    "-O2",
+    "-g",
+    "-G16",
+    "-Xsched=0"
+  ],
+  "gp_alias0": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xalias=0"
+  ],
+  "gp_alias1": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xalias=1"
+  ],
+  "gp_constp0": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xconstp=0"
+  ],
+  "gp_copyp1": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xcopyp=1"
+  ],
+  "gp_fcm": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xfcm=2"
+  ],
+  "gp_mopt1": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xmopt=1",
+    "-Xfcm=0"
+  ],
+  "gp_mopt2": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xmopt=2"
+  ],
+  "gp_nog": [
+    "-O2",
+    "-G8"
+  ],
+  "gp_nosourcedebug1": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xnosourcedebug=1"
+  ],
+  "gp_unscheduled": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xsched=0"
+  ],
+  "mo_nosourcedebug1": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xnosourcedebug=1",
+    "-Xmopt=2"
+  ],
+  "mopt2": [
+    "-O2",
+    "-g",
+    "-Xmopt=2"
+  ],
+  "ns_sched1": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xsched=1",
+    "-Xnosourcedebug=1"
+  ],
+  "single": [
+    "-O2",
+    "-Xretpts=1"
+  ],
+  "stream": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xsched=1"
+  ],
+  "stream16": [
+    "-O2",
+    "-g",
+    "-G16",
+    "-Xsched=1"
+  ],
+  "stream_alias": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xsched=1",
+    "-Xalias=0"
+  ],
+  "stream_constp1": [
+    "-O2",
+    "-g",
+    "-G8",
+    "-Xsched=1",
+    "-Xconstp=1"
+  ],
+  "unscheduled": [
+    "-O2",
+    "-Xsched=0"
+  ]
+}

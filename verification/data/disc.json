@@ -1,0 +1,64 @@
+{
+  "boot_all_zero": true,
+  "bytes": 1696006144,
+  "directories": 23,
+  "named_files": 312,
+  "outside_named_file_payloads": 418460236,
+  "overlaps": 0,
+  "public_header": {
+    "addresses": [
+      0,
+      3825008
+    ],
+    "alignment": [
+      16,
+      16
+    ],
+    "container_bytes": 4612336,
+    "elf_bytes": 4611996,
+    "entry": 3475928,
+    "memory_sizes": [
+      3825004,
+      3018164
+    ],
+    "module": "GTA3",
+    "module_info_file": 3602772,
+    "segments": 2,
+    "zero_fill": 2979500
+  },
+  "selected": {
+    "/PSP_GAME/PARAM.SFO": {
+      "bytes": 472,
+      "offset": 46727168,
+      "sha256": "2bb27a13cc037f4c640516b82ff9ce1d2fe5fbe12204339a5d230ca9545ae835"
+    },
+    "/PSP_GAME/SYSDIR/BOOT.BIN": {
+      "bytes": 4611996,
+      "offset": 46759936,
+      "sha256": "435a6c1e123c2e58a5c6c81bb2431c8dd24641a496f01b3ae051377d32da831d"
+    },
+    "/PSP_GAME/SYSDIR/EBOOT.BIN": {
+      "bytes": 4612336,
+      "offset": 131072,
+      "sha256": "6f5a369c334a35811792c82976e44c9648b7bff00fd958e492d518b5b3464dd6"
+    },
+    "/UMD_DATA.BIN": {
+      "bytes": 48,
+      "offset": 100352,
+      "sha256": "d273344331f4317a26edd6a82d633dbcc4b74bc5c6f7ee0aef8e4db24053c382"
+    }
+  },
+  "sfo": {
+    "BOOTABLE": 1,
+    "CATEGORY": "UG",
+    "DISC_ID": "ULUS10160",
+    "DISC_NUMBER": 1,
+    "DISC_TOTAL": 1,
+    "DISC_VERSION": "1.03",
+    "PARENTAL_LEVEL": 9,
+    "PSP_SYSTEM_VER": "2.81",
+    "REGION": 32768,
+    "TITLE": "Grand Theft Auto: Vice City Stories"
+  },
+  "sha256": "f23bd934a9014493524a3d25d1b3a20aa6ee84ef419fdbd8f73d14dc46b38234"
+}

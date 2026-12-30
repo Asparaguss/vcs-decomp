@@ -1,0 +1,35 @@
+{
+  "functions": {
+    "requestVehicleSet": "08ad6158"
+  },
+  "imports": {
+    "D_08bad07f": "08bad07f",
+    "applyCollisionArea": "08805340",
+    "areaNames": "08bb1b54",
+    "callWithObject_08a05efc": "08a05efc",
+    "collisionArea": "08bb3b44",
+    "collisionZones": "08bb0888",
+    "createService_08b65a54": "08b65a54",
+    "createService_08b66dbc": "08b66dbc",
+    "currentTransition": "08935474",
+    "displayArea": "08935aa4",
+    "drainStreaming": "08ad3610",
+    "empty_0898b4f0": "0898b4f0",
+    "escapeStreamLock": "08bb01b8",
+    "initSceneManager": "08b65b0c",
+    "pauseStreaming": "08a114e4",
+    "refreshTransition": "0893509c",
+    "resumeStreaming": "08a11504",
+    "sceneManager": "08bb3448",
+    "service_08bb3440": "08bb3440",
+    "service_08bb345c": "08bb345c",
+    "service_08bb3bb8": "08bb3bb8",
+    "setTransitionLevel": "08a0611c",
+    "setTransitionMode": "08a063cc",
+    "streamArea": "089579b4"
+  },
+  "profiles": {
+    "transition.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

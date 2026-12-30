@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "countTextLines": "089746f0"
+  },
+  "imports": {
+    "measureLine": "089743f4",
+    "readWord_0897415c": "0897415c"
+  },
+  "profiles": {
+    "line_count.cpp": "gp"
+  },
+  "symbolic_review": [
+    "countTextLines"
+  ]
+}

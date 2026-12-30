@@ -1,0 +1,42 @@
+{
+  "functions": {
+    "addHudItem": "0886e0e0",
+    "addHudValues": "0886e380",
+    "setItemBounds": "0886e9ac",
+    "setItemParam": "0886e92c",
+    "setItemPosition": "0886e964",
+    "setItemScale": "0886e8bc",
+    "setItemStyle": "0886e8f4",
+    "setPanelActive": "0886e068",
+    "setPanelPosition": "0886de30",
+    "setPanelSize": "0886deb4"
+  },
+  "imports": {
+    "abortRuntime": "08b576c0",
+    "allocationMessage": "0893685c",
+    "assignText": "08b655b8",
+    "emptyText": "08bb3420",
+    "findHudItem": "0886f208",
+    "growHudItems": "0886d580",
+    "initText": "08b653c0",
+    "object_08bc6500": "08bc6500",
+    "releaseImage": "08abe8f4",
+    "vectorError": "08baacb0"
+  },
+  "profiles": {
+    "empire_append.cpp": "gp",
+    "empire_controls.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setPanelPosition",
+    "setPanelSize",
+    "setPanelActive",
+    "addHudItem",
+    "addHudValues",
+    "setItemScale",
+    "setItemStyle",
+    "setItemParam",
+    "setItemPosition",
+    "setItemBounds"
+  ]
+}

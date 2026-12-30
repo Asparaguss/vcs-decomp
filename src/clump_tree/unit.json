@@ -1,0 +1,35 @@
+{
+  "functions": {
+    "attachAnimationTree": "0885f354",
+    "clumpTree": "0889eb94",
+    "findChildTree": "0889eb34",
+    "findLevelTree": "0889eadc",
+    "firstLevelTree": "0889eb08",
+    "firstModelLevel": "0889e8f8",
+    "hasAnimation": "0889e994"
+  },
+  "imports": {
+    "bindEachTree": "0885f334",
+    "bindFrameAnimation": "08969500",
+    "cloneActorClump": "089d8908",
+    "firstLevelVisitor": "0889e8ec",
+    "makeRestAnimation": "0889e9d0",
+    "readWord_08968f88": "08968f88",
+    "readWord_089694f8": "089694f8",
+    "readWord_0896950c": "0896950c",
+    "visitChildren": "08972d0c",
+    "visitModelObjects": "089d86fc"
+  },
+  "profiles": {
+    "tree_binding.cpp": "gp"
+  },
+  "symbolic_review": [
+    "firstModelLevel",
+    "hasAnimation",
+    "findLevelTree",
+    "firstLevelTree",
+    "findChildTree",
+    "clumpTree",
+    "attachAnimationTree"
+  ]
+}

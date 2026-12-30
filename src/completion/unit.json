@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "readComplete": "089563c0"
+  },
+  "imports": {
+    "cellIdle": "08954778",
+    "openRecord": "08a313ec",
+    "queueGroups": "0895629c",
+    "readArea": "08956e48",
+    "readResult": "08939174",
+    "signalLoaded": "089569c0",
+    "signalPending": "089569e0",
+    "startRead": "08955d50"
+  },
+  "profiles": {
+    "complete.cpp": "stream_alias"
+  },
+  "symbolic_review": [
+    "readComplete"
+  ]
+}

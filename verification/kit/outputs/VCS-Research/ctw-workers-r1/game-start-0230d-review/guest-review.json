@@ -1,0 +1,57 @@
+{
+  "abi": "Verified submitted argument contracts via fixture validation and offline replay including call sites, service arguments, saved GPRs, preserved floating registers, SP, GP and return links. Observer calls use scripted results and edits.",
+  "cases": "22 per base. Includes a lock transition to 0x80, a distinct 216-byte controller stride and a high-word collision area. Tested each controller path, byte lock and area width separately. Path pointers are aligned in this fixture.",
+  "credit": 0,
+  "decision": "accept",
+  "dependencies": {
+    "outputs/VCS-Research/headless-r1/runtime/PPSSPPHeadless": "607c909e19130801fa42ba3445ea3c7b16cd553ddf33f10749809ed4081a6711",
+    "outputs/VCS-Research/headless-r1/runtime/assets.zip": "4b8af5f4ece7d3598192e7495bac18f624527cbc8c99a27d9f99b2b6de054866",
+    "outputs/VCS-Research/snc-stack-vcs-r1/retained-guest/guest.py": "b815d1964ee311744b3bb121483c4f7ff1bcaab53639d678d40948ef7a70d5ac",
+    "outputs/VCS-Research/whole-engine-r1/lifted/blocks.py": "d3232eff4b2205c503aeeea1ace601c7aced2d66540129e3fc755e2f0b8b2d04",
+    "outputs/VCS-Research/whole-engine-r1/lifted/offsets.json": "70c6a5f3016d4401b55130f6d1a124716574cf155db747e7810af7b4f8116702",
+    "work/vcs/engine/clean/tools/linux_session.py": "2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53",
+    "work/vcs/engine/clean/tools/objects.py": "34ac5f600ebf7b29fcf3e170aa07437af46e08e9988bfb5d1df5bbdf95c262bd",
+    "work/vcs/engine/clean/tools/reference.py": "f49b55e64b903a8d7aaca45402fb423081a4ca5600e2c61e6fc594ff86e0dcd4",
+    "work/vcs/engine/clean/tools/regression_batch.py": "8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84",
+    "work/vcs/engine/reconstructed/stock_vm.py": "d15b4f445120a73ae5bd971075bd1d5d80691f94e52c197a81ee4c9d36a6b535",
+    "work/vcs/headless/bench.py": "b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb",
+    "work/vcs/headless/make_cases.py": "c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd"
+  },
+  "effects": "The model constructs expectations before replay. Both bases agreed for stock and both submitted trials. Independent faults detected at both bases include narrow area to halfword, only check lock bit zero, wrong controller stride on restart, wrong controller stride on start.",
+  "effects_pin": "61f79cfb3d4a06144998b52550c10502ae4901166e51ddaf4ce24a786005f8f8",
+  "files": {
+    "gs_inputs.py": "b49fdd8cfdce38761bff3769939542db8d86878032b1bfc7cbb20a477d631958",
+    "gs_packets.py": "3b5e1a2795dc1288e5f3c3c7d16286e719c0ac4c58ab0797de3ecab7a4854064",
+    "gs_rows.py": "a2ea275fa952b15102640db5ec30ff66dcad425d8bbb2a6e1bc7cc4c4a247b7a",
+    "run_cached.py": "0b5168a382bda40c2d2aa96a15296847c45e22212787589c9aedeb1fcf5ca7ff",
+    "verify.py": "605c23b592e86a105f54a16bb16dc19dd9ebb8996ca60e0d2be0c0a566cecdd7"
+  },
+  "generator": "68fe80013da354f4000c779155d8f60069983ee79cd6a2b2f96f9dd1c8f155f0",
+  "helper": "Raw ELF checks of root and helper hashes, JALs and GP offsets, proof sites and relocations. Per base reached 168 of 168 root blocks and 1 of 1 helper blocks.",
+  "images": 102,
+  "inputs": "e9c6f5eee8dcac2027c00a705db506ad72c6ad3c64d84e2fba3b3fd3e475f312",
+  "limits": "Isolated routine checks at the listed boundaries. Imported service internals are not tested. Replays compare ordinary reads as a set and stack writes as a multiset. The offline replay poisons more volatile registers than the guest. The release gates still require live pilots and complete regressions.",
+  "manifests": {
+    "stock": "a0c2b018f2621fd2123ae2f1c39d5f0a2ed906ffb8d38a6f3d945ff33baf839a",
+    "trial1": "680f0848706d06a3b440f6196341c5381f06be6c64e70c2c40b28b0d764fd9eb",
+    "trial2": "7ae074bd60b0ea3ff83fce568c323952bb1b6ca03389166d87d7144e84a54089"
+  },
+  "negative": "Sixteen distinct single-bit expected-image differences for each case. Positive inputs preserved. Checked 352 faults per base per origin with the packet validator. See independent-replay.json for separate in-memory changes.",
+  "order": "Compared ordered service records including watched words, ordinary stores and nested calls, byte effects and final state. 1434 service observations per base.",
+  "origins": [
+    "relocated stock",
+    "gp16 trial 1",
+    "gp16 trial 2"
+  ],
+  "proof": "d0ce88b880d89af718c4924f992016bab3e5bac59a5c0f7f4e92254f693d54fd",
+  "prx": "85c5e172fa0207086b72a37649e9a10d47845f0866b0dee179c48d930e43d17f",
+  "reviewer": "Codex independent offline guest review, separate from candidate and case authors",
+  "scope": "game-start-0230d, frozen pinned offline guest only. 2 roots. No release credit.",
+  "source": "ea95d7873427ffece1e6ba5030eda3d6b7300532d412200f5762b27506c89fc6",
+  "stock": {
+    "08ac3418": "28d14f7ce558079297967df55bb5a53eca4d33a6a3818b64b3599d0b3ada735a",
+    "08ac3e5c": "e57f03e65538ef941b59d77c17f1e7378f5726f4f31c73260bc4ff4b87a1c05c"
+  },
+  "summary": "16bb67c105a82f7eff020ec9d460368ece50428e99aa273e8df3c9254a8e58f9",
+  "utc": "2026-12-29T22:53:28.974595+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "clearHudItems": "0886e664",
+    "eraseHudItem": "0886e9f4"
+  },
+  "imports": {
+    "abortRuntime": "08b576c0",
+    "allocationMessage": "0893685c",
+    "assignText": "08b655b8",
+    "emptyText": "08bb3420",
+    "findHudItem": "0886f208",
+    "object_08bc6500": "08bc6500",
+    "releaseImage": "08abe8f4",
+    "vectorError": "08baacb0"
+  },
+  "profiles": {
+    "hud_release.cpp": "gp"
+  },
+  "symbolic_review": []
+}

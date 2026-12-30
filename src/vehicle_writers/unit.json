@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "writeCoupledMotion": "089f7e64",
+    "writeExtendedMotion": "0881bb1c",
+    "writeExtraMotion": "088265e8",
+    "writeMotionJoint": "089f82dc",
+    "writeOptionalHinges": "089cea20",
+    "writeOptionalMotion": "0886c2f8",
+    "writeSwitchedMotion": "08aa52ec"
+  },
+  "imports": {
+    "writeHingeMotion": "08aacea0",
+    "writeVehicleBase": "08a82bcc"
+  },
+  "profiles": {
+    "writers.cpp": "gp"
+  },
+  "symbolic_review": []
+}

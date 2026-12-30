@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "growBuckets": "08b67798"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "allocationCapacity": "08b67a40",
+    "releaseBytes": "08abe398",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "grow_buckets.cpp": "gp_alias0"
+  },
+  "symbolic_review": [
+    "growBuckets"
+  ]
+}

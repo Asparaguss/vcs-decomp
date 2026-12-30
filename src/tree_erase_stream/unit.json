@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "clearTaggedLinks": "08b6df1c",
+    "clearWordLinks": "08b710d8"
+  },
+  "imports": {
+    "releaseBytes": "08abe398"
+  },
+  "profiles": {
+    "erase.cpp": "stream"
+  },
+  "symbolic_review": []
+}

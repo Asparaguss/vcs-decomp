@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "bindMotionTracks": "0888ff20"
+  },
+  "imports": {
+    "allocateMotionTracks": "08890374",
+    "frameById": "0886cef8",
+    "frameByKey": "0886ce70",
+    "initModelManager": "08b65564",
+    "modelManager": "08bb342c",
+    "setAlternateTrack": "08988000",
+    "setPrimaryTrack": "08987f80"
+  },
+  "profiles": {
+    "bind.cpp": "gp"
+  },
+  "symbolic_review": [
+    "bindMotionTracks"
+  ]
+}

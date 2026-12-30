@@ -1,0 +1,49 @@
+{
+  "functions": {
+    "addCounter_0888600c": "0888600c",
+    "assignActorTask_08807f54": "08807f54",
+    "assignPeerTask_08808400": "08808400",
+    "assignTargetTask_088085f0": "088085f0",
+    "consumeArguments_088861c4": "088861c4",
+    "directAction_08af2524": "08af2524",
+    "directTarget_08af27f0": "08af27f0",
+    "dispatchOne_08883b5c": "08883b5c",
+    "dispatchShort_089d82b0": "089d82b0",
+    "dispatchTwo_08886d48": "08886d48",
+    "keepMaximum_08885eac": "08885eac",
+    "keepMinimum_08886904": "08886904",
+    "setObjectWord_08b2bed8": "08b2bed8",
+    "setToggle_0898fbe4": "0898fbe4",
+    "setValue_0888417c": "0888417c",
+    "toggleByteFlag_08ae6a38": "08ae6a38",
+    "toggleWordFlag_08a1288c": "08a1288c"
+  },
+  "imports": {
+    "assignAction_08acd4bc": "08acd4bc",
+    "assignTask_08acd698": "08acd698",
+    "collectParameters_0886589c": "0886589c",
+    "getDirector_088188d8": "088188d8",
+    "objectPool_08badef8": "08badef8",
+    "objectPool_08badefc": "08badefc",
+    "objectPool_08badf08": "08badf08",
+    "opcodeAction_0897f3cc": "0897f3cc",
+    "opcodePair_0899136c": "0899136c",
+    "opcodeShort_0896d60c": "0896d60c",
+    "orderAction_08818bd4": "08818bd4",
+    "orderTarget_08818d20": "08818d20",
+    "resolveHandle_08b65c68": "08b65c68",
+    "resolveHandle_08b65cc4": "08b65cc4",
+    "resolveHandle_08b65d28": "08b65d28",
+    "scriptCounter_08bb3d00": "08bb3d00",
+    "scriptCounter_08bb3d68": "08bb3d68",
+    "scriptParameters_08bc7408": "08bc7408",
+    "scriptToggle_08bb32b9": "08bb32b9",
+    "scriptTotal_08bb3d18": "08bb3d18",
+    "scriptValue_08bad894": "08bad894"
+  },
+  "profiles": {
+    "script_gp.cpp": "gp",
+    "script_stream.cpp": "stream"
+  },
+  "symbolic_review": []
+}

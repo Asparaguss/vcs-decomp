@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "copyFrameBranch": "08973314"
+  },
+  "imports": {
+    "createFrameTree": "08968fa4",
+    "releaseFrameHierarchy": "089732f4",
+    "reserveObject": "08abe278"
+  },
+  "profiles": {
+    "clone.cpp": "gp"
+  },
+  "symbolic_review": [
+    "copyFrameBranch"
+  ]
+}

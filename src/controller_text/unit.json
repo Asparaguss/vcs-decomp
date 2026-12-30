@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "narrowControllerLabel": "089f5a5c"
+  },
+  "imports": {
+    "controllerLabelScratch": "08bbcc50"
+  },
+  "profiles": {
+    "controller_text.cpp": "gp"
+  },
+  "symbolic_review": [
+    "narrowControllerLabel"
+  ]
+}

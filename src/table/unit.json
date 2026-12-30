@@ -1,0 +1,36 @@
+{
+  "functions": {
+    "appendRetained": "08b3e150",
+    "changeEntryOwner": "08b3e058",
+    "clearTable": "08b3e0a4",
+    "createEntry": "08b3df9c",
+    "entryValue": "08b3e08c",
+    "releaseEntry": "08b3dfdc",
+    "retainEntry": "08b3e240",
+    "setEntryTint": "08b3e044",
+    "startTable": "08b3e13c"
+  },
+  "imports": {
+    "freeArray": "08abe2e4",
+    "freeObject": "08abe2c0",
+    "mainHeap": "08bc6500",
+    "reserveArray": "08abe29c",
+    "reserveObject": "08abe278",
+    "trimImage": "08abe6bc"
+  },
+  "profiles": {
+    "table.cpp": "debug",
+    "table_owners.cpp": "gp"
+  },
+  "symbolic_review": [
+    "appendRetained",
+    "retainEntry",
+    "createEntry",
+    "releaseEntry",
+    "setEntryTint",
+    "changeEntryOwner",
+    "entryValue",
+    "clearTable",
+    "startTable"
+  ]
+}

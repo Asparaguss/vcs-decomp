@@ -1,0 +1,37 @@
+{
+  "functions": {
+    "jointLabel": "08ab0f30"
+  },
+  "imports": {
+    "cases_jointLabel": "08b827f8",
+    "labelHead": "08bb12e4",
+    "labelJaw": "08bb12e0",
+    "labelLeftCalf": "08bb1374",
+    "labelLeftClavicle": "08b827e4",
+    "labelLeftFingers": "08bb1360",
+    "labelLeftFoot": "08bb137c",
+    "labelLeftForearm": "08bb134c",
+    "labelLeftHand": "08bb1358",
+    "labelLeftThigh": "08bb136c",
+    "labelLeftUpperArm": "08bb1340",
+    "labelNeck": "08bb12ec",
+    "labelPelvis": "08bb1304",
+    "labelRightCalf": "08bb138c",
+    "labelRightClavicle": "08b827d0",
+    "labelRightFingers": "08bb1334",
+    "labelRightFoot": "08bb1394",
+    "labelRightForearm": "08bb1320",
+    "labelRightHand": "08bb132c",
+    "labelRightThigh": "08bb1384",
+    "labelRightUpperArm": "08bb1314",
+    "labelRoot": "08bb130c",
+    "labelSpine": "08bb12fc",
+    "labelSpine1": "08bb12f4"
+  },
+  "profiles": {
+    "joint.cpp": "gp"
+  },
+  "symbolic_review": [
+    "jointLabel"
+  ]
+}

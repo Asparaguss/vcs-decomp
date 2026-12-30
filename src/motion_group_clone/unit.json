@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "cloneMotionByIndex": "088e2810",
+    "cloneMotionByName": "088e2728"
+  },
+  "imports": {
+    "cloneAnimation": "0888fde0",
+    "motionByIndex": "088e2798",
+    "motionByName": "088e2618",
+    "reserveObject": "08abe278"
+  },
+  "profiles": {
+    "clone.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": [
+    "cloneMotionByName",
+    "cloneMotionByIndex"
+  ]
+}

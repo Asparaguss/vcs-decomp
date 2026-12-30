@@ -1,0 +1,222 @@
+{
+  "0880639c": {
+    "abi": "state a0, index a1, slot address in v0. 16 call sites in the original. The eight that I read inside the script interface pass state in a0 and the index in a1. The declaration agrees with script_stack and script_slots. specialScriptValue agrees with script_math.",
+    "aliasing": "Reads base once and writes nothing.",
+    "decision": "accept",
+    "layout": "base at +0x0c, eight-byte slots, positive index is one-based (base+index*8-8).",
+    "ownership": "Returns a borrowed slot. It does not check the upper bound. The callee at 08806308 can return zero for a capture index out of range, so callers must pass valid indices.",
+    "readability": "Clear. The local named slot in the second branch has no purpose of its own (remark).",
+    "reason": "Signed test blez sends zero and negative indices to 08806308. That callee is on a desktop hold and is only declared here. I read it to confirm -10000 registry, -10001 globals and lower values for captures. It gets no credit. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed int index, Value pointer result."
+  },
+  "08806450": {
+    "abi": "state a0, const value a1, no result. The single caller 089e6a94 passes the state and a slot address. growScriptStack(state,1), called through ensureStack, matches the body of 08871cec. That signature is inferred, there is no accepted declaration.",
+    "aliasing": "The source value may lie in the same value array. It is copied before the stack can move, and top is reloaded after the growth call as in the original.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. top +0x08, last +0x18. Growth when last-top is at most 8 bytes, signed compare slti 9.",
+    "ownership": "The value is copied. The value array belongs to the state and can be reallocated by the callee.",
+    "readability": "Clear. raiseTop is an ordinary inline helper with an if statement and an increment, built on ensureStack, which reserveScriptStack also uses. Its comment is correct: after the growth check the raised top is still below last. The inner block around the copy is a remark only.",
+    "reason": "The void conditional and comma that caused the hold are gone. Copy, growth check with signed last-top at most 8, reload of top after a growth call and the increment all agree with the original.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Tagged eight-byte Value, copied as type word and data word."
+  },
+  "088064c0": {
+    "abi": "state a0, signed count a1, int result in v0 as 0 or 1. The accepted script_runtime declaration is the same. Caller 0880c4f8 tests v0 for zero.",
+    "aliasing": "top is read again after a growth call and before the limit is updated, as in the original.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. top +0x08, base +0x0c, current +0x14, last +0x18, Frame limit +0x04. The bound is 2048 slots (slti 0x801).",
+    "ownership": "Raises the limit of the current frame. The value array may be replaced by the callee.",
+    "readability": "Clear. ensureStack states the growth rule once.",
+    "reason": "Signed element difference plus count above 2048 returns 0. Growth when last-top is at most count*8, signed. The limit is only raised and is compared as an unsigned address (sltu). All agree. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed count, pointer differences in eight-byte elements."
+  },
+  "088067c4": {
+    "abi": "state a0, index a1, no result. All six call sites pass state and a constant index, among them 1, -2, -10001 and the capture indices -10002 and -10004. scriptSlot agrees with accepted sources.",
+    "aliasing": "The source address top-1 is formed before scriptSlot, which does not move the stack. The source and the target may be the same slot.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. Eight-byte Value, top +0x08.",
+    "ownership": "Consumes the top value. The target slot is borrowed.",
+    "readability": "The inner block around the value copy has no language effect. It mirrors the block form of the setobj macro in Lua 5.0 and is recorded as a remark, not a defect. ",
+    "reason": "Order is top-1, slot lookup, type, data, then top reduced by one. It agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed index. Type and data words are copied without conversion."
+  },
+  "0880682c": {
+    "abi": "state a0, index a1, no result. 63 call sites in the original. The ones listed in this review pass state and a signed index.",
+    "aliasing": "top is read after the lookup and again for the increment, as in the original.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. Eight-byte Value, top +0x08.",
+    "ownership": "Copies one value to the free top slot. It has no growth check, so the caller must have room.",
+    "readability": "The inner block around the value copy has no language effect. It mirrors the block form of the setobj macro in Lua 5.0 and is recorded as a remark, not a defect. ",
+    "reason": "Lookup, copy to top, increment. It agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed index. Type and data words are copied without conversion."
+  },
+  "088068b4": {
+    "abi": "state a0 is unused, type a1, text pointer in v0. Callers 0880b7dc and 0889d0c4 pass the result of scriptTypeAt.",
+    "aliasing": "Reads one table word.",
+    "decision": "accept",
+    "layout": "The table at 08b88360 holds nil, boolean, userdata, number, string, table, function, userdata and thread for 0 to 8. Entry 9 onward is a different table (__index). noScriptType is 9 bytes with its terminator.",
+    "ownership": "Returns constant text that nobody owns.",
+    "readability": "Clear. Declaring the table with nine entries would state its bound (remark).",
+    "reason": "Type -1 returns the text at 08ba9e10, no value. Any other type is used as an index without a check, as in the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed type, array of const text pointers."
+  },
+  "08806ec0": {
+    "abi": "state a0, format a1, argument list a2, text pointer in v0. Caller 0889d1fc passes all three. The variable argument routine 08806f24 passes the address of its saved registers to the same callee, so the third argument is a pointer. The callee signature is inferred.",
+    "aliasing": "The collection check reads used and then threshold. The arguments are kept in saved registers over the call.",
+    "decision": "accept",
+    "layout": "memory +0x10, used +0x24, threshold +0x20, as in the accepted Global.",
+    "ownership": "The text belongs to the interpreter. The formatter leaves it on the stack.",
+    "readability": "Clear. ArgumentList is a plain alias for void pointer.",
+    "reason": "Collects when used is at least threshold, unsigned. Then the three arguments are forwarded unchanged. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Unsigned byte counts."
+  },
+  "088070dc": {
+    "abi": "state a0, index a1, no result. readScriptValue(state,table,key,0) agrees with the registers used by 088c3464. That signature is inferred, no accepted declaration exists.",
+    "aliasing": "The callee may run script code and move the stack, so top is read again after the call. The table pointer is used only as an argument.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. Key at top-1, result written to the same slot.",
+    "ownership": "The result pointer is borrowed and copied at once.",
+    "readability": "The inner block around the value copy has no language effect. It mirrors the block form of the setobj macro in Lua 5.0 and is recorded as a remark, not a defect. ",
+    "reason": "Lookup of the slot, call with depth zero, replace the key. The order of the reads agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "const result and const table, writable key. The depth is a signed int."
+  },
+  "08807148": {
+    "abi": "state a0, index a1, no result. lookupConstant is declared with the same result and parameter types as in the accepted emitter/constants.cpp, using Constant from the unchanged accepted emitter.hpp. Table in a0, key in a1 and the pointer in v0 agree with 08a9402c.",
+    "aliasing": "top is read again after the call.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. The table pointer is the data word at slot+4, the key is top-1.",
+    "ownership": "The result can be the shared nil value. It is only read.",
+    "readability": "Clear. findEntry holds the conversions in one place. The inner block around the copy is a remark only.",
+    "reason": "The declaration conflict is resolved. Slot lookup, table lookup with the key at top-1, then replacement of the key agree with the original.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Value and Constant are both eight bytes with the type word at +0 and the data word at +4. The size is asserted in the header and I compared the fields. The conversion changes only the pointer type."
+  },
+  "088071ac": {
+    "abi": "state a0, index a1, number a2, no result. findScriptIndex now returns Value* as in its accepted definition in script_tables.cpp. Callers 0880b910 and 0880bc28 pass a signed number in a2.",
+    "aliasing": "top is read after the call and again for the increment.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. The table pointer is the data word at slot+4.",
+    "ownership": "The result can be the shared nil value. It is copied and never written.",
+    "readability": "The inner block around the value copy has no language effect. It mirrors the block form of the setobj macro in Lua 5.0 and is recorded as a remark, not a defect. ",
+    "reason": "Slot lookup, raw integer lookup, copy to top, increment. It agrees with the original. The earlier const result was corrected. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed key number."
+  },
+  "08807344": {
+    "abi": "state a0, index a1, no result. The caller 0880b4c0 passes state and -1.",
+    "aliasing": "Selects one of two source addresses before top is read.",
+    "decision": "accept",
+    "layout": "Closure native flag +0x06 and script environment +0x10 agree with the accepted ScriptClosure (24 bytes) and with the constructor 08ab04c0. State globals +0x40.",
+    "ownership": "The closure stays owned by the interpreter. The environment value is copied.",
+    "readability": "The inner block around the value copy has no language effect. It mirrors the block form of the setobj macro in Lua 5.0 and is recorded as a remark, not a defect. The selection is readable.",
+    "reason": "Type 6 with native flag zero uses the closure environment. Everything else, including native callbacks, uses the state globals. It agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Unsigned byte flag. Eight-byte Value copy."
+  },
+  "08807414": {
+    "abi": "state a0, index a1, no result. insertConstant is declared with the same result and parameter types as in the accepted emitter/constants.cpp, using Constant from the unchanged accepted emitter.hpp. State in a0, table in a1, key in a2 and the pointer in v0 agree with 08a940d4.",
+    "aliasing": "The source top-1 is formed before the call and read after it. The insertion routine 08a940d4 and its helper 08a93d44 store only to the table and its nodes in the code I read. The table growth routine below them was not followed.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. Key top-2, value top-1, table pointer at slot+4.",
+    "ownership": "The returned slot belongs to the table. Two stack values are consumed.",
+    "readability": "Clear. addEntry holds the conversions in one place. The inner block around the copy is a remark only.",
+    "reason": "The declaration conflict is resolved. The value at top-1 is stored under the key at top-2 and two values are removed, in the original order.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Value and Constant are both eight bytes with the type word at +0 and the data word at +4. The size is asserted in the header and I compared the fields. The conversion changes only the pointer type."
+  },
+  "0880748c": {
+    "abi": "state a0, index a1, number a2, no result. insertScriptIndex agrees with its accepted definition. Callers 08885528 and 0888594c pass a signed number in a2.",
+    "aliasing": "The source top-1 is formed before the call and read after it, as in the original. insertScriptIndex and its helper 08a93d44 store only to the table and its nodes in the code I read. The table growth routine below them was not followed.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. The table pointer is the data word at slot+4.",
+    "ownership": "The returned slot belongs to the table. One stack value is consumed.",
+    "readability": "The inner block around the value copy has no language effect. It mirrors the block form of the setobj macro in Lua 5.0 and is recorded as a remark, not a defect. ",
+    "reason": "Slot lookup, find or create the slot, copy, remove one value. It agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed key number."
+  },
+  "0880766c": {
+    "abi": "state a0, opaque request a1, no result. Used only as the callback in callScriptProtected. executeScriptCall agrees with its accepted definition.",
+    "aliasing": "Reads two words of the request before the call.",
+    "decision": "accept",
+    "layout": "CallRequest is eight bytes, function at +0x00 and results at +0x04.",
+    "ownership": "The request lives in the caller frame of 0880768c.",
+    "readability": "Clear.",
+    "reason": "Forwards function and result count. It agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "The void pointer is converted once to CallRequest."
+  },
+  "0880768c": {
+    "abi": "state a0, arguments a1, results a2, handler a3, status in v0. guardScriptCall takes state, callback, data, function offset and handler offset in a0 to a3 and t0, as 08872958 uses them. That signature is inferred. Callers 0880bcb8 and 0880bd1c test v0 for zero.",
+    "aliasing": "The request is a separate local. The value array base is read again after the slot lookup.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. stack +0x1c. Both offsets are byte distances from the array base. The callee stores the handler offset at State +0x54 and restores the old value.",
+    "ownership": "Offsets are used because the callee can move the value array.",
+    "readability": "Clear. The name of the local offset could say handler (remark).",
+    "reason": "Handler zero gives offset zero. The function is at top-(arguments+1). The original forms the handler offset first, then the request. It agrees. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed counts and offsets."
+  },
+  "0880771c": {
+    "abi": "state a0, reader a1, data a2, label a3, status in v0. Caller 0889e124 sets all four. Caller 0889e390 sets the first three and forwards its own fourth argument as the label. peekScriptStream agrees with its accepted definition. openScriptStream and parseScriptGuarded are inferred from 08a953b0 and 08872afc.",
+    "aliasing": "The stream is a local. The callees use it only during this call.",
+    "decision": "accept",
+    "layout": "Stream is 20 bytes and its text is identical to the definition in script_input.cpp. 08a953b0 stores read, opaque and label at +8, +12 and +16 and clears the first two words. unnamedChunk is 2 bytes and binaryMark is 5.",
+    "ownership": "The caller owns the reader data and the label.",
+    "readability": "Clear.",
+    "reason": "A missing label becomes the text at 08ba9e1c, a question mark. The first byte is compared with 0x1b, read as a signed char. The result of the comparison selects the binary loader in 08872a24. It agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "One Stream type for this call and the accepted definition. The previous conflict is resolved."
+  },
+  "08807790": {
+    "abi": "state a0, writer a1, data a2, int result in v0. Caller 08ab16a0 tests v0 for zero. The writer is called by 08a0be74 with state, bytes, size and data. writeScriptProto is inferred from 08a0c434.",
+    "aliasing": "Reads the top value once.",
+    "decision": "accept",
+    "layout": "Closure native +0x06, count +0x07, prototype +0x0c. The prototype is allocated with 72 bytes at 08ab0668, equal to the new definition. Its field offsets were checked against 08ab0668, the writers 08a0bfc0 to 08a0c2ac and attachChild 0893bbdc. The word named gray at +0x40 was not confirmed.",
+    "ownership": "Nothing is removed from the stack. The prototype stays owned by the closure.",
+    "readability": "Clear. The repeated conversion to Closure could be one local (remark).",
+    "reason": "Writes only for a script function without captures and returns 1, otherwise 0. It agrees with the original. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "The writer returns int. 08ab1680 returns 1 and 08a0be74 ignores it."
+  },
+  "08807824": {
+    "abi": "state a0, signed kilobytes a1, no result. Caller 0880b79c passes a truncated number in a1.",
+    "aliasing": "The memory pointer and the threshold are read again after the store, as in the original.",
+    "decision": "accept",
+    "layout": "memory +0x10, threshold +0x20, used +0x24, as in the accepted Global.",
+    "ownership": "Changes only the threshold. The collector may run finalizers.",
+    "readability": "Readable. The local limit reads back the value just stored. It fixes the order threshold before used, which the original has here. A comment should say so (remark). The draft history shows this form was found by comparison.",
+    "reason": "The unsigned test above 0x3fffff selects the maximum, so negative values also give the maximum. Otherwise kilobytes are shifted left by 10. Collection runs when used is not below the threshold, unsigned. Both branches store and compare separately in the original as well. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Conversion to unsigned before the test and the shift."
+  },
+  "08807904": {
+    "abi": "state a0, count a1, no result. concatScriptValues takes state, count and last index and agrees with the use in 088c3c94. That signature is inferred. internScriptKey agrees with script_state.hpp.",
+    "aliasing": "top is read again after the calls. The string tag is stored before the empty key is created, as in the original.",
+    "decision": "accept",
+    "layout": "State fields match the unchanged accepted script_state.hpp. The last index is top-base-1 in elements. The empty key has length zero.",
+    "ownership": "The joined text belongs to the interpreter.",
+    "readability": "Clear.",
+    "reason": "The collection check reads used, then threshold. Two or more values are joined and top drops by count-1. Zero pushes an empty string. One leaves the stack unchanged. Signed compare. A negative count does nothing. It agrees. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Signed count, tag 4 for text."
+  },
+  "08807a44": {
+    "abi": "state a0, index a1, number a2, output slot a3, text pointer in v0. The declaration agrees with script_slots. The two callers 08807b18 and 08807b78 pass a local pointer in a3 and test v0 for zero.",
+    "aliasing": "The output pointer is written only on success.",
+    "decision": "accept",
+    "layout": "Closure count +0x07, native captures from +0x10 in steps of 8, script captures from +0x18 in steps of 4, agreeing with the constructor size 0x1c for one capture at 08ab04c0. Capture slot +0x08 agrees with closeScriptValues 08ab05dc. Prototype names +0x1c and nameCapacity +0x24. Text starts at +16 as in the accepted KeyHeader.",
+    "ownership": "Returns borrowed text. The slot belongs to the closure or to the stack.",
+    "readability": "Clear. The one-element arrays stand for variable length and are indexed past one on purpose.",
+    "reason": "Only the upper bound of number is checked, signed, in both branches. Zero or negative numbers are not rejected, as in the original. A native capture returns the empty text at 08ba9e2c. Rechecked for 0230c: the function text, compiled bytes, relocations and the types it uses are unchanged from 0230b, so the findings above carry over.",
+    "source_sha256": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "types": "Unsigned byte count compared as int. Signed name capacity."
+  }
+}

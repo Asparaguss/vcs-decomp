@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "cachedVerticalHit": "088b1ab4"
+  },
+  "imports": {
+    "traceTriangle": "088b1b74"
+  },
+  "profiles": {
+    "vertical.cpp": "stream"
+  },
+  "symbolic_review": [
+    "cachedVerticalHit"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "addColorRange": "089414d8",
+    "loadFrontA": "0882ee10",
+    "loadFrontB": "0882efbc"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "initColorRange": "08941804",
+    "initFront": "08ae1b78",
+    "moveStorage": "08af54a4",
+    "releaseBytes": "08abe398",
+    "reserveObject": "08abe278",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "arrays.cpp": "gp_nog"
+  },
+  "symbolic_review": [
+    "loadFrontA",
+    "loadFrontB",
+    "addColorRange"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "functions": {
+    "addGameMinutes": "08966e58",
+    "clearPreviousVehicle": "08966fcc",
+    "refreshStreaming": "08966de0",
+    "resetTransition": "08966dc8",
+    "subtractGameMinutes": "08966ee8"
+  },
+  "imports": {
+    "D_08bb3b40": "08bb3b40",
+    "D_08bb3b41": "08bb3b41",
+    "ageTimers": "088f3420",
+    "cancelIdleReads": "08ad323c",
+    "clearDistantEntities": "08ad35a8",
+    "clearRadarLinks": "0880dd60",
+    "createRadarService": "08b65844",
+    "currentPlayerIndex": "08bb3bd8",
+    "focusCollisionBanks": "08809600",
+    "gameDay": "08bb4030",
+    "makeVehicleHandle": "08b6cc28",
+    "objectPool_08badefc": "08badefc",
+    "playerTable": "08bde4b0",
+    "previousVehicle": "08bb4068",
+    "scriptVehicles": "08bb32a4",
+    "service_08bb343c": "08bb343c",
+    "setGameClock": "08941948",
+    "snapshotClock": "08a11208",
+    "syncImages": "08a07508",
+    "trafficVehicles": "08bb329c",
+    "transitionActive": "08bb40e5",
+    "transitionCounter": "08bb4128",
+    "transitionReady": "08bb40e4",
+    "updateClock": "08a11214"
+  },
+  "profiles": {
+    "transition.cpp": "gp"
+  },
+  "symbolic_review": [
+    "resetTransition",
+    "refreshStreaming",
+    "addGameMinutes",
+    "subtractGameMinutes",
+    "clearPreviousVehicle"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "clearRadarLinks": "0880dd60",
+    "setRadarFlag": "0880f4ec"
+  },
+  "imports": {
+    "objectPool_08badef8": "08badef8",
+    "objectPool_08badefc": "08badefc",
+    "objectPool_08badf08": "08badf08",
+    "resolveHandle_08b65c68": "08b65c68",
+    "resolveHandle_08b65cc4": "08b65cc4",
+    "resolveHandle_08b65d28": "08b65d28"
+  },
+  "profiles": {
+    "links.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setRadarFlag",
+    "clearRadarLinks"
+  ]
+}

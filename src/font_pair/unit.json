@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "applyBrightFont": "08874254",
+    "applyDarkFont": "088743ec"
+  },
+  "imports": {
+    "radarTint": "08a3550c",
+    "resetFont": "08b0c05c",
+    "setFontScale": "08b0c520",
+    "setFontTint": "08b0c4a8",
+    "writeByte_08b0c510": "08b0c510",
+    "writeWord_08b0c498": "08b0c498"
+  },
+  "profiles": {
+    "fonts.cpp": "gp"
+  },
+  "symbolic_review": []
+}

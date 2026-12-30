@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "advanceCycleJump": "0896b340"
+  },
+  "imports": {
+    "D_08bb3b5c": "08bb3b5c",
+    "applyCycleJump": "089698c8",
+    "blendAnimation": "0893ea14",
+    "controllerForPlayer": "0898b428",
+    "findRiderAnimation": "0886d4bc",
+    "initModelManager": "08b65564",
+    "jumpHeld": "0898bc6c",
+    "jumpPressed": "0898bd24",
+    "keepPed": "0890d44c",
+    "maxCycleCharge": "08bad990",
+    "modelManager": "08bb342c",
+    "onAnimationEnd": "088905f0",
+    "playerState": "08960424",
+    "seekRiderAnimation": "08890474"
+  },
+  "profiles": {
+    "jump.cpp": "gp"
+  },
+  "symbolic_review": [
+    "advanceCycleJump"
+  ]
+}

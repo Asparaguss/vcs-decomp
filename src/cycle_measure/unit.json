@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "measureCycle": "08969998"
+  },
+  "imports": {
+    "angleFromSlope": "08964540"
+  },
+  "profiles": {
+    "wheel.cpp": "gp"
+  },
+  "symbolic_review": [
+    "measureCycle"
+  ]
+}

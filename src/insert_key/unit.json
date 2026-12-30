@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "insertKey": "08b67558"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "insert_key.cpp": "gp_alias0"
+  },
+  "symbolic_review": [
+    "insertKey"
+  ]
+}

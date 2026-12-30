@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "selectViewRange": "08a1d2d8"
+  },
+  "imports": {
+    "highViewRange": "08b814d8",
+    "leaf_08b01e00": "08b01e00",
+    "lowViewRange": "08b814b0",
+    "middleViewRange": "08b814c4",
+    "setHeight": "08a1d3dc",
+    "viewIndex": "08a1d810"
+  },
+  "profiles": {
+    "range.cpp": "stream"
+  },
+  "symbolic_review": []
+}

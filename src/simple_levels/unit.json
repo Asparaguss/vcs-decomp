@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "registerSimpleModel": "08aae270",
+    "spawnFirstModel": "08aade14"
+  },
+  "imports": {
+    "allocateFrame": "08972da4",
+    "cloneLevel": "0895b708",
+    "initModelBase": "088df69c",
+    "initialize_0895b9c8": "0895b9c8",
+    "registerCleanup": "08b60680",
+    "registerExample": "08a312b4",
+    "retainInstance": "0887f368",
+    "simpleModelCleanup": "08bb1240",
+    "simpleModelExample": "08e80850",
+    "simpleModelKind": "08bb4558",
+    "simpleModelMethods": "08ba7ed0",
+    "simpleModelName": "08b826e0"
+  },
+  "profiles": {
+    "levels.cpp": "gp"
+  },
+  "symbolic_review": [
+    "spawnFirstModel",
+    "registerSimpleModel"
+  ]
+}

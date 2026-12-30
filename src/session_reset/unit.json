@@ -1,0 +1,57 @@
+{
+  "functions": {
+    "allocatePosition": "08adffc8",
+    "preloadSession": "08adfa14",
+    "purgeSession": "08adfdb4",
+    "releasePosition": "08adffec",
+    "releaseSessionModels": "08adf9a4",
+    "resetSessionStreams": "08adb9dc"
+  },
+  "imports": {
+    "allocateImage": "08abe57c",
+    "archiveContains": "08ad3538",
+    "archiveIntention": "08ad3bf0",
+    "cancelIdleReads": "08ad323c",
+    "clearSessionResources": "089ec3fc",
+    "clearStreamingZone": "08ad3670",
+    "collisionHeap": "08bc7cf0",
+    "compactAll": "08abee2c",
+    "createService_08b6572c": "08b6572c",
+    "drainStreaming": "08ad3610",
+    "dropUnprotectedBanks": "088099b0",
+    "evictPed": "08ad38dc",
+    "evictVehicle": "08ad38a0",
+    "ferrisModels": "08bb1dc8",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "positionHeap": "08bc8e40",
+    "purgeStreaming": "08ad3634",
+    "rebuildStorage": "0887f804",
+    "releaseAmbientModel": "08ad37e0",
+    "releaseImage": "08abe8f4",
+    "releaseMissionModel": "08ad37c0",
+    "releaseStreamId": "08ad3780",
+    "removeHighModels": "08ad34bc",
+    "requestById": "08ad3258",
+    "requestInitialPedestrians": "08ad312c",
+    "requestInitialWeapons": "08ad317c",
+    "resetSessionArea": "08addf74",
+    "resetVehicles": "08ad31cc",
+    "service_08bb3434": "08bb3434",
+    "sessionFlag": "08bb2dce",
+    "setStreamFlags": "08ad372c",
+    "streamFlags": "08ad3708",
+    "streamReady": "08ad3698"
+  },
+  "profiles": {
+    "session_reset.cpp": "stream"
+  },
+  "symbolic_review": [
+    "resetSessionStreams",
+    "releaseSessionModels",
+    "preloadSession",
+    "purgeSession",
+    "allocatePosition",
+    "releasePosition"
+  ]
+}

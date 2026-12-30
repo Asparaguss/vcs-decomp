@@ -1,0 +1,50 @@
+{
+  "functions": {
+    "drawControllerCaption": "0898b4f8",
+    "drawTimedCaption": "0896d128"
+  },
+  "imports": {
+    "D_08bb3b4c": "08bb3b4c",
+    "activeBigLabelSetting": "08bad9a8",
+    "areaService": "08bc9100",
+    "areaServiceReady": "08bb3b68",
+    "bigLabelSetting": "08bad9a4",
+    "captionCamera": "08bc7e30",
+    "captionCleanup": "08bade64",
+    "captionFirst": "08bb4158",
+    "captionSecond": "08bb415c",
+    "controllerMuted": "08bb1954",
+    "createRadarService": "08b65844",
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38",
+    "drawBox": "08af5130",
+    "initAreaService": "0882d794",
+    "initLabelService": "089f620c",
+    "initRect": "089d1b1c",
+    "insertNumbers": "08abad24",
+    "labelService": "08baf748",
+    "lineLeft": "08bde030",
+    "makeRect": "08873400",
+    "missingController": "08bb41a5",
+    "missingControllerKey": "08badeb8",
+    "printHudLabel": "08b0c138",
+    "radarTint": "08a3550c",
+    "readByte_0882e9b4": "0882e9b4",
+    "registerHandler_08b60680": "08b60680",
+    "reserveObject_08abe278": "08abe278",
+    "resetFont": "08b0c05c",
+    "resolveLabel": "089f6390",
+    "service_08bb343c": "08bb343c",
+    "setFontBox": "08b0c4d4",
+    "setFontTint": "08b0c4a8",
+    "setJustification": "08b0c604",
+    "timedCaptionKey": "08bb4150",
+    "writeWord_08b0c498": "08b0c498",
+    "wrongController": "08bb41a7",
+    "wrongControllerKey": "08badec0"
+  },
+  "profiles": {
+    "caption.cpp": "gp"
+  },
+  "symbolic_review": []
+}

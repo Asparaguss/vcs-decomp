@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "clearDistanceDrawQueue": "08b6e5d8",
+    "createDistanceDrawQueue": "08b6e538",
+    "insertDistanceDraw": "08b6e628",
+    "recycleDistanceDraw": "08b6e6dc"
+  },
+  "imports": {
+    "linkDraw_08b6e71c": "08b6e71c",
+    "reserveArray": "08abe29c",
+    "unlinkDraw_08b6e734": "08b6e734"
+  },
+  "profiles": {
+    "clients.cpp": "gp"
+  },
+  "symbolic_review": []
+}

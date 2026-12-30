@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "assignText": "08b655b8"
+  },
+  "imports": {
+    "allocateImage": "08abe57c",
+    "allocationSize": "08abef54",
+    "copyImage": "089645dc",
+    "emptyText": "08bb3420",
+    "mainHeap": "08bc6500",
+    "reallocateImage": "08abe6bc",
+    "releaseImage": "08abe8f4"
+  },
+  "profiles": {
+    "assign_text.cpp": "gp"
+  },
+  "symbolic_review": [
+    "assignText"
+  ]
+}

@@ -1,0 +1,2090 @@
+{
+  "audit": "398fa903f670791cde3ddc131f375d27accbc1c85032ae7743ae06d8ddf00450",
+  "baseline": 230,
+  "boundaries": {
+    "assignScriptIndex": [
+      "0880748c",
+      132,
+      "53e4531f05ec2ce69439a5e0f5e1a1be0c1afc2610b83208dc64e7e944ef12e1"
+    ],
+    "assignScriptPair": [
+      "088073cc",
+      72,
+      "1c8317533afeb2bfb042bdb317c1d0428c0a346f0a465cff619c38ce5a1ec031"
+    ],
+    "assignScriptRaw": [
+      "08807414",
+      120,
+      "824e8d63203b755f6d97a968fc936bcf8d80afcbe8cf02a0c6fbbe43a8a1074e"
+    ],
+    "callScript": [
+      "08807644",
+      40,
+      "29fd6b0dad9e664023bd82e2d0a39662f3ff8e0d001822d4ebff3eec763414a2"
+    ],
+    "compareLabelKey": [
+      "08b582cc",
+      52,
+      "80e9410b5e8cda022734ae7bba091978a21010b23e927e9469800319b2b7d287"
+    ],
+    "copyScriptValue": [
+      "0880682c",
+      92,
+      "09e6489362e822cc8af6e789273c4ac6b0a7ff8105a9ef6be76260e8eb211bf4"
+    ],
+    "describeCall": [
+      "089e6f54",
+      304,
+      "4c0233fb3b1dbd1d1bbe058d02b71c35be273b1dbb8fbd55157abaef3dc7de13"
+    ],
+    "errorNumber": [
+      "08b552f4",
+      12,
+      "5792e5252c6730916ec9682c3ed52e7a8254ba601f57663e372aef113dc1f493"
+    ],
+    "errorText": [
+      "08b583a8",
+      1484,
+      "a3f214751d38b6e62d0a6c70fbc4dd6957c4bb9c63911d31c0db26313e141d0d"
+    ],
+    "findCallInfo": [
+      "089e69e8",
+      136,
+      "538ccabb6ffb7c7d3e58fedcebad81bc7bf2d49bbf2596e550923f4966e5537b"
+    ],
+    "insertScriptValue": [
+      "0880673c",
+      136,
+      "9f68a71081419655e0154e3766582ac7b72deb9e5dc6045a27882107e1f1b916"
+    ],
+    "joinScriptValues": [
+      "08807904",
+      204,
+      "3ecb60010f8ca9498e239714abf727d5f47cd8fd2028e03ac443194d85db4468"
+    ],
+    "loadScript": [
+      "0880771c",
+      116,
+      "a9f870c8d3b2444d58718b703c6624da9773913bd4ef8556a5be080dc6657869"
+    ],
+    "loadScriptFile": [
+      "0889e124",
+      580,
+      "d046943e71d3a7cf2d1d286f2f359386c752cf83064937974f88f33482665771"
+    ],
+    "popScriptInteger": [
+      "0889d964",
+      116,
+      "14544a47dd4407cf81a8412958e550ae99d468b61ae3d4e01a4c34f3a9e73ef2"
+    ],
+    "pushScriptCallback": [
+      "08806fa8",
+      240,
+      "3d38af2faba578cf040ffbc98584fbff3eb12b2f69db0fe5b2825930368c98c8"
+    ],
+    "pushScriptFormat": [
+      "08806f24",
+      132,
+      "4804cd0cc1ecb6e3c6da521343fb2b11233d62fb4a8d47a8780cd42c22cb80e9"
+    ],
+    "pushScriptKey": [
+      "08806de0",
+      136,
+      "6359169636824cc5f26ebc3ffe8af2dfc804cd991c8960212d8bd3bddc7d7389"
+    ],
+    "pushScriptMetatable": [
+      "08807294",
+      176,
+      "9288116ea00762411bbef7ff58cefbe89f93ac794500229e7d46775e7e725df7"
+    ],
+    "pushScriptName": [
+      "08806e68",
+      88,
+      "b05ef0ffe9ff68959d6235c6edd63e6958b95cf74fdf339cb6289d949303e956"
+    ],
+    "pushScriptTable": [
+      "08807220",
+      116,
+      "487bbe048feeacfa500610e8c29834166cacebbaeef3d5d1b293bff3cc37909b"
+    ],
+    "readScriptIndex": [
+      "088071ac",
+      116,
+      "977d24880ca1483125b472bf578b25af484045c3787bb4280bf568774774a376"
+    ],
+    "readScriptPair": [
+      "088070dc",
+      108,
+      "a815060ab374039d565b8b7b0622bb8a1da26f29628a27007f5c20ff9e3705e0"
+    ],
+    "readScriptRaw": [
+      "08807148",
+      100,
+      "2b55a9dd900f9e60f15122c225bdaa1a20f7decb640e8af707f8d88bbdb587a5"
+    ],
+    "removeScriptValue": [
+      "088066c0",
+      124,
+      "82df888921ccb8fd28890effa9104c30201f73f3f91130e1af3b98d6f8a0d133"
+    ],
+    "runLoadedScript": [
+      "0889e47c",
+      88,
+      "567f38bff37211fc1a3ac2b6e37d9e13dd19ca26511392c77fd84df4374794f6"
+    ],
+    "scriptArgumentCount": [
+      "08806634",
+      32,
+      "8d028d528e61630715589a1fb392c8e7b2c433595eeb07a7a75502125262e29d"
+    ],
+    "scriptFormatError": [
+      "0889d1fc",
+      144,
+      "7fdd46b8ede2a00e8ffb6d03866a8c2c5ebd6a105130bc95a643c7d0f4278957"
+    ],
+    "scriptSetTop": [
+      "08806654",
+      108,
+      "4c8aa2dd8d35532d8fb8ffa6a847f01017f7e6e5b4ba5c9ad348e0de49b70ac7"
+    ],
+    "scriptTextLength": [
+      "08806bd8",
+      132,
+      "b0e9fd8c0bac5b97d382494ac5777bb1ff2cfc5645b3ae1c5d438d6c7d6ca51e"
+    ],
+    "scriptToText": [
+      "08806b2c",
+      172,
+      "7ad4b66b8014e170ce835fc1169e61e2bb931b7540d4a1a07bca2c954fd02882"
+    ],
+    "scriptTypeAt": [
+      "08806888",
+      44,
+      "94cac3f3c6777ca39c98a0242ea15f6a956b3a97efc05ebca87c03c3cef395e0"
+    ],
+    "scriptTypeName": [
+      "088068b4",
+      44,
+      "34d86c35b6acf2dd7350ebccab2bc75ca21c2e74ba84f65c749ff9d4460c5892"
+    ],
+    "scriptUserData": [
+      "08806c5c",
+      108,
+      "10bcc39d4254df4a5e800d4b9fd8b69a700c59b19a1b60a1d9ba30cac5abd6bd"
+    ],
+    "setScriptMetatable": [
+      "08807510",
+      180,
+      "95b4c153348ffc3c756455ff48fd7b796e9d0f8babb7fb9d3f9b75a964b36815"
+    ],
+    "stringBytes": [
+      "08b58974",
+      36,
+      "3f3e90f7f880e36de79b8caf89183e2fd025de71e0774276b09b3712a567e377"
+    ],
+    "writeFormat": [
+      "08b55920",
+      64,
+      "294795c643ecbc0629c1466e1729a6d0bffa9a9f2856a293b3a45d91c57bf204"
+    ]
+  },
+  "caller_hash": "sha256 of each direct caller body",
+  "constants": {
+    "alertName": [
+      "08baba80",
+      7,
+      "8ecd3d3dcea897171bd217f946186a86193f7095e4e737f6f37b962334196a16"
+    ],
+    "argumentMessage": [
+      "08b7a700",
+      30,
+      "64e4ec4944f501e1bb2a1d33982253a02787c6fde1f7fb30108b532fd102ebb7"
+    ],
+    "expectedMessage": [
+      "08b7a720",
+      20,
+      "6541ffb54256b75a33a516bb833cf03c69bf9b052f445460fb6404e396b22595"
+    ],
+    "infoName": [
+      "08baba18",
+      2,
+      "481daf8515fdae90077119892b048315b0360444bdf88df302520322541847aa"
+    ],
+    "lineMessage": [
+      "08baba88",
+      4,
+      "f71e7285d43e4414430f311852dc32b471d8bfba64d01282af7dbc5f26699171"
+    ],
+    "methodKind": [
+      "08baba1c",
+      7,
+      "5e7b63bdc90e445ef31bf0475a83b41cf12788c439a851e2f335d8335303487b"
+    ],
+    "modeKey": [
+      "08baba48",
+      7,
+      "68bfa6bd0208829f960e4f0f7a57b18c5be224350a26b1f2d578829daa22177d"
+    ],
+    "noPositionText": [
+      "08baba34",
+      1,
+      "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    ],
+    "readMessage": [
+      "08b7a748",
+      19,
+      "a530a8a0dd28344b76a2b1610297b675f13833bdc1579eca05c14933c09f12c6"
+    ],
+    "selfMessage": [
+      "08b7a6e0",
+      30,
+      "573c2fc17370eb00a898d17cc7be4b1809421d4e3bf1b89ad5a4ff04e960346f"
+    ],
+    "unknownName": [
+      "08baba24",
+      2,
+      "b813d21bdb2ae744a65ad78d0695cbf15a7750ca8a4828b4518913a26849bd05"
+    ],
+    "weakKeys": [
+      "08baba50",
+      2,
+      "3038a3216fba1e955d90addce0a77d46bdef7b51cfeb73a273989a68e093f225"
+    ],
+    "whereFields": [
+      "08baba28",
+      4,
+      "29df759798b69d72b96a450349a6a0d356016d2a6fe42eeee2996a947c9de7fb"
+    ],
+    "whereMessage": [
+      "08baba2c",
+      8,
+      "7023bfa96373f5b4d6639e7d30e150b4624a86b6caffb3da6721971518c84e3f"
+    ]
+  },
+  "controls": {
+    "src/script_math/callbacks.cpp": "0b27c4c38a04d22bbfe937fb2652d1cb5941b8c76ef9805c2c4b5ce8d15c5c91",
+    "src/script_state/script_state.hpp": "11d06a3fd11ce05f3d008c2fd26ae069195d017feb3235ed5a4be2a261e159c8"
+  },
+  "credit": 0,
+  "data": [
+    "alertName",
+    "argumentMessage",
+    "expectedMessage",
+    "infoName",
+    "lineMessage",
+    "methodKind",
+    "modeKey",
+    "noPositionText",
+    "readMessage",
+    "readTextChunk",
+    "selfMessage",
+    "standardFiles",
+    "unknownName",
+    "weakKeys",
+    "whereFields",
+    "whereMessage"
+  ],
+  "dependencies": {
+    "src/script_state/script_state.hpp": "11d06a3fd11ce05f3d008c2fd26ae069195d017feb3235ed5a4be2a261e159c8"
+  },
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Any interpreter state word, stack index and service answer. Text buffers with a start or end position inside their 1024 bytes. Library lists end with an empty name. The text reader is only passed on by address. The function catalogue does not list it, and no code here calls it.",
+  "effects": "Every ordinary read, ordered write, service call with arguments, executed body, return value and preserved register is stated by the model and compared with the original instructions.",
+  "excluded": {},
+  "functions": {
+    "appendBufferText": "0889de24",
+    "appendTopText": "0889def0",
+    "balanceTextPieces": "0889dd14",
+    "callMetatableField": "0889d76c",
+    "checkNamedData": "0889d374",
+    "createNamedMetatable": "0889d28c",
+    "elementCount": "0889db90",
+    "emptyTextBuffer": "0889dcac",
+    "finishTextBuffer": "0889deb8",
+    "loadScriptText": "0889e390",
+    "prepareTextBuffer": "0889ddec",
+    "pushCountTable": "0889d9d8",
+    "pushMetatableField": "0889d6dc",
+    "pushNamedMetatable": "0889d344",
+    "pushScriptPosition": "0889d184",
+    "registerScriptLibrary": "0889d80c",
+    "reportReadFailure": "0889e0a8",
+    "reportScriptFailure": "0889e3bc",
+    "runScriptChunk": "0889e504",
+    "runScriptFile": "0889e4d4",
+    "runScriptText": "0889e534",
+    "scriptArgumentError": "0889cffc",
+    "scriptExpectedError": "0889d0c4",
+    "scriptTypeError": "0889d140",
+    "setElementCount": "0889da8c"
+  },
+  "generator": {
+    "mkproof.py": "8019b28ad382a7e59e86a3547102ade7970308bb6cc4c09a190c7569a83a186a",
+    "spec": "4021eabf271d9dbacb621d79792c21c2f18a09b9e97cba53945067a213cac51d"
+  },
+  "helper_data": {},
+  "helper_relocs": {
+    "copyImage": [],
+    "pushScriptNumber": []
+  },
+  "helpers": {
+    "copyImage": [
+      "089645dc",
+      500,
+      "3746668070e55d84a9a4dd1ba80b213b5abbfa7d07200438fbef1470067af98e"
+    ],
+    "pushScriptNumber": [
+      "08806dc0",
+      32,
+      "6e766ff2f34d5752a5f826cb19e90a1512fb01df38855df30331773dd999b578"
+    ]
+  },
+  "imports": {
+    "alertName": "08baba80",
+    "argumentMessage": "08b7a700",
+    "assignScriptIndex": "0880748c",
+    "assignScriptPair": "088073cc",
+    "assignScriptRaw": "08807414",
+    "callScript": "08807644",
+    "compareLabelKey": "08b582cc",
+    "copyImage": "089645dc",
+    "copyScriptValue": "0880682c",
+    "describeCall": "089e6f54",
+    "errorNumber": "08b552f4",
+    "errorText": "08b583a8",
+    "expectedMessage": "08b7a720",
+    "findCallInfo": "089e69e8",
+    "infoName": "08baba18",
+    "insertScriptValue": "0880673c",
+    "joinScriptValues": "08807904",
+    "lineMessage": "08baba88",
+    "loadScript": "0880771c",
+    "loadScriptFile": "0889e124",
+    "methodKind": "08baba1c",
+    "modeKey": "08baba48",
+    "noPositionText": "08baba34",
+    "popScriptInteger": "0889d964",
+    "pushScriptCallback": "08806fa8",
+    "pushScriptFormat": "08806f24",
+    "pushScriptKey": "08806de0",
+    "pushScriptMetatable": "08807294",
+    "pushScriptName": "08806e68",
+    "pushScriptNumber": "08806dc0",
+    "pushScriptTable": "08807220",
+    "readMessage": "08b7a748",
+    "readScriptIndex": "088071ac",
+    "readScriptPair": "088070dc",
+    "readScriptRaw": "08807148",
+    "readTextChunk": "0889e368",
+    "removeScriptValue": "088066c0",
+    "runLoadedScript": "0889e47c",
+    "scriptArgumentCount": "08806634",
+    "scriptFormatError": "0889d1fc",
+    "scriptSetTop": "08806654",
+    "scriptTextLength": "08806bd8",
+    "scriptToText": "08806b2c",
+    "scriptTypeAt": "08806888",
+    "scriptTypeName": "088068b4",
+    "scriptUserData": "08806c5c",
+    "selfMessage": "08b7a6e0",
+    "setScriptMetatable": "08807510",
+    "standardFiles": "08ba3cac",
+    "stringBytes": "08b58974",
+    "unknownName": "08baba24",
+    "weakKeys": "08baba50",
+    "whereFields": "08baba28",
+    "whereMessage": "08baba2c",
+    "writeFormat": "08b55920"
+  },
+  "inputs": "38147610bd357b20d31223ff7a0081a005c4f9cf8963ef6d639e171f54754b1a",
+  "local_helpers": {
+    "__0F5Wclean_script_auxiliaryJpopScriptP65Sclean_script_stateFStatei": {
+      "bytes": 32,
+      "offset": 512,
+      "relocs": [
+        [
+          12,
+          4,
+          "scriptSetTop"
+        ]
+      ],
+      "sha256": "a09f81b96a6afe7c151d2207638d9fe8733de512be019995609c4f636cf304e9"
+    },
+    "__0F5Wclean_script_auxiliaryNabsoluteIndexP65Sclean_script_stateFStatei": {
+      "bytes": 72,
+      "offset": 1092,
+      "relocs": [
+        [
+          40,
+          4,
+          "scriptArgumentCount"
+        ]
+      ],
+      "sha256": "f681d5b28594dea9bdde298a1989801bd08bb572eb0020595f2b945c42709985"
+    }
+  },
+  "object_sha": "111dd8da43df0c0770b3aad487cff4c4cd4460e0c5b6f2440938123d43c0a4e9",
+  "peers": [],
+  "profiles": {
+    "auxiliary.cpp": "gp16"
+  },
+  "relocs": {
+    "appendBufferText": [
+      [
+        68,
+        4,
+        "prepareTextBuffer"
+      ]
+    ],
+    "appendTopText": [
+      [
+        36,
+        4,
+        "scriptTextLength"
+      ],
+      [
+        84,
+        4,
+        "scriptToText"
+      ],
+      [
+        100,
+        4,
+        "copyImage"
+      ],
+      [
+        124,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        140,
+        4,
+        "emptyTextBuffer"
+      ],
+      [
+        160,
+        4,
+        "insertScriptValue"
+      ],
+      [
+        180,
+        4,
+        "balanceTextPieces"
+      ]
+    ],
+    "balanceTextPieces": [
+      [
+        60,
+        4,
+        "scriptTextLength"
+      ],
+      [
+        80,
+        4,
+        "scriptTextLength"
+      ],
+      [
+        160,
+        4,
+        "joinScriptValues"
+      ]
+    ],
+    "callMetatableField": [
+      [
+        48,
+        4,
+        "scriptArgumentCount"
+      ],
+      [
+        76,
+        4,
+        "pushMetatableField"
+      ],
+      [
+        104,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        124,
+        4,
+        "callScript"
+      ]
+    ],
+    "checkNamedData": [
+      [
+        28,
+        4,
+        "pushScriptMetatable"
+      ],
+      [
+        48,
+        4,
+        "readScriptRaw"
+      ],
+      [
+        60,
+        4,
+        "scriptToText"
+      ],
+      [
+        80,
+        4,
+        "compareLabelKey"
+      ],
+      [
+        100,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        128,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        140,
+        4,
+        "scriptUserData"
+      ]
+    ],
+    "createNamedMetatable": [
+      [
+        20,
+        4,
+        "pushScriptName"
+      ],
+      [
+        32,
+        4,
+        "readScriptRaw"
+      ],
+      [
+        44,
+        4,
+        "scriptTypeAt"
+      ],
+      [
+        72,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        80,
+        4,
+        "pushScriptTable"
+      ],
+      [
+        92,
+        4,
+        "pushScriptName"
+      ],
+      [
+        104,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        116,
+        4,
+        "assignScriptRaw"
+      ],
+      [
+        128,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        140,
+        4,
+        "pushScriptName"
+      ],
+      [
+        152,
+        4,
+        "assignScriptRaw"
+      ]
+    ],
+    "elementCount": [
+      [
+        44,
+        4,
+        "scriptArgumentCount"
+      ],
+      [
+        64,
+        7,
+        "infoName"
+      ],
+      [
+        72,
+        4,
+        "pushScriptKey"
+      ],
+      [
+        84,
+        4,
+        "readScriptRaw"
+      ],
+      [
+        96,
+        4,
+        "popScriptInteger"
+      ],
+      [
+        112,
+        4,
+        "pushCountTable"
+      ],
+      [
+        124,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        136,
+        4,
+        "readScriptRaw"
+      ],
+      [
+        148,
+        4,
+        "popScriptInteger"
+      ],
+      [
+        196,
+        4,
+        "readScriptIndex"
+      ],
+      [
+        208,
+        4,
+        "scriptTypeAt"
+      ],
+      [
+        228,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        248,
+        4,
+        "scriptSetTop"
+      ]
+    ],
+    "emptyTextBuffer": [
+      [
+        56,
+        4,
+        "pushScriptKey"
+      ]
+    ],
+    "finishTextBuffer": [
+      [
+        12,
+        4,
+        "emptyTextBuffer"
+      ],
+      [
+        24,
+        4,
+        "joinScriptValues"
+      ]
+    ],
+    "loadScriptText": [
+      [
+        24,
+        4,
+        "loadScript"
+      ],
+      [
+        12,
+        5,
+        "readTextChunk"
+      ],
+      [
+        28,
+        6,
+        "readTextChunk"
+      ]
+    ],
+    "prepareTextBuffer": [
+      [
+        12,
+        4,
+        "emptyTextBuffer"
+      ],
+      [
+        28,
+        4,
+        "balanceTextPieces"
+      ]
+    ],
+    "pushCountTable": [
+      [
+        20,
+        4,
+        "readScriptIndex"
+      ],
+      [
+        32,
+        4,
+        "scriptTypeAt"
+      ],
+      [
+        52,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        60,
+        4,
+        "pushScriptTable"
+      ],
+      [
+        72,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        84,
+        4,
+        "setScriptMetatable"
+      ],
+      [
+        92,
+        7,
+        "modeKey"
+      ],
+      [
+        100,
+        4,
+        "pushScriptKey"
+      ],
+      [
+        108,
+        7,
+        "weakKeys"
+      ],
+      [
+        116,
+        4,
+        "pushScriptKey"
+      ],
+      [
+        128,
+        4,
+        "assignScriptRaw"
+      ],
+      [
+        140,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        156,
+        4,
+        "assignScriptIndex"
+      ]
+    ],
+    "pushMetatableField": [
+      [
+        20,
+        4,
+        "pushScriptMetatable"
+      ],
+      [
+        40,
+        4,
+        "pushScriptName"
+      ],
+      [
+        52,
+        4,
+        "readScriptRaw"
+      ],
+      [
+        64,
+        4,
+        "scriptTypeAt"
+      ],
+      [
+        84,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        112,
+        4,
+        "removeScriptValue"
+      ]
+    ],
+    "pushNamedMetatable": [
+      [
+        12,
+        4,
+        "pushScriptName"
+      ],
+      [
+        24,
+        4,
+        "readScriptRaw"
+      ]
+    ],
+    "pushScriptPosition": [
+      [
+        16,
+        4,
+        "findCallInfo"
+      ],
+      [
+        32,
+        7,
+        "whereFields"
+      ],
+      [
+        40,
+        4,
+        "describeCall"
+      ],
+      [
+        64,
+        7,
+        "whereMessage"
+      ],
+      [
+        72,
+        4,
+        "pushScriptFormat"
+      ],
+      [
+        88,
+        7,
+        "noPositionText"
+      ],
+      [
+        96,
+        4,
+        "pushScriptKey"
+      ]
+    ],
+    "registerScriptLibrary": [
+      [
+        56,
+        4,
+        "pushScriptName"
+      ],
+      [
+        68,
+        4,
+        "readScriptPair"
+      ],
+      [
+        80,
+        4,
+        "scriptTypeAt"
+      ],
+      [
+        100,
+        4,
+        "scriptSetTop"
+      ],
+      [
+        108,
+        4,
+        "pushScriptTable"
+      ],
+      [
+        120,
+        4,
+        "pushScriptName"
+      ],
+      [
+        132,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        144,
+        4,
+        "assignScriptPair"
+      ],
+      [
+        160,
+        4,
+        "insertScriptValue"
+      ],
+      [
+        196,
+        4,
+        "pushScriptName"
+      ],
+      [
+        224,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        256,
+        4,
+        "pushScriptCallback"
+      ],
+      [
+        268,
+        4,
+        "assignScriptPair"
+      ],
+      [
+        300,
+        4,
+        "scriptSetTop"
+      ]
+    ],
+    "reportReadFailure": [
+      [
+        28,
+        4,
+        "scriptToText"
+      ],
+      [
+        44,
+        4,
+        "errorNumber"
+      ],
+      [
+        36,
+        5,
+        "readMessage"
+      ],
+      [
+        48,
+        6,
+        "readMessage"
+      ],
+      [
+        52,
+        4,
+        "errorText"
+      ],
+      [
+        72,
+        4,
+        "pushScriptFormat"
+      ],
+      [
+        84,
+        4,
+        "removeScriptValue"
+      ]
+    ],
+    "reportScriptFailure": [
+      [
+        28,
+        7,
+        "alertName"
+      ],
+      [
+        32,
+        4,
+        "pushScriptName"
+      ],
+      [
+        44,
+        4,
+        "readScriptPair"
+      ],
+      [
+        56,
+        4,
+        "scriptTypeAt"
+      ],
+      [
+        80,
+        4,
+        "insertScriptValue"
+      ],
+      [
+        96,
+        4,
+        "callScript"
+      ],
+      [
+        112,
+        5,
+        "standardFiles"
+      ],
+      [
+        116,
+        6,
+        "standardFiles"
+      ],
+      [
+        120,
+        7,
+        "lineMessage"
+      ],
+      [
+        132,
+        4,
+        "scriptToText"
+      ],
+      [
+        148,
+        4,
+        "writeFormat"
+      ],
+      [
+        160,
+        4,
+        "scriptSetTop"
+      ]
+    ],
+    "runScriptChunk": [
+      [
+        12,
+        4,
+        "loadScriptText"
+      ],
+      [
+        24,
+        4,
+        "runLoadedScript"
+      ]
+    ],
+    "runScriptFile": [
+      [
+        12,
+        4,
+        "loadScriptFile"
+      ],
+      [
+        24,
+        4,
+        "runLoadedScript"
+      ]
+    ],
+    "runScriptText": [
+      [
+        24,
+        4,
+        "stringBytes"
+      ],
+      [
+        44,
+        4,
+        "runScriptChunk"
+      ]
+    ],
+    "scriptArgumentError": [
+      [
+        36,
+        4,
+        "findCallInfo"
+      ],
+      [
+        44,
+        7,
+        "infoName"
+      ],
+      [
+        52,
+        4,
+        "describeCall"
+      ],
+      [
+        64,
+        4,
+        "compareLabelKey"
+      ],
+      [
+        68,
+        7,
+        "methodKind"
+      ],
+      [
+        124,
+        4,
+        "scriptFormatError"
+      ],
+      [
+        112,
+        5,
+        "selfMessage"
+      ],
+      [
+        128,
+        6,
+        "selfMessage"
+      ],
+      [
+        140,
+        7,
+        "unknownName"
+      ],
+      [
+        168,
+        4,
+        "scriptFormatError"
+      ],
+      [
+        152,
+        5,
+        "argumentMessage"
+      ],
+      [
+        172,
+        6,
+        "argumentMessage"
+      ]
+    ],
+    "scriptExpectedError": [
+      [
+        40,
+        4,
+        "scriptTypeAt"
+      ],
+      [
+        20,
+        5,
+        "expectedMessage"
+      ],
+      [
+        44,
+        6,
+        "expectedMessage"
+      ],
+      [
+        52,
+        4,
+        "scriptTypeName"
+      ],
+      [
+        72,
+        4,
+        "pushScriptFormat"
+      ],
+      [
+        88,
+        4,
+        "scriptArgumentError"
+      ]
+    ],
+    "scriptTypeError": [
+      [
+        24,
+        4,
+        "scriptTypeName"
+      ],
+      [
+        40,
+        4,
+        "scriptExpectedError"
+      ]
+    ],
+    "setElementCount": [
+      [
+        24,
+        7,
+        "infoName"
+      ],
+      [
+        60,
+        4,
+        "scriptArgumentCount"
+      ],
+      [
+        88,
+        4,
+        "pushScriptKey"
+      ],
+      [
+        100,
+        4,
+        "readScriptRaw"
+      ],
+      [
+        112,
+        4,
+        "popScriptInteger"
+      ],
+      [
+        136,
+        4,
+        "pushScriptKey"
+      ],
+      [
+        148,
+        4,
+        "pushScriptNumber"
+      ],
+      [
+        160,
+        4,
+        "assignScriptRaw"
+      ],
+      [
+        176,
+        4,
+        "pushCountTable"
+      ],
+      [
+        188,
+        4,
+        "copyScriptValue"
+      ],
+      [
+        200,
+        4,
+        "pushScriptNumber"
+      ],
+      [
+        212,
+        4,
+        "assignScriptRaw"
+      ],
+      [
+        224,
+        4,
+        "scriptSetTop"
+      ]
+    ]
+  },
+  "roots": {
+    "0889cffc": {
+      "callers": {
+        "0880b084": [
+          388,
+          "f7678939bbac1f0646c07e515c642c6f91f437c1210c3a351ae1508b1ec6ac7a"
+        ],
+        "0880b31c": [
+          192,
+          "bcdc29fae8e6da14cd7b1d0c2e0a3743a1452b8662374f5c10494d0ec31be54c"
+        ],
+        "0880b3dc": [
+          228,
+          "d464db65d69e51d2b49a8ef2be8c2d9e222b173ae0d01cded35fbbd8e0c415b8"
+        ],
+        "0880bf44": [
+          288,
+          "3e1603c0c72ac020ef46a4fee7cca3512ece62548ee58619df6f809d535478e2"
+        ],
+        "0880c5d4": [
+          176,
+          "2bc70e1212f5d7a5f51dc9251da67a511e2fc4df54c5ea3a26552f9396ab8829"
+        ],
+        "0880c720": [
+          156,
+          "94e74ccc652a75ce7e151934acbfd570502fa87e21db63a04719e911729975b2"
+        ],
+        "0880c82c": [
+          204,
+          "00438dbf490b3d8e5a59bbc982bd2b5bef6e493af168136bc1590dc484b748dd"
+        ],
+        "08885528": [
+          400,
+          "e1e44bb6879bd0cade30e7e641b6b6293274ba5295d7c1aad611c34b145078b4"
+        ],
+        "088856b8": [
+          352,
+          "193e878c540253e0d34b6109ef1ca3a70321fbf1660abceca33003ffd3a01a40"
+        ],
+        "0889d0c4": [
+          124,
+          "8343b2e7f4a5810e1ef8c5f488a35f659819db4cd659df3d211996f6f7f04d9b"
+        ],
+        "0889d4c0": [
+          76,
+          "19d5e47609526e7462f05b005ee02cb043ae0adb9c6dbcb6ffdbc392bf915a45"
+        ],
+        "088fc08c": [
+          676,
+          "1be5559dbdd65f4b78a47ecfa5f87e078f48179baf07307d32719426aed3eef9"
+        ],
+        "088fc330": [
+          208,
+          "a1635da3380cb4c431651e4807849f3d40ffd031e4d8b7751987c4d6e4f84bc5"
+        ],
+        "088fc400": [
+          168,
+          "0ac96d7c57a16b9a2c592b3d691444ebda8ed25cb4a19046587c84639f909e5e"
+        ],
+        "0894656c": [
+          516,
+          "7b25827022351d06432319c531ed5eb6956e693c79c8e467f48cd190088a033e"
+        ],
+        "08a8f374": [
+          452,
+          "2385bec7a4a3101fdb979eedd6cb15be9c3e083b5a59e19a3edc9aea7014519e"
+        ],
+        "08aa0908": [
+          324,
+          "f87e12b92ac66d99983c8b294535ecb88a4548e861290160438c7a28c466fba1"
+        ],
+        "08ab15a0": [
+          224,
+          "b7316a35a3f0891e01b3b9207c3a171fce21b6fd9a7c185e8fbd892cd3e5af08"
+        ],
+        "08ab27a4": [
+          584,
+          "88655d94cf13f2568776224756426ba5b3bfe68513fb47355d95087665f3c7ef"
+        ],
+        "08b15650": [
+          88,
+          "30a4126a42378ce9bb350ef1db80738f89640038704009b0bc77de44aa55607b"
+        ]
+      },
+      "size": 200,
+      "stock": "2080a1815da1e635259f64960fad69b837eb6973adaaee9a802bb590b6789509"
+    },
+    "0889d0c4": {
+      "callers": {
+        "0889d140": [
+          68,
+          "be40ee95e56bacda43ac135c89f1ffa18333819cb2fb8ab06a45718e589dcf5c"
+        ],
+        "08931af4": [
+          532,
+          "c7dba2ebe1a38851b74126880ffcdae97d31099fe3673b193449a7cfd3723483"
+        ]
+      },
+      "size": 124,
+      "stock": "8343b2e7f4a5810e1ef8c5f488a35f659819db4cd659df3d211996f6f7f04d9b"
+    },
+    "0889d140": {
+      "callers": {
+        "0889d46c": [
+          84,
+          "efaeb0f6d32a63911104e6d454fb451f0b5f58bfb900a1f6af526dd13eb9fa2c"
+        ],
+        "0889d50c": [
+          124,
+          "d89d11cb9129498f1c36de8c3cf96e841646b2023fb5d88b019498f8fcdfdf44"
+        ],
+        "0889d610": [
+          116,
+          "67156b3e2c3b6cc9433fad4a705c88447b1830d93e761c0af0b6bc85a3e0fabf"
+        ]
+      },
+      "size": 68,
+      "stock": "be40ee95e56bacda43ac135c89f1ffa18333819cb2fb8ab06a45718e589dcf5c"
+    },
+    "0889d184": {
+      "callers": {
+        "0880b208": [
+          168,
+          "f8aa0c01f9fbbe93f03c92ffda305621d7d3e95842071fcf28735bc801aa1380"
+        ],
+        "0880c684": [
+          156,
+          "9213de5e19ce806bd0aa58da64594eddd84cdf3885bcbd09a0946715eabac64e"
+        ],
+        "0889d1fc": [
+          144,
+          "7fdd46b8ede2a00e8ffb6d03866a8c2c5ebd6a105130bc95a643c7d0f4278957"
+        ]
+      },
+      "size": 120,
+      "stock": "7e4a887d9a164059909ef9d038154ad181c43d901e0621b315e44d6b6514d913"
+    },
+    "0889d28c": {
+      "callers": {
+        "08885284": [
+          128,
+          "2882f6a21f6eec6e1ac6b153d214f511474b01b723c7fa82080bc150d4991d8f"
+        ],
+        "08b10ebc": [
+          228,
+          "ad57b37c7c5914eb99116ca2688260de088d5eacdc57a62d073efcea7cb9c548"
+        ]
+      },
+      "size": 184,
+      "stock": "868015674f22a2007a906a3e9481c2ff559551a78d43400bb151400efc904c4e"
+    },
+    "0889d344": {
+      "callers": {
+        "0894651c": [
+          80,
+          "4e31046e6757cd27121ad0a47a2db19158cc951cbf38cdbc3e0999429a95f3a0"
+        ],
+        "08a34f4c": [
+          80,
+          "abbcd83933339dafb9a9bbd1a399caf54817d2c44b42b4ccbfe027e7ee4be952"
+        ],
+        "08a57294": [
+          80,
+          "a66e34355deb2bb8ed4eb4cff9328f8d017524385ff6505a74b20dae737b0e88"
+        ],
+        "08a577f4": [
+          80,
+          "7c6eee897de29e22565e69b9874fee133b539dc50601c08a742c2d5771390f3c"
+        ],
+        "08b0cb10": [
+          80,
+          "f076e11d5f3e73be3a591ad9a5f318673045a06ca66e9f640005c9144fb71036"
+        ],
+        "08b10e00": [
+          188,
+          "6cc33443c4377802b6fc912413b2939a4d8066f9399018d8e25cc6ea4449773a"
+        ],
+        "08b10ebc": [
+          228,
+          "ad57b37c7c5914eb99116ca2688260de088d5eacdc57a62d073efcea7cb9c548"
+        ],
+        "08b112b4": [
+          348,
+          "6d16cbf775e6c5fac7aaa6294877aea977328437d0e49c2b9a9304ab7633bf62"
+        ],
+        "08b156a8": [
+          200,
+          "7e37a4ae24c797cb803cfa2569e386e1a6041399d14bc1127bbb63af7b4232f3"
+        ],
+        "08b248d4": [
+          80,
+          "f168f33ec5d8b50c3d319f9cabd4c1a98a14887d2019d2869dbff6f016fcaa72"
+        ]
+      },
+      "size": 48,
+      "stock": "397655fc44431a2edf299598770d8f770cae848208f9f93802388938c7c2e9dc"
+    },
+    "0889d374": {
+      "callers": {
+        "089468e0": [
+          92,
+          "ed11875d4f02b08b2383bf6004e33cf1e9c02bc23c65f3c737ac8b1671335ffb"
+        ],
+        "0894693c": [
+          136,
+          "fc95e1a571dc58b763937cc02d37cfcabc99bfcd26e91b20858c470e584f04b1"
+        ],
+        "089469c4": [
+          128,
+          "213eca7afd33ecc66a4973295302b2057a936e1e8b02f784561bdc9d4c3d0677"
+        ],
+        "08a34eec": [
+          96,
+          "9b59e8827023c22db158a7c4c0d8e1d125b1411cb34bf63d29a6f1781b58f0d3"
+        ],
+        "08a572e4": [
+          28,
+          "b77f742e13a2435382ba07b14f7efad14e63a859ec7f7ff48e9826f4e241e559"
+        ],
+        "08a57844": [
+          28,
+          "df86a751c9e0ce79d6de5ba37655e1712e07c214425f4b6dcfd199505ddfaf9c"
+        ],
+        "08b0cab4": [
+          92,
+          "c728fa26a9c67095618c5b8e1bcaf3480f1559abe8d8b3c085b631ca934157c4"
+        ],
+        "08b0d260": [
+          144,
+          "007ce6e680c4e850f8e0a667bdaf538766cc3aed7f5c793ee8fe26f87fa72ddf"
+        ],
+        "08b15604": [
+          32,
+          "4a9b3bd85d23ef663a3383de7724958857f3504d397f1f18f0104f7566873748"
+        ],
+        "08b15624": [
+          44,
+          "6ea4b2c4e188b2efe016f291a7a6f58100d7d55d65f608fc532e7d1d01d9d002"
+        ],
+        "08b25028": [
+          192,
+          "6b598b5bea67e43acd8511cbabd9f08f37579148496174415bf8359f0f3c536c"
+        ],
+        "08b250e8": [
+          280,
+          "3af1358c2c580608dc681edb06e9006314434150988b4afb87347b9e9582bd33"
+        ],
+        "08b25200": [
+          260,
+          "26a3755006aa6cc6f8568860fe6b3f9ca3b936bb34043ee35b2828710683fa68"
+        ],
+        "08b25304": [
+          296,
+          "94b79596db9f73de47d93240c9521e99b88b9c52a17e84601295d59b4803c33b"
+        ],
+        "08b2542c": [
+          156,
+          "7a7ba58231d457b5f053a20f9a525b7fd601053ef7e0039509b16864cad4d61e"
+        ]
+      },
+      "size": 172,
+      "stock": "61a11fd5bef4da2615db054a4bb3e1c42b4268117426ab690a133534daa496d7"
+    },
+    "0889d6dc": {
+      "callers": {
+        "0880b2b0": [
+          108,
+          "c3dd09d4c93d452d936348b72438923c22e1772580ba53a799404b65be05b032"
+        ],
+        "0880b31c": [
+          192,
+          "bcdc29fae8e6da14cd7b1d0c2e0a3743a1452b8662374f5c10494d0ec31be54c"
+        ],
+        "0889d76c": [
+          160,
+          "a5171c7276208eca2a6636d2695307ac62862bd572940d8d642b8f23af10ba04"
+        ]
+      },
+      "size": 144,
+      "stock": "9df85eb0ec7c2aa0f8381b9ae8de39c4e938a60225b984a959f143ad667c733f"
+    },
+    "0889d76c": {
+      "callers": {
+        "0880bd90": [
+          436,
+          "063b4297284c148ed7f48f54a581fea13617a7c9e4d35ed4ce42fa3ef2af76c1"
+        ]
+      },
+      "size": 160,
+      "stock": "a5171c7276208eca2a6636d2695307ac62862bd572940d8d642b8f23af10ba04"
+    },
+    "0889d80c": {
+      "callers": {
+        "0880c8f8": [
+          260,
+          "3f7839a0cdd5f02f8200c9f97df9af902788a10c0aa2fb4ebff150759e9a833b"
+        ],
+        "0880c9fc": [
+          108,
+          "f114c3719aa7b3d2c5c04c5090bee576062496a8c75e811af6df0ddde9b796a3"
+        ],
+        "08885220": [
+          100,
+          "62d32c15621d5b317a1ea8f3e70aa144213c22abd3e57e507fd71c057261837b"
+        ],
+        "08885284": [
+          128,
+          "2882f6a21f6eec6e1ac6b153d214f511474b01b723c7fa82080bc150d4991d8f"
+        ],
+        "088fcd28": [
+          104,
+          "cd21f8699a0b3cbd36edf41bda1acf6a64913ec73a9a9d30489a41dbed75cd31"
+        ],
+        "08932c2c": [
+          104,
+          "1d5888e40204a1e7899fc7c9ead98519ad2976db11c9dc2930e6a7083ff188cd"
+        ],
+        "08a8f564": [
+          104,
+          "1556b38a32cbe5297f14c0c9873bc9a9ff1faaa3fba1a54eb95834fb0cd6987f"
+        ],
+        "08aa0f40": [
+          44,
+          "0bd14df6e45adf741a859f423ebd33b0adda34dcdf590aede1806faeb27a8097"
+        ],
+        "08ab2d3c": [
+          44,
+          "7886f097cb75734929a594e9b89726869282f409b1838762534d17d737ced02f"
+        ],
+        "08ac2318": [
+          276,
+          "2c536d273beb134518096caf51974c0b5574367ba14f48fd603ee8e4c7b31576"
+        ],
+        "08b1124c": [
+          104,
+          "d756536843b46621b12ccee0f6711fb922f991701d3bef8f82fa576f718b5c9f"
+        ]
+      },
+      "size": 344,
+      "stock": "ce0d946ffabe5594ffd1ac88584698b72d12793637cc3d9d79d1e8bfe9912ccd"
+    },
+    "0889d9d8": {
+      "callers": {
+        "0889da8c": [
+          260,
+          "5abe03cafdebed5f7b60670c80a0248c63af52a2ff0eb579c7c9e8562ae99325"
+        ],
+        "0889db90": [
+          284,
+          "8fbe944ded8c3e34e5d35af10cb355f82c6205637798b6d8ca02217000c905fc"
+        ]
+      },
+      "size": 180,
+      "stock": "2e3d1fac082e689fb9671a7338dcd6caaae9f9b106a1a14b8e339b0da3845577"
+    },
+    "0889da8c": {
+      "callers": {
+        "08885528": [
+          400,
+          "e1e44bb6879bd0cade30e7e641b6b6293274ba5295d7c1aad611c34b145078b4"
+        ],
+        "0888594c": [
+          1016,
+          "6941e536a95ef527d15774f38c80bd5ea780a7660d0610f95eae3269df875134"
+        ],
+        "08aa0694": [
+          80,
+          "a29c2e92ab4566134f965ee70a7274e8b290cb230d3efb8a93b2349dd4c2ce50"
+        ],
+        "08aa06e4": [
+          280,
+          "e568e84fce683296394e039034edea78cf5bc4ce5ab193dc66db611dde168182"
+        ],
+        "08aa07fc": [
+          268,
+          "8c10938c1f0f95a25451ae6ac5cc7b7c0c5b41a53f65f9b64a0365a7370a39f3"
+        ]
+      },
+      "size": 260,
+      "stock": "5abe03cafdebed5f7b60670c80a0248c63af52a2ff0eb579c7c9e8562ae99325"
+    },
+    "0889db90": {
+      "callers": {
+        "0880bc28": [
+          144,
+          "7210642dacee9ade1c4cc15cafb69b2403f7bef588c225a6535d3dfb6182ac7b"
+        ],
+        "08885528": [
+          400,
+          "e1e44bb6879bd0cade30e7e641b6b6293274ba5295d7c1aad611c34b145078b4"
+        ],
+        "08aa0484": [
+          236,
+          "7baee614e1f720da8466b3c93e602e7d4e8b29ac7d7705aab5cc6560d8592c23"
+        ],
+        "08aa063c": [
+          88,
+          "4cf9e5bd05fdfbe11feaf346cbbbda68284efa39b854b49d8c53f324ef19a6cc"
+        ],
+        "08aa06e4": [
+          280,
+          "e568e84fce683296394e039034edea78cf5bc4ce5ab193dc66db611dde168182"
+        ],
+        "08aa07fc": [
+          268,
+          "8c10938c1f0f95a25451ae6ac5cc7b7c0c5b41a53f65f9b64a0365a7370a39f3"
+        ],
+        "08aa0908": [
+          324,
+          "f87e12b92ac66d99983c8b294535ecb88a4548e861290160438c7a28c466fba1"
+        ],
+        "08aa0ea8": [
+          152,
+          "1f29d1e8f3937bf655a53c64869873105bc7ed9d2fbb99c2a80f8ec8c07dfbbb"
+        ]
+      },
+      "size": 284,
+      "stock": "8fbe944ded8c3e34e5d35af10cb355f82c6205637798b6d8ca02217000c905fc"
+    },
+    "0889dcac": {
+      "callers": {
+        "0889ddec": [
+          56,
+          "dd1e5945c96d44f97d321fbb88147587ea1fde0e0c1b95814319e9f06e0433d8"
+        ],
+        "0889deb8": [
+          56,
+          "135ec4eac9bb1fb05d3d64ff0d10ec4b73a3be7d1b46042ea160efbe7dee23b1"
+        ],
+        "0889def0": [
+          216,
+          "cd2417a911fe8ce14e2b054a56cd92023601e6b84ad1c4ef3859ec9affbd6a7a"
+        ]
+      },
+      "size": 104,
+      "stock": "3c89b03919113b2a3fa86c473fb78a480306160713a7296a132c965a9093bacd"
+    },
+    "0889dd14": {
+      "callers": {
+        "0889ddec": [
+          56,
+          "dd1e5945c96d44f97d321fbb88147587ea1fde0e0c1b95814319e9f06e0433d8"
+        ],
+        "0889def0": [
+          216,
+          "cd2417a911fe8ce14e2b054a56cd92023601e6b84ad1c4ef3859ec9affbd6a7a"
+        ]
+      },
+      "size": 216,
+      "stock": "8c901294841d80d95b0b3c02e455136c0f9f8567b9d03ff6260421dd27d85503"
+    },
+    "0889ddec": {
+      "callers": {
+        "0889de24": [
+          148,
+          "ea5dee9b2483dfabef300de21fb20d8bbdf33665e162b19aed35a304e933cd75"
+        ],
+        "08ab1244": [
+          252,
+          "bccf7437d4bec20fc68e038c9948230cebfdc26c5c4a04b9cb8d5260b7584fcc"
+        ],
+        "08ab1340": [
+          252,
+          "44e4b5eb4b32b1e92c8a014c5f5f1582bfeacecceb3ad629629787bb0a57e4b4"
+        ],
+        "08ab15a0": [
+          224,
+          "b7316a35a3f0891e01b3b9207c3a171fce21b6fd9a7c185e8fbd892cd3e5af08"
+        ],
+        "08ab25c0": [
+          484,
+          "29c45aa798de11a14ff0b4e9669c7a4cbff6d97c21013b853c76283ddf832b0f"
+        ],
+        "08ab27a4": [
+          584,
+          "88655d94cf13f2568776224756426ba5b3bfe68513fb47355d95087665f3c7ef"
+        ],
+        "08ab29ec": [
+          432,
+          "ec5c6fc05fbc023a5a66c059a726ca6213e64a24e105947974627cf8ff42bc81"
+        ],
+        "08ab30bc": [
+          820,
+          "51e66aacd20810669031c20103045f4fb21479135dbd3cc61f8ecf75272f8829"
+        ]
+      },
+      "size": 56,
+      "stock": "dd1e5945c96d44f97d321fbb88147587ea1fde0e0c1b95814319e9f06e0433d8"
+    },
+    "0889de24": {
+      "callers": {
+        "08aa0908": [
+          324,
+          "f87e12b92ac66d99983c8b294535ecb88a4548e861290160438c7a28c466fba1"
+        ],
+        "08ab143c": [
+          184,
+          "d44fef3f90e4c34b59e73c3dbaac3dbf18e4f1349922c8fefa460bb46e3ddc70"
+        ],
+        "08ab1680": [
+          32,
+          "ee0835f25a75ffe44b5dd8ae24ccca0fb9d4b7387796ed49a56bcb4bb7acc93f"
+        ],
+        "08ab27a4": [
+          584,
+          "88655d94cf13f2568776224756426ba5b3bfe68513fb47355d95087665f3c7ef"
+        ],
+        "08ab29ec": [
+          432,
+          "ec5c6fc05fbc023a5a66c059a726ca6213e64a24e105947974627cf8ff42bc81"
+        ],
+        "08ab30bc": [
+          820,
+          "51e66aacd20810669031c20103045f4fb21479135dbd3cc61f8ecf75272f8829"
+        ]
+      },
+      "size": 148,
+      "stock": "ea5dee9b2483dfabef300de21fb20d8bbdf33665e162b19aed35a304e933cd75"
+    },
+    "0889deb8": {
+      "callers": {
+        "08aa0908": [
+          324,
+          "f87e12b92ac66d99983c8b294535ecb88a4548e861290160438c7a28c466fba1"
+        ],
+        "08ab1244": [
+          252,
+          "bccf7437d4bec20fc68e038c9948230cebfdc26c5c4a04b9cb8d5260b7584fcc"
+        ],
+        "08ab1340": [
+          252,
+          "44e4b5eb4b32b1e92c8a014c5f5f1582bfeacecceb3ad629629787bb0a57e4b4"
+        ],
+        "08ab143c": [
+          184,
+          "d44fef3f90e4c34b59e73c3dbaac3dbf18e4f1349922c8fefa460bb46e3ddc70"
+        ],
+        "08ab15a0": [
+          224,
+          "b7316a35a3f0891e01b3b9207c3a171fce21b6fd9a7c185e8fbd892cd3e5af08"
+        ],
+        "08ab16a0": [
+          124,
+          "3493a21bb14ad9002df732393a3d05f96b943887dabd61e68d67b55f237d5371"
+        ],
+        "08ab27a4": [
+          584,
+          "88655d94cf13f2568776224756426ba5b3bfe68513fb47355d95087665f3c7ef"
+        ],
+        "08ab30bc": [
+          820,
+          "51e66aacd20810669031c20103045f4fb21479135dbd3cc61f8ecf75272f8829"
+        ]
+      },
+      "size": 56,
+      "stock": "135ec4eac9bb1fb05d3d64ff0d10ec4b73a3be7d1b46042ea160efbe7dee23b1"
+    },
+    "0889def0": {
+      "callers": {
+        "08aa0908": [
+          324,
+          "f87e12b92ac66d99983c8b294535ecb88a4548e861290160438c7a28c466fba1"
+        ],
+        "08ab25c0": [
+          484,
+          "29c45aa798de11a14ff0b4e9669c7a4cbff6d97c21013b853c76283ddf832b0f"
+        ],
+        "08ab30bc": [
+          820,
+          "51e66aacd20810669031c20103045f4fb21479135dbd3cc61f8ecf75272f8829"
+        ]
+      },
+      "size": 216,
+      "stock": "cd2417a911fe8ce14e2b054a56cd92023601e6b84ad1c4ef3859ec9affbd6a7a"
+    },
+    "0889e0a8": {
+      "callers": {
+        "0889e124": [
+          580,
+          "d046943e71d3a7cf2d1d286f2f359386c752cf83064937974f88f33482665771"
+        ]
+      },
+      "size": 124,
+      "stock": "4ffcc68bac0d97b1fcf1814cc7657243b69d839f0ae7d058396bcb360e5a50cb"
+    },
+    "0889e390": {
+      "callers": {
+        "0880ba60": [
+          108,
+          "3c8edb1bbe80aefab61e043481c323bdfcb220c3cd6448ebaa24d6b53c79992a"
+        ],
+        "0889e504": [
+          48,
+          "eaa690d050e9f30dde76a1b569f439a63176b2cd2114a526fea41d5313531663"
+        ]
+      },
+      "size": 44,
+      "stock": "87b8c0b307bebc29f92e5694845dca3509c6c5375a4fdd247ea7705c3909147c"
+    },
+    "0889e3bc": {
+      "callers": {
+        "0889e47c": [
+          88,
+          "567f38bff37211fc1a3ac2b6e37d9e13dd19ca26511392c77fd84df4374794f6"
+        ]
+      },
+      "size": 192,
+      "stock": "850154a7578c4ca0875520ed0dae40d6e45e3ba71946a3d026d4f2edc8dde191"
+    },
+    "0889e4d4": {
+      "callers": {
+        "088851f8": [
+          40,
+          "1f9fe9c4fd31143a77528d85ee25b2347bf3a3cfe95852d59a5be9c042bc3787"
+        ]
+      },
+      "size": 48,
+      "stock": "ee96f8ce116595ea469c2c74b8f279f7b116f7ab35fecb9a896b16581553a62f"
+    },
+    "0889e504": {
+      "callers": {
+        "0889e534": [
+          72,
+          "e3e4a9cb6926ae1b4fcdfe28ad6ead8a45f5b4983f83287b70af8a5effe7159f"
+        ]
+      },
+      "size": 48,
+      "stock": "eaa690d050e9f30dde76a1b569f439a63176b2cd2114a526fea41d5313531663"
+    },
+    "0889e534": {
+      "callers": {
+        "088851d0": [
+          40,
+          "02386193d3f48267aa70cfed6253ec1c4765e2b600dd089b589247bf3b18e0b2"
+        ],
+        "088fc924": [
+          176,
+          "e6dcaa3effef47a4dc60cda609626757ca6edbc3fc2ccd2c242bda8df61aeea5"
+        ]
+      },
+      "size": 72,
+      "stock": "e3e4a9cb6926ae1b4fcdfe28ad6ead8a45f5b4983f83287b70af8a5effe7159f"
+    }
+  },
+  "sites": {
+    "0889cffc": [
+      "0880b13c",
+      "0880b374",
+      "0880b444",
+      "0880b46c",
+      "0880c028",
+      "0880c604",
+      "0880c77c",
+      "0880c864",
+      "088855bc",
+      "08885718",
+      "0889d11c",
+      "0889d4f0",
+      "088fc14c",
+      "088fc1c4",
+      "088fc3cc",
+      "088fc448",
+      "08946618",
+      "08a8f44c",
+      "08a8f4d4",
+      "08aa09e4",
+      "08ab1610",
+      "08ab2894",
+      "08b15684"
+    ],
+    "0889d0c4": [
+      "0889d168",
+      "08931b78",
+      "08931c7c"
+    ],
+    "0889d140": [
+      "0889d4a0",
+      "0889d548",
+      "0889d660"
+    ],
+    "0889d184": [
+      "0880b274",
+      "0880c6e0",
+      "0889d248"
+    ],
+    "0889d28c": [
+      "088852a0",
+      "08b10f28"
+    ],
+    "0889d344": [
+      "08946544",
+      "08a34f74",
+      "08a572bc",
+      "08a5781c",
+      "08b0cb38",
+      "08b10e28",
+      "08b10efc",
+      "08b112fc",
+      "08b156cc",
+      "08b248fc"
+    ],
+    "0889d374": [
+      "089468f4",
+      "08946958",
+      "089469e0",
+      "08a34ef8",
+      "08a572ec",
+      "08a5784c",
+      "08b0cac0",
+      "08b0d274",
+      "08b1560c",
+      "08b1562c",
+      "08b25040",
+      "08b25100",
+      "08b25218",
+      "08b2531c",
+      "08b25440"
+    ],
+    "0889d6dc": [
+      "0880b2fc",
+      "0880b384",
+      "0889d7b8"
+    ],
+    "0889d76c": [
+      "0880bdbc"
+    ],
+    "0889d80c": [
+      "0880c930",
+      "0880ca20",
+      "08885258",
+      "088852dc",
+      "088fcd44",
+      "08932c80",
+      "08a8f580",
+      "08aa0f54",
+      "08ab2d50",
+      "08ac240c",
+      "08b112a0"
+    ],
+    "0889d9d8": [
+      "0889db3c",
+      "0889dc00"
+    ],
+    "0889da8c": [
+      "0888566c",
+      "08885c5c",
+      "08aa06c8",
+      "08aa076c",
+      "08aa0864"
+    ],
+    "0889db90": [
+      "0880bc50",
+      "08885658",
+      "08aa04b4",
+      "08aa0664",
+      "08aa0720",
+      "08aa0830",
+      "08aa0994",
+      "08aa0ecc"
+    ],
+    "0889dcac": [
+      "0889ddf8",
+      "0889dec4",
+      "0889df7c"
+    ],
+    "0889dd14": [
+      "0889de08",
+      "0889dfa4"
+    ],
+    "0889ddec": [
+      "0889de68",
+      "08ab12bc",
+      "08ab13b8",
+      "08ab1628",
+      "08ab2674",
+      "08ab26c4",
+      "08ab2940",
+      "08ab2a38",
+      "08ab2abc",
+      "08ab2ae4",
+      "08ab2b1c",
+      "08ab2b5c",
+      "08ab3138",
+      "08ab3188"
+    ],
+    "0889de24": [
+      "08aa0a04",
+      "08ab14ac",
+      "08ab1688",
+      "08ab2998",
+      "08ab2a98",
+      "08ab33ac"
+    ],
+    "0889deb8": [
+      "08aa0a1c",
+      "08ab1310",
+      "08ab140c",
+      "08ab14c4",
+      "08ab1650",
+      "08ab16fc",
+      "08ab29a0",
+      "08ab33c0"
+    ],
+    "0889def0": [
+      "08aa09ec",
+      "08ab26fc",
+      "08ab2758",
+      "08ab3378"
+    ],
+    "0889e0a8": [
+      "0889e1c8",
+      "0889e2f0",
+      "0889e320"
+    ],
+    "0889e390": [
+      "0880baa4",
+      "0889e510"
+    ],
+    "0889e3bc": [
+      "0889e4b4"
+    ],
+    "0889e4d4": [
+      "08885204"
+    ],
+    "0889e504": [
+      "0889e560"
+    ],
+    "0889e534": [
+      "088851dc",
+      "088fc998"
+    ]
+  },
+  "source": "4e574999ca4fdb7b7afe859416fa6afb1293cd8b491eba44631e2ede0cbeae17",
+  "symbolic_review": [],
+  "trial_inputs": "18f666a9574f87a5bd3c36b8cb13bd1fee6a38e8ac06151698fc02d15401c726",
+  "trial_summary": "16bb7943d99a8583c152cfb856b1ba547f2e68ce8ed165442aaed50921df615a",
+  "uncredited": {}
+}

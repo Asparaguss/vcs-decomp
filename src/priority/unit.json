@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "pendingTexture": "08ad6e34",
+    "releasePriority": "08ad5ef8",
+    "releaseTexturePriority": "08ad6020",
+    "trimTextures": "08ad72e8"
+  },
+  "imports": {
+    "collectSpace": "0887f210",
+    "collisionHeap": "08bc7cf0",
+    "dictionaryReferences": "08aaf2ac",
+    "entryAt": "08ad3f30",
+    "imageReady": "08ad4e34",
+    "largestSpace": "08abf2f0",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "releaseArchiveImage": "08ad43f0",
+    "textureIndex": "08ad6130",
+    "textureStreamId": "08ad34f8"
+  },
+  "profiles": {
+    "priority.cpp": "gp"
+  },
+  "symbolic_review": [
+    "releasePriority",
+    "releaseTexturePriority",
+    "pendingTexture",
+    "trimTextures"
+  ]
+}

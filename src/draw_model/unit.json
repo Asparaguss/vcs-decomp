@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "drawModelLevel": "08945930"
+  },
+  "imports": {
+    "chooseModel": "08aae058",
+    "drawDefaultLevel": "0895bba4",
+    "getLevelModel": "08945288",
+    "setLevelGeometry": "0895b470",
+    "vehicleRangeSq": "08bb370c"
+  },
+  "profiles": {
+    "model.cpp": "gp"
+  },
+  "symbolic_review": [
+    "drawModelLevel"
+  ]
+}

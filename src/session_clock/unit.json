@@ -1,0 +1,44 @@
+{
+  "functions": {
+    "advanceSessionClock": "08add4bc",
+    "playerName": "08adc204",
+    "teamLabel": "08adc3c4"
+  },
+  "imports": {
+    "D_08bb3b4c": "08bb3b4c",
+    "D_08bb3b5c": "08bb3b5c",
+    "createService_08b65d8c": "08b65d8c",
+    "createService_08b65de8": "08b65de8",
+    "emptyText": "08bb3420",
+    "formatPath": "08b562d8",
+    "initLabelService": "089f620c",
+    "initText": "08b653c0",
+    "labelService": "08baf748",
+    "nameFormat": "08bb1c8c",
+    "narrowLabel": "089f5ac0",
+    "noPlayerLabel": "08bb1c84",
+    "object_08bc6500": "08bc6500",
+    "playerById": "08a52ff8",
+    "playerExists": "08a53124",
+    "playerNameText": "08a52a78",
+    "readByte_08adc7a4": "08adc7a4",
+    "readByte_08adc7b4": "08adc7b4",
+    "releaseImage": "08abe8f4",
+    "reserveObject": "08abe278",
+    "resolveLabel": "089f6390",
+    "sendSessionEvent": "08adca34",
+    "service_08bb344c": "08bb344c",
+    "service_08bb3450": "08bb3450",
+    "storage_08bc8fc0": "08bc8fc0",
+    "stringBytes": "08b58974",
+    "teamNames": "08b8b508",
+    "timerMessage": "08bb443d",
+    "widenLabel": "08887b04"
+  },
+  "profiles": {
+    "session_clock.cpp": "gp"
+  },
+  "symbolic_review": [
+    "teamLabel"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "beginTextBatch": "08ac24f0"
+  },
+  "imports": {
+    "bindSpriteTexture": "08af50f0",
+    "fontSprite": "08bb1918",
+    "fontSpriteMask": "08bb1924",
+    "initSprite": "08af42c4",
+    "loadMaskedSprite": "08af4530",
+    "member_089748d0": "089748d0",
+    "readWord_08973864": "08973864",
+    "reserveObject": "08abe278",
+    "selectSlot": "08aaef5c",
+    "writeHalf_0897386c": "0897386c",
+    "writeHalf_0897387c": "0897387c"
+  },
+  "profiles": {
+    "begin.cpp": "gp"
+  },
+  "symbolic_review": [
+    "beginTextBatch"
+  ]
+}

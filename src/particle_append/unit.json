@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "appendParticleBox": "08aa88c4",
+    "appendParticleQuad": "08aa89fc"
+  },
+  "imports": {
+    "fillParticleBox": "08aa8524",
+    "fillParticleQuad": "08aa8704",
+    "flushParticles": "08aa8bdc",
+    "initRect": "089d1b1c",
+    "particleCount": "08bb11b0",
+    "particleStateOverride": "08bb11b8",
+    "particleWaveA": "08c6dfe0",
+    "particleWaveB": "08c6cfe0",
+    "spriteIndices": "08be2ef0",
+    "spriteVertices": "08bdfef0"
+  },
+  "profiles": {
+    "append.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": []
+}

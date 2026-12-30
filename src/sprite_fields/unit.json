@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "scriptSpriteOrder": "08b0d32c",
+    "scriptSpritePos": "08b0cc38",
+    "scriptSpriteScale": "08b0cdfc"
+  },
+  "imports": {
+    "checkTextSprite": "08b0cab4",
+    "pushScriptNumber": "08806dc0",
+    "scriptArgumentCount": "08806634",
+    "scriptCheckNumber": "0889d610",
+    "scriptToNumber": "08806a88",
+    "setSpriteOrder": "089e8538",
+    "setTextSpritePosition": "08965864",
+    "setTextSpriteScale": "08965a38",
+    "spriteOrder": "089e8590",
+    "textSpritePosition": "089659ec",
+    "textSpriteScale": "08965aac"
+  },
+  "profiles": {
+    "properties.cpp": "stream"
+  },
+  "symbolic_review": []
+}

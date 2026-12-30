@@ -1,0 +1,31 @@
+{
+  "functions": {
+    "openScriptMath": "08a8f564",
+    "scriptAbs": "08a8f124",
+    "scriptArgumentCount": "08806634",
+    "scriptCheckNumber": "0889d610",
+    "scriptIsNumber": "0880692c",
+    "scriptMax": "08a8f2c8",
+    "scriptMin": "08a8f21c",
+    "scriptRandomSeed": "08a8f538",
+    "scriptToNumber": "08806a88",
+    "scriptValueAt": "088063ec"
+  },
+  "imports": {
+    "asScriptNumber": "088c2ea4",
+    "assignScriptPair": "088073cc",
+    "pushScriptKey": "08806de0",
+    "pushScriptNumber": "08806dc0",
+    "registerScriptLibrary": "0889d80c",
+    "scriptMathMethods": "08b82340",
+    "scriptMathName": "08bb08cc",
+    "scriptPiName": "08bb08d4",
+    "scriptTypeError": "0889d140",
+    "setLibrarySeed": "08b57ecc",
+    "specialScriptValue": "08806308"
+  },
+  "profiles": {
+    "callbacks.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

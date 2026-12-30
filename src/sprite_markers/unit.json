@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "drawIndicator": "089bcc20"
+  },
+  "imports": {
+    "drawBox": "08af5130",
+    "drawScaledQuad": "08af5238",
+    "initRect": "089d1b1c"
+  },
+  "profiles": {
+    "markers.cpp": "gp"
+  },
+  "symbolic_review": []
+}

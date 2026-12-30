@@ -1,0 +1,46 @@
+{
+  "functions": {
+    "clearRectBounds": "089d1aec",
+    "emptyRect": "088733d0",
+    "initRect": "089d1b1c",
+    "makeRect": "08873400",
+    "resetFont": "08b0c05c",
+    "setFontFlag": "08b0c5c8",
+    "setFontMode": "08b0c848",
+    "setFontScale": "08b0c520",
+    "setJustification": "08b0c604",
+    "widenLabel": "08887b04"
+  },
+  "imports": {
+    "D_08bb251c": "08bb251c",
+    "D_08bb2520": "08bb2520",
+    "D_08bb2524": "08bb2524",
+    "D_08bb2534": "08bb2534",
+    "activeFonts": "08bb2510",
+    "readWord_08b0c4a0": "08b0c4a0",
+    "setFontBox": "08b0c4d4",
+    "setFontEffectA": "08b0c778",
+    "setFontEffectB": "08b0c7e0",
+    "setFontTint": "08b0c4a8",
+    "writeByte_08974144": "08974144",
+    "writeByte_08b0c510": "08b0c510",
+    "writeFloat_08974134": "08974134",
+    "writeWord_08974154": "08974154",
+    "writeWord_08974950": "08974950"
+  },
+  "profiles": {
+    "display_record.cpp": "gp_nog"
+  },
+  "symbolic_review": [
+    "emptyRect",
+    "makeRect",
+    "widenLabel",
+    "setFontScale",
+    "setFontFlag",
+    "setJustification",
+    "setFontMode",
+    "resetFont",
+    "clearRectBounds",
+    "initRect"
+  ]
+}

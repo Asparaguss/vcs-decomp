@@ -1,0 +1,53 @@
+{
+  "functions": {
+    "scriptCopyKey": "08af1e74",
+    "scriptDisplaySilentOnce": "08af1ae0",
+    "scriptDistrictLabel": "08af2004",
+    "scriptLabelLength": "08af1f0c",
+    "scriptMarkDisplaySilent": "08af1bac",
+    "scriptMarkDisplaySilentOnce": "08af1c9c",
+    "scriptPrioritySilentOne": "08af1804",
+    "scriptPrioritySilentTwo": "08af190c",
+    "setScreenLabelAttribute": "08af23dc",
+    "writeScreenLabelMarked": "08af21ec"
+  },
+  "imports": {
+    "collectParameters_0886589c": "0886589c",
+    "copyTextureName": "08b5831c",
+    "createService_08b657e8": "08b657e8",
+    "displayLabel": "089bb028",
+    "district": "08bb4058",
+    "initLabelService": "089f620c",
+    "labelService": "08baf748",
+    "postLabel_08ab9de8": "08ab9de8",
+    "readWord_089babb4": "089babb4",
+    "reserveObject_08abe278": "08abe278",
+    "resolveLabel": "089f6390",
+    "screenLabelCount": "08bb3c92",
+    "screenLabels": "08bf7d40",
+    "scriptBuffer": "08baab84",
+    "scriptParameters_08bc7408": "08bc7408",
+    "service_08bb3438": "08bb3438",
+    "showDistrict": "08953614",
+    "writeByte_089baeb0": "089baeb0",
+    "writeScriptArguments": "08862890",
+    "writeWord_089bb280": "089bb280",
+    "writeWord_089bb288": "089bb288",
+    "writeWord_089bb290": "089bb290"
+  },
+  "profiles": {
+    "district_labels.cpp": "gp16"
+  },
+  "symbolic_review": [
+    "scriptPrioritySilentOne",
+    "scriptPrioritySilentTwo",
+    "scriptDisplaySilentOnce",
+    "scriptMarkDisplaySilent",
+    "scriptMarkDisplaySilentOnce",
+    "scriptCopyKey",
+    "scriptLabelLength",
+    "scriptDistrictLabel",
+    "writeScreenLabelMarked",
+    "setScreenLabelAttribute"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "functions": {
+    "clearAllQueues": "08ab92e8",
+    "clearBigQueue": "08ab93d8",
+    "clearMessageHistory": "08ab9680",
+    "clearPrintQueue": "08ab9394",
+    "copyMessageLabel": "08ab8a5c",
+    "matchLabel": "08ab8adc",
+    "postLabelPair": "08aba384",
+    "postLabel_08ab8f3c": "08ab8f3c",
+    "postLabel_08ab9068": "08ab9068",
+    "postLabel_08ab9160": "08ab9160",
+    "postLabel_08ab9448": "08ab9448",
+    "postLabel_08ab953c": "08ab953c",
+    "postLabel_08ab9c74": "08ab9c74",
+    "postLabel_08ab9de8": "08ab9de8",
+    "postLabel_08ab9f28": "08ab9f28",
+    "postLabel_08aba104": "08aba104",
+    "postLabel_08aba21c": "08aba21c",
+    "rememberLabel": "08abab74",
+    "wideLength": "08ab8a34"
+  },
+  "imports": {
+    "D_08bb3b4c": "08bb3b4c",
+    "bigQueue": "08bf9360",
+    "expandControls": "08ab9a5c",
+    "expandMessage": "08ab96bc",
+    "insertNumbers": "08abad24",
+    "messages": "08be4668",
+    "printQueue": "08bf9960"
+  },
+  "profiles": {
+    "message_queue.cpp": "gp"
+  },
+  "symbolic_review": [
+    "wideLength",
+    "copyMessageLabel",
+    "matchLabel",
+    "clearAllQueues",
+    "clearPrintQueue",
+    "clearBigQueue",
+    "clearMessageHistory",
+    "postLabelPair",
+    "postLabel_08ab8f3c",
+    "postLabel_08ab9068",
+    "postLabel_08ab9160",
+    "postLabel_08ab9448",
+    "postLabel_08ab953c",
+    "postLabel_08ab9c74",
+    "postLabel_08ab9de8",
+    "postLabel_08ab9f28",
+    "postLabel_08aba104",
+    "postLabel_08aba21c",
+    "rememberLabel"
+  ]
+}

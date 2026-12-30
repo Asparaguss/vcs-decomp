@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "bindModelImage": "08ad8384"
+  },
+  "imports": {
+    "collisionHeap": "08bc7cf0",
+    "entryAt": "08ad3f30",
+    "initModelManager": "08b65564",
+    "markModelObject": "08ad30d8",
+    "modelCount": "08bb3b48",
+    "modelDictionaryReferences": "088df79c",
+    "modelManager": "08bb342c",
+    "models": "08bb1d78",
+    "openArea": "08a3137c",
+    "retainAnimation": "0893eda0",
+    "retainModelTexture": "088df818",
+    "setMovable": "08abe988",
+    "trimImage": "08abe6bc",
+    "visitModelObjects": "089d86fc"
+  },
+  "profiles": {
+    "model_bind.cpp": "gp"
+  },
+  "symbolic_review": [
+    "bindModelImage"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "growMenuNames": "089724f8",
+    "growMenuRows": "08b3f6b4"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "allocateMenuText": "08b6cc70",
+    "releaseBytes": "08abe398",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "grow.cpp": "gp"
+  },
+  "symbolic_review": []
+}

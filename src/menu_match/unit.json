@@ -1,0 +1,44 @@
+{
+  "functions": {
+    "actionForName": "08af6b04",
+    "triggerForName": "08af6838"
+  },
+  "imports": {
+    "comparePathPrefix": "08b58100",
+    "key_ACTION_CLEAR_ACTIVE_PAGE": "08b872e4",
+    "key_ACTION_DELETE_GAME": "08b87368",
+    "key_ACTION_FOCUS_TO_ACTIVE_PAGE": "08b87300",
+    "key_ACTION_FOCUS_TO_MASTER_PAGE": "08b8731c",
+    "key_ACTION_HIGHLIGHT_ELEMENT_BY_NAME": "08b87278",
+    "key_ACTION_LOAD_GAME": "08b87354",
+    "key_ACTION_LOAD_GAME_CONFIRM_NO": "08b87424",
+    "key_ACTION_LOAD_GAME_CONFIRM_YES": "08b87404",
+    "key_ACTION_NEW_GAME": "08bb1fdc",
+    "key_ACTION_NEXT_MENU_STATE": "08b8729c",
+    "key_ACTION_PREV_MENU_STATE": "08b872b4",
+    "key_ACTION_REFRESH_PAGE": "08b8737c",
+    "key_ACTION_RESET_GAME_OPTIONS": "08b8745c",
+    "key_ACTION_RESET_SCROLLING_TEXT": "08b87338",
+    "key_ACTION_RETURN_TO_GAME": "08b873d8",
+    "key_ACTION_SAVE_GAME": "08b873f0",
+    "key_ACTION_SET_ACTIVE_PAGE": "08b872cc",
+    "key_ACTION_SET_BUTTON_CONFIG": "08b87440",
+    "key_ACTION_SET_NAMED_ELEMENT_VISIBLE": "08b873b4",
+    "key_ACTION_UNLOAD_MULTIPLAYER_MODULES": "08b87390",
+    "key_TRIGGER_CANCEL_PRESSED": "08b87248",
+    "key_TRIGGER_DOWN_PRESSED": "08b8721c",
+    "key_TRIGGER_LEFT_PRESSED": "08b871d8",
+    "key_TRIGGER_OK_PRESSED": "08b87234",
+    "key_TRIGGER_ON_HIGHLIGHT": "08b87260",
+    "key_TRIGGER_RIGHT_PRESSED": "08b871f0",
+    "key_TRIGGER_UP_PRESSED": "08b87208",
+    "stringBytes": "08b58974"
+  },
+  "profiles": {
+    "menu_match.cpp": "gp16"
+  },
+  "symbolic_review": [
+    "triggerForName",
+    "actionForName"
+  ]
+}

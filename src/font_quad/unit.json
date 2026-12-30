@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "paintGlyph": "08ac26c4"
+  },
+  "imports": {
+    "addSpriteQuad": "08af43ac",
+    "initRect": "089d1b1c",
+    "radarTint": "08a3550c",
+    "readShort_08973874": "08973874",
+    "readShort_08973884": "08973884"
+  },
+  "profiles": {
+    "glyph_quad.cpp": "gp"
+  },
+  "symbolic_review": [
+    "paintGlyph"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "functions": {
+    "drawHudTimer": "08a356d4"
+  },
+  "imports": {
+    "archivePath": "08be37e0",
+    "createRadarService": "08b65844",
+    "createService_08b657e8": "08b657e8",
+    "drawLabel": "08b0c1b0",
+    "drawMapIcon": "0880d7f8",
+    "escapeStreamLock": "08bb01b8",
+    "fontHeight": "08b0c580",
+    "formatPath": "08b562d8",
+    "initLabelService": "089f620c",
+    "labelLength": "08b0c660",
+    "labelService": "08baf748",
+    "lineLeft": "08bde030",
+    "makeRect": "08873400",
+    "printHudLabel": "08b0c138",
+    "readByte_089baa68": "089baa68",
+    "readWord_08adc734": "08adc734",
+    "readWord_08adc774": "08adc774",
+    "reserveObject_08abe278": "08abe278",
+    "resetFont": "08b0c05c",
+    "resolveLabel": "089f6390",
+    "selectFont_089bb298": "089bb298",
+    "service_08bb3438": "08bb3438",
+    "service_08bb343c": "08bb343c",
+    "setFontBox": "08b0c4d4",
+    "setFontFlag": "08b0c5c8",
+    "setFontScale": "08b0c520",
+    "setFontTint": "08b0c4a8",
+    "setJustification": "08b0c604",
+    "storage_08bc8fc0": "08bc8fc0",
+    "timeFormat": "08bb02c0",
+    "timeLabel": "08bb02c8",
+    "widenLabel": "08887b04",
+    "writeWord_08b0c498": "08b0c498"
+  },
+  "profiles": {
+    "timer.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

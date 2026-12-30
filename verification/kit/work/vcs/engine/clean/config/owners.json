@@ -1,0 +1,1241 @@
+{
+  "modules": {
+    "Collision/bank.cpp": {
+      "section": "game",
+      "sha256": "91ebbc841da52e47a2405d9e6d46f0f18cd034f9e8bea99a7a8852401574ff1e",
+      "sites": [
+        "08809288",
+        "0887fc24",
+        "0887fdb0",
+        "08a313ec",
+        "0889611c",
+        "088b426c"
+      ],
+      "subject": "Collision pointer relocation",
+      "why": "Plain col2 banks and primitive addresses"
+    },
+    "Collision/bank_lifetime.cpp": {
+      "section": "game",
+      "sha256": "a7ccd4523d39a63281b26f7b126bf08fc2bff4158f8a36b19f432b653e05ec08",
+      "sites": [
+        "08a313ec",
+        "08809a78",
+        "088095a8",
+        "088091f4",
+        "08809288",
+        "089904b0",
+        "088093ac",
+        "08a9061c",
+        "08a8e094",
+        "08809958",
+        "08809984",
+        "088099a0",
+        "08809870",
+        "0880988c",
+        "088099b0",
+        "08809600"
+      ],
+      "subject": "Collision bank lifetime",
+      "why": "Pointer relocation, collision installation, overlapping model owners, zone filters, outstanding requests, priority waits, reference release and fallback."
+    },
+    "Collision/collision.cpp": {
+      "section": "game",
+      "sha256": "27d1593aff352d3f9e04bd643166a540dfe1ca2672e64e013e2fbd8a262ae410",
+      "sites": [
+        "08891dd4",
+        "088b1554"
+      ],
+      "subject": "Grid and sphere",
+      "why": "Scalar sphere intersections"
+    },
+    "Collision/contact_detail.cpp": {
+      "section": "game",
+      "sha256": "644c51a46087a0f02161f2cecf9f3645c912901dc68eed533aa69d04362083df",
+      "sites": [
+        "088b1554",
+        "088b1780",
+        "088b3060",
+        "088b1b74",
+        "088b18ec",
+        "088b1a34"
+      ],
+      "subject": "Segment hits and contact cache",
+      "why": "Resolve sphere, box and packed triangle hits, including raw hit fractions and cached face normals."
+    },
+    "Collision/contact_tests.cpp": {
+      "section": "game",
+      "sha256": "d4e74d183866f026c1e31e5b9039e3bbeef0ff35382186953d4d88d3945512f0",
+      "sites": [
+        "088b0894",
+        "088b11e0",
+        "088b1c50",
+        "088b1028",
+        "088b1424",
+        "088b12a8",
+        "088b2fa8",
+        "088b36d0",
+        "088b1ab4",
+        "088b3800",
+        "088b3cec"
+      ],
+      "subject": "Sphere, box and model contacts",
+      "why": "Check local-space contacts, cache invalidation and grouped model hits"
+    },
+    "Collision/dependencies.cpp": {
+      "section": "game",
+      "sha256": "04e6fe9542d07ee7f642c8d5d68d9245a595dc3179ce06898d3551172b22d185",
+      "sites": [
+        "088093ac",
+        "089904b0",
+        "08ad46ac",
+        "088b18ec",
+        "088b1a34",
+        "08a9061c"
+      ],
+      "subject": "Bank release and contact cache",
+      "why": "Release callbacks and face publication"
+    },
+    "Collision/primitives.cpp": {
+      "section": "game",
+      "sha256": "c11e173ffa328dc0c9adaced0f9d32cb8df855cb8860972c8f375f4744015604",
+      "sites": [
+        "088b3060",
+        "088b426c"
+      ],
+      "subject": "Local collision query",
+      "why": "Open box faces, sphere and grouped triangle dispatch"
+    },
+    "Collision/scene.cpp": {
+      "section": "game",
+      "sha256": "1efb8f242dc0ef5d0e02b15d64a5bc28807800500538ab18eae148e173d145c5",
+      "sites": [
+        "088b1780",
+        "088b426c",
+        "08896024",
+        "088b1820"
+      ],
+      "subject": "Object collisions",
+      "why": "Grouped meshes and local coordinate transforms"
+    },
+    "Collision/transform_tests.cpp": {
+      "section": "game",
+      "sha256": "759d271113d3cd7111e0622fdcd748b0b5b639a02be34e4a3252239cd2461f49",
+      "sites": [
+        "088b0dd4",
+        "088b0e34",
+        "088b0ee0",
+        "088b0fa4",
+        "088b08ac",
+        "088b1820",
+        "088b426c",
+        "08896024",
+        "08895b94",
+        "08891dd4",
+        "08893460",
+        "088954bc",
+        "088b0bd0",
+        "088b0d44"
+      ],
+      "subject": "Transformed contacts and ground height",
+      "why": "Transform primitives, project contacts and trace vertical rays through sector lists to a ground owner"
+    },
+    "Collision/triangle.cpp": {
+      "section": "game",
+      "sha256": "597589611339f71eb4ca15e1d49eaac7b814cd03792c8d7002d9385306dbd15f",
+      "sites": [
+        "088b1b74",
+        "088b426c"
+      ],
+      "subject": "Triangle contacts",
+      "why": "Flat triangle traversal"
+    },
+    "Core/core.cpp": {
+      "section": "support",
+      "sha256": "b5da415871d7193530f505e8036f7a986df99f19c189fcd75b4c367d4aa40a4d",
+      "sites": [
+        "089349c8",
+        "0893505c",
+        "08935e28"
+      ],
+      "subject": "Startup and shutdown",
+      "why": "External engine callbacks"
+    },
+    "Core/frame.cpp": {
+      "section": "support",
+      "sha256": "b29b34a6f6c8dd576fc95bbfba96493e28d36a3966fda8ecc545e8984429182f",
+      "sites": [
+        "08937a28"
+      ],
+      "subject": "Main frame loop",
+      "why": "Status polling and frame ordering"
+    },
+    "Core/startup_order.cpp": {
+      "section": "support",
+      "sha256": "481ca918c0f64c9397a870d58216756312d23f67f89a4a33f71b341f7cdc43a6",
+      "sites": [
+        "08b60838"
+      ],
+      "subject": "Startup callback order",
+      "why": "Signed priority normalization and stable dispatch order"
+    },
+    "Memory/arena.cpp": {
+      "section": "support",
+      "sha256": "bab65f1a1e4668252344aff8a2e09965b7b7545946affe1741fbc5977c18bc2a",
+      "sites": [
+        "08abf578",
+        "08abf608",
+        "08abf3bc"
+      ],
+      "subject": "Large allocations",
+      "why": "Tree search and post-split accounting"
+    },
+    "Memory/compaction.cpp": {
+      "section": "support",
+      "sha256": "1432fc2ed69249eceef479f2e05917e41909da75eaa772de9598f020d25c22b3",
+      "sites": [
+        "08abea10",
+        "08abeb54",
+        "08abefdc",
+        "08abf2d8",
+        "08abf2f0",
+        "08abf6bc"
+      ],
+      "subject": "Streaming heap compaction",
+      "why": "Select the lowest copy cost, slide movable blocks and rebuild a contiguous free span"
+    },
+    "Memory/fragment.cpp": {
+      "section": "support",
+      "sha256": "ee364b8788004b878820c2f56d5e0698d4a2745c8107ff6deae2765682baf79a",
+      "sites": [
+        "08abfa50",
+        "08abf8b4",
+        "08abfc0c"
+      ],
+      "subject": "Fragmentation",
+      "why": "Coalescing and free space"
+    },
+    "Memory/free_tree.cpp": {
+      "section": "support",
+      "sha256": "3e40363c59729f20bb01ab73b831044ce75b792126e3f4cbe3af59a269615362",
+      "sites": [
+        "08abfcd4",
+        "08abfd6c"
+      ],
+      "subject": "Free block tree",
+      "why": "Back links in a 32-bit memory image"
+    },
+    "Memory/geometry_owners.cpp": {
+      "section": "support",
+      "sha256": "f85178fb251815b0275076991bdb81986f616e54074a9930d54906c5f403632c",
+      "sites": [
+        "0887f368",
+        "0887f39c",
+        "0887f3c0",
+        "0887f3f0",
+        "0887f414",
+        "0887f4dc",
+        "0887f59c",
+        "0887f5c0",
+        "089d86fc",
+        "0887f7e8",
+        "0887f7f0"
+      ],
+      "subject": "Geometry and material ownership",
+      "why": "Atomic list traversal, checked geometry registration and category-two primary and secondary image ownership."
+    },
+    "Memory/heap_start.cpp": {
+      "section": "support",
+      "sha256": "8cb1f9b894e549ca34df21419e11aaf7e7169d85fc4d4fd0865fe4176fe03f8d",
+      "sites": [
+        "08abe3e4",
+        "08abfe54",
+        "08abfe80",
+        "0887f1e4",
+        "08b60680",
+        "0887fed4",
+        "08abf348",
+        "08abff10",
+        "08abfc04",
+        "08abf46c"
+      ],
+      "subject": "Heap partitions and diagnostics",
+      "why": "Construct page owners, size classes and registry storage. Report charged spans through the fatal break boundary."
+    },
+    "Memory/key_recovery.cpp": {
+      "section": "support",
+      "sha256": "91314fbe57e31529275b2e99d9af9dbb68d9f726117bfe2847e36d322d08e60b",
+      "sites": [
+        "08abe308",
+        "08b65438"
+      ],
+      "subject": "Temporary key allocation retry",
+      "why": "Grow a full registry key array through changing handlers and delay publication until the replacement exists."
+    },
+    "Memory/large_blocks.cpp": {
+      "section": "support",
+      "sha256": "aadf9fc3348cc4a0dea791d815f3085fa060014b8ac11dac4cb1fddd94d23a78",
+      "sites": [
+        "08abf578",
+        "08abf3bc",
+        "08abf46c",
+        "08abf6e4",
+        "08abf7b0",
+        "08abf8b4",
+        "08abfa50",
+        "08abfc0c",
+        "08abf608",
+        "08abfcd4",
+        "08abfd6c"
+      ],
+      "subject": "Tagged heap mutation",
+      "why": "Linked free tree and boundary tags, zero fill, aligned prefixes and usage accounting"
+    },
+    "Memory/memory.cpp": {
+      "section": "support",
+      "sha256": "e64e9d9ca7d0b535db5be98f9051ef6a9b890016c8e9e85c87632501830c9177",
+      "sites": [
+        "08abe3e4",
+        "08abe57c",
+        "08aa7154",
+        "08abf110",
+        "08abfe80",
+        "0887f14c"
+      ],
+      "subject": "Heap and small pools",
+      "why": "Small-block layout and initial budgets"
+    },
+    "Memory/pool_dispatch.cpp": {
+      "section": "support",
+      "sha256": "769954ca6d3bab58825810f7f8f5cebc06c2ee261d0fe41c61287d6e8eb33de2",
+      "sites": [
+        "08abe57c",
+        "08abe63c",
+        "08abe8f4",
+        "08abf110",
+        "08abf1f8",
+        "08abf268",
+        "08aa70f8",
+        "08aa7154"
+      ],
+      "subject": "Small pool allocation and ownership",
+      "why": "Small allocation routing, page owners and fallback to tagged blocks"
+    },
+    "Memory/reclaim_stream.cpp": {
+      "section": "support",
+      "sha256": "dd8a65c31e59c6cba7643440cf69ad9980e66f97c711cf68730d177ebe831cd4",
+      "sites": [
+        "0887f210",
+        "08934444",
+        "089344bc",
+        "08abf048",
+        "08abee2c",
+        "08abefd4",
+        "0887f804"
+      ],
+      "subject": "Streaming heap reclamation",
+      "why": "Read suspension, full and targeted compaction, move registry, texture relocation, guarded allocation retry and service ordering."
+    },
+    "Memory/registry.cpp": {
+      "section": "support",
+      "sha256": "f70282644d895f18c0cada30300eea5814daa126072837003b4658fcfb20f6a0",
+      "sites": [
+        "0887f804",
+        "08abeebc",
+        "08b67f44",
+        "08b67558",
+        "08b676c4"
+      ],
+      "subject": "Registered pointer repair",
+      "why": "Translate the field address first, repair the stored pointer and reinsert moved fields after traversal"
+    },
+    "Memory/registry_growth.cpp": {
+      "section": "support",
+      "sha256": "f65e82283e50e83a0a5342c0a6a3b420973b9e08157f7c2185528cac2285f7c0",
+      "sites": [
+        "08b67798",
+        "08b67a40",
+        "08b67fd8",
+        "0887fbac"
+      ],
+      "subject": "Registry bucket growth",
+      "why": "Reserve buckets before duplicate checks and transfer existing nodes without changing their identities"
+    },
+    "Memory/registry_heap.cpp": {
+      "section": "support",
+      "sha256": "6d097859691686a35fe0494b3fa36377483667fc78800b5cd320864e83fae566",
+      "sites": [
+        "0887fa24",
+        "0887fe90",
+        "08b676c4"
+      ],
+      "subject": "Relocation scratch ownership",
+      "why": "Use the shared heap for temporary keys, return old buffers and allocate replacement nodes"
+    },
+    "Memory/relocation.cpp": {
+      "section": "support",
+      "sha256": "bc4ef21e3f652ea5f853f8505f2e60e6c24fffd59207a7834e725242163d0113",
+      "sites": [
+        "08abea10",
+        "08abeebc",
+        "0887f9bc",
+        "0887fb44"
+      ],
+      "subject": "Compaction and pointer repair",
+      "why": "Next check model +20 pointers and consumers"
+    },
+    "Memory/resize_payload.cpp": {
+      "section": "support",
+      "sha256": "3fbc2b6aa095a05fcffa1ab1752078a6f1909751422c0de7bc11c5183073ea6d",
+      "sites": [
+        "08abe398",
+        "08abe3bc",
+        "08abe564",
+        "08abe6bc",
+        "08abef54",
+        "08abf324"
+      ],
+      "subject": "Heap resizing and payload capacity",
+      "why": "Distinguish size classes from arena spans, resize payloads and preserve ownership when moves are forbidden"
+    },
+    "Memory/texture_moves.cpp": {
+      "section": "support",
+      "sha256": "79c0779fbcffb19e6a8b69fd323e8931624b95794d3ac3f70e7e399b4089bb9b",
+      "sites": [
+        "0887fc10",
+        "0887f10c",
+        "08a65998"
+      ],
+      "subject": "Moved texture ownership",
+      "why": "Repair internal offsets, retarget raster owners and release obsolete lists after copying a dictionary"
+    },
+    "Rendering/activation.cpp": {
+      "section": "game",
+      "sha256": "91b3fafcb80b91df2c7ccca85326c986c7ac839752c2408f7d99281c5b5a85a2",
+      "sites": [
+        "089581c8",
+        "08941b38"
+      ],
+      "subject": "Placement activation",
+      "why": "Resource binding, state rules and hour ranges"
+    },
+    "Rendering/camera.cpp": {
+      "section": "game",
+      "sha256": "e9a1519a48ddf41799d23e193dc0e8debf1793db3aea0b9cbeedcfd6ec127aad",
+      "sites": [
+        "08ad0530",
+        "08a23fb0",
+        "08aae058",
+        "08aae0ec",
+        "08aae140",
+        "08a7d7a4"
+      ],
+      "subject": "Visibility and LOD",
+      "why": "Sphere weight, near entity cut and LOD thresholds"
+    },
+    "Rendering/camera_control.cpp": {
+      "section": "game",
+      "sha256": "a19a39e897aec985bf0b4996551e2f6007263f80eb440ae69c4e68486cae1a9a",
+      "sites": [
+        "08a225a4",
+        "088906e4"
+      ],
+      "subject": "Camera controller and view window",
+      "why": "Blend the camera pose, adjust clipping, publish the frame and compute the generation and detail scales"
+    },
+    "Rendering/coverage.cpp": {
+      "section": "game",
+      "sha256": "4e01130bf6779535eaf73f7c13a6904db953fe11e9652f208f2b602bce70a87d",
+      "sites": [
+        "08955444"
+      ],
+      "subject": "Placement admission and coverage",
+      "why": "Native queue admission plus a separate offline camera coverage estimator"
+    },
+    "Rendering/distant.cpp": {
+      "section": "game",
+      "sha256": "38808fd1dd1b427438774341d06a5b3d91c94d9ff721210c4f28a7d81dda1d33",
+      "sites": [
+        "08a7d9cc"
+      ],
+      "subject": "Distant entity fallback",
+      "why": "Far model choice, request thresholds, binding and visibility decisions"
+    },
+    "Rendering/draw_queue.cpp": {
+      "section": "game",
+      "sha256": "f8e21054240b09db219fc4dbab87637c25adbd30509256e56fc04df0de3cde26",
+      "sites": [
+        "08b6bd34",
+        "08b6bdfc",
+        "08b6c588",
+        "0895a348"
+      ],
+      "subject": "Deferred scenery ordering",
+      "why": "Pass order, depth ties and fade state"
+    },
+    "Rendering/entity_draw.cpp": {
+      "section": "game",
+      "sha256": "9e62d05022f308ceaa0ee022a7f4afe8665800498b39642734bec718b0752db1",
+      "sites": [
+        "08a7cec8",
+        "08a7afe4",
+        "08a7b19c",
+        "08a7b4cc",
+        "08ad3280",
+        "08ad0530",
+        "08ad0598",
+        "08b11994",
+        "08aae058",
+        "08aae140",
+        "0895b470",
+        "0881dd70",
+        "0881dc84",
+        "08b6b79c",
+        "089451d8",
+        "08b6b8a8",
+        "08b6b890"
+      ],
+      "subject": "Entity rendering and geometry binding",
+      "why": "Time and player visibility, culling, model requests, geometry references, priority queues and draw bins."
+    },
+    "Rendering/entity_lod.cpp": {
+      "section": "game",
+      "sha256": "bc54707b2fbb8a603871bd3b2bb24c548dd3b88c5ddc22e463354a13afcb8edc",
+      "sites": [
+        "08a7d60c",
+        "08a7d6d4",
+        "08a7d864"
+      ],
+      "subject": "Entity distance and draw selection",
+      "why": "Near, fallback, fixed instances, alpha and queue flags"
+    },
+    "Rendering/fade.cpp": {
+      "section": "game",
+      "sha256": "66f54ea095eccae2faf1d210d92a0884aa617d553a84ce47be66b3117b5005ca",
+      "sites": [
+        "0895880c"
+      ],
+      "subject": "Sector fade clock",
+      "why": "Signed rate, frame time, reversal and retirement dispatch"
+    },
+    "Rendering/instance_merge.cpp": {
+      "section": "game",
+      "sha256": "65106c0cd4a8cf28f0840c6a3797e4ee381ec418080f5192ca0dba0259fbc516",
+      "sites": [
+        "08958d28",
+        "08953a08",
+        "089557e8",
+        "08955acc",
+        "08955444"
+      ],
+      "subject": "Sector passes and instance merge",
+      "why": "Merge current and previous placements, update visible matrices, order the draw queue and restore pass state"
+    },
+    "Rendering/instance_queue.cpp": {
+      "section": "game",
+      "sha256": "9f085aa90dab3aa07a0699be3dfeac69aa0a55c9e2f23c1923653efb7abfe520",
+      "sites": [
+        "08954c1c",
+        "08954c44",
+        "0895baa4"
+      ],
+      "subject": "Streamed instance submission",
+      "why": "Matrix commands, eight lists, shared transform for a second pass and capacity checks"
+    },
+    "Rendering/list_cache.cpp": {
+      "section": "game",
+      "sha256": "d2a7c2f282895196547d35bbb464889a608126350a44fcb7bb9c7378fee688fb",
+      "sites": [
+        "08957228",
+        "08959d5c",
+        "0895a0c8"
+      ],
+      "subject": "Per-resource display list cache",
+      "why": "Immediate and deferred layer traversal, alignment, temporary state and cache ownership"
+    },
+    "Rendering/lod.cpp": {
+      "section": "game",
+      "sha256": "4cdadea3b6a4eecde19e358bedbf67f73bb1b2f2715af286b29c2f1bdc22c9ed",
+      "sites": [
+        "089596e4",
+        "08959a24"
+      ],
+      "subject": "Terrain transition merge",
+      "why": "Eight passes, placement keys, hidden flags and asymmetric crossfade selection before culling"
+    },
+    "Rendering/occlusion.cpp": {
+      "section": "game",
+      "sha256": "6e9b8f4a9de734df799025da585d0cbe3ad7fcf6bfe121983c13e7d55b089588",
+      "sites": [
+        "08b11578",
+        "08b115a0",
+        "08b116bc",
+        "08b1195c",
+        "08b11994",
+        "08b11d58",
+        "08b11e3c"
+      ],
+      "subject": "Projected entity occlusion",
+      "why": "Camera projection, edge and corner rejection and occluder distance test"
+    },
+    "Rendering/occlusion_scene.cpp": {
+      "section": "game",
+      "sha256": "b61e7a0da026ea399d972603e954c70921bf321f22d9b6f4cc88c306dd97b949",
+      "sites": [
+        "08b11768",
+        "08b117b4",
+        "08b11eec",
+        "08b11f0c",
+        "08b12224",
+        "08b12378",
+        "08b1248c",
+        "08b12ed0",
+        "08b133a0"
+      ],
+      "subject": "Occlusion lists and silhouettes",
+      "why": "Project occluders, clip edges, prune covered shapes and test spheres and boxes"
+    },
+    "Rendering/placement.cpp": {
+      "section": "game",
+      "sha256": "853ca74d7912c3abdc1c7a22c92f77ef5bbd03eda68a689c3805c184f5bb888d",
+      "sites": [
+        "0895a024",
+        "08955520"
+      ],
+      "subject": "Terrain visibility and draw dispatch",
+      "why": "Single-list admission, packed box and per-resource cache routing"
+    },
+    "Rendering/placement_draw.cpp": {
+      "section": "game",
+      "sha256": "ae7db7977421f4118b96ebec046e775458bf2bef4670c9ae3b7eefacf5a5db8b",
+      "sites": [
+        "089554a8",
+        "08957500",
+        "08b6bde8"
+      ],
+      "subject": "Placement and draw commands",
+      "why": "Matrix reconstruction, placement box tests, clipped and cached commands, allocation, stream rewind and source timestamps."
+    },
+    "Rendering/promotion.cpp": {
+      "section": "game",
+      "sha256": "df60b708ad222520bd23e6a3f31681ffc9b82313456c56e306cc333edfd0ade9",
+      "sites": [
+        "08957d74",
+        "08958d28"
+      ],
+      "subject": "Draw list and promotion",
+      "why": "Candidate selection and draw-state merge"
+    },
+    "Rendering/radar_draw.cpp": {
+      "section": "game",
+      "sha256": "88542e0afdf0dd0474190e6868ff7fe30f4643d94e0c1d867f4b6629c3ec2025",
+      "sites": [
+        "088167fc",
+        "0880caec",
+        "0880edb0",
+        "0880ee6c",
+        "0880ef34",
+        "0880eb64",
+        "089baa88",
+        "089baaa8",
+        "089baad0",
+        "089baafc",
+        "08a3550c",
+        "08af4d64",
+        "08aedec8",
+        "08aee120"
+      ],
+      "subject": "Radar projection and submission",
+      "why": "Tile and screen coordinates, cache ownership, raster binding, vertex packing and GE submission."
+    },
+    "Rendering/radar_start.cpp": {
+      "section": "game",
+      "sha256": "e850217e099afe1b370888d426a1f83690c0d2e9aa26d275c77240ce77059650",
+      "sites": [
+        "08b65b0c",
+        "08a06930",
+        "08a06918"
+      ],
+      "subject": "Radar startup and deferred release",
+      "why": "Start the missing world manager between unlinking a stale raster and queuing it for release."
+    },
+    "Rendering/radar_tiles.cpp": {
+      "section": "game",
+      "sha256": "877e3d70e27b92ff5a10c49f8ee66a9868a155c3031e6880ed9a5085379704d9",
+      "sites": [
+        "08816868",
+        "0889e968",
+        "08b21310",
+        "08b212b4"
+      ],
+      "subject": "Radar cache and raster lifetime",
+      "why": "Four tile buffers, dictionary lookup, raster unlinking and deferred or immediate release"
+    },
+    "Rendering/raster_cache.cpp": {
+      "section": "game",
+      "sha256": "c16d4f18b5951668660cc77d1c837060f4a2d9e552bdafba25180be827939f37",
+      "sites": [
+        "088df9d0",
+        "08b21420",
+        "08b21720",
+        "08b217d4",
+        "08b21228",
+        "08b21284"
+      ],
+      "subject": "Raster setup and cache ownership",
+      "why": "Encode mip levels and palettes, bind cached lists and return linked nodes to the scene heap"
+    },
+    "Rendering/resource_distance.cpp": {
+      "section": "game",
+      "sha256": "1969eae65aa10270731e635525043491498091e9d509bda837ab0bd03294eedf",
+      "sites": [
+        "08a7afe4",
+        "08a931d0"
+      ],
+      "subject": "Resource distance from camera",
+      "why": "Subtract the camera in three lanes, measure distance and apply the resource gate"
+    },
+    "Rendering/resource_gate.cpp": {
+      "section": "game",
+      "sha256": "bff87667e61fcb5a72cfbb5cd40ac50e7c753517d6077ff7d8dc81440609b0cc",
+      "sites": [
+        "08a7afe4",
+        "08aae0ec"
+      ],
+      "subject": "Streamed entity range check",
+      "why": "Clock result, range selection and separation after the vector step"
+    },
+    "Rendering/scene_cache.cpp": {
+      "section": "game",
+      "sha256": "63a2f35e5d5eb113e59cc9cda320b53fa691b90b85493e2884c7c97999604bdd",
+      "sites": [
+        "08957228",
+        "0895ae74",
+        "08954ed0"
+      ],
+      "subject": "Resource table cache ownership",
+      "why": "Scene heap allocation and table publication from list submissions, private address rebasing"
+    },
+    "Rendering/scene_lod.cpp": {
+      "section": "game",
+      "sha256": "bb6cfd81e5d3f18bf9cae426eac9894641dc2043ca3d8a90150c4d1463659f94",
+      "sites": [
+        "089596e4",
+        "0895986c",
+        "08959a24",
+        "08959bac"
+      ],
+      "subject": "Sector visibility through a transition",
+      "why": "Integrated list choice, frustum and queued visibility"
+    },
+    "Rendering/scenery_sort.cpp": {
+      "section": "game",
+      "sha256": "3cd34d6883b9fc184594b766e3324e7212e0a2c80f2b25ca18818e46e93cf836",
+      "sites": [
+        "08b6c6c4",
+        "08b6c064",
+        "08b6c088"
+      ],
+      "subject": "Scenery queue ordering",
+      "why": "Finish the first 16 scenery rows, insert the remaining rows and handle a bounded heap prefix"
+    },
+    "Rendering/submission.cpp": {
+      "section": "game",
+      "sha256": "292045d84c59a99ddbf062cc4aea4247097cd3b5fc79ccb4c5a6df2396537852",
+      "sites": [
+        "08956f20",
+        "08956f40",
+        "0895a760",
+        "0895a7c4",
+        "0895a8b4",
+        "0895afc4",
+        "0895b194",
+        "0895b228",
+        "08a08f00",
+        "08a0929c",
+        "08a093f4",
+        "08a094d8",
+        "08a09ad0",
+        "08a09b2c"
+      ],
+      "subject": "Terrain strip submission",
+      "why": "Section bounds, texture dependencies and four-plane clipping through polygon output. Indexed and raw strip splitting verified. Texture slot, animated offset and material cleanup traces included"
+    },
+    "Rendering/submit_detail.cpp": {
+      "section": "game",
+      "sha256": "a5a7ed4d4437567b35538be40b49231275bff9c3e2700a096b5931a08c6ab80c",
+      "sites": [
+        "0895a760",
+        "08a08f00",
+        "08a094d8",
+        "08a09b2c",
+        "08a09ad0"
+      ],
+      "subject": "Terrain submission and clipping",
+      "why": "Build the geometry command stream with retained spans, clipped fans, temporary display lists and material state."
+    },
+    "Rendering/visibility.cpp": {
+      "section": "game",
+      "sha256": "ab6f7aa28fa3b06b9c7250d4913cad6e6ab7827c2e18930f135eb8c749c3c018",
+      "sites": [
+        "08957500"
+      ],
+      "subject": "Box visibility",
+      "why": "Two sets of camera planes"
+    },
+    "Streaming/archive_pipeline.cpp": {
+      "section": "game",
+      "sha256": "7ddba687fbc458adab8f755dc95098b8aa7f1a7b7c1c905bf796ee625861b094",
+      "sites": [
+        "08ad43f0",
+        "08ad6130",
+        "08ad613c",
+        "08ad691c",
+        "08ad6ae8",
+        "08ad6b0c",
+        "08ad6b74",
+        "08ad6b98",
+        "08ad6cac",
+        "08ad6cf0",
+        "08a3137c",
+        "08a313d0",
+        "08a31508",
+        "08a6598c",
+        "08aaef5c",
+        "08aaf460"
+      ],
+      "subject": "Archive ownership from decode to release",
+      "why": "Decode four image categories and connect the pending queue to heap resizing, registries, dependencies and final release"
+    },
+    "Streaming/archive_start.cpp": {
+      "section": "game",
+      "sha256": "2d4b03d1a1017d8faab78a9691ab2b54d457ce576c042e7505eacf39215c9302",
+      "sites": [
+        "0887f14c",
+        "0893681c",
+        "08936880",
+        "08ad4784",
+        "08ad4850",
+        "08ad4e5c",
+        "08ad4fc0",
+        "08ad50dc",
+        "08ad52ec",
+        "08ad5ee4",
+        "08ad6100",
+        "08ad6148",
+        "08ad6150",
+        "08ad6158"
+      ],
+      "subject": "Archive startup and area changes",
+      "why": "Streaming heap initialization, media activation outcomes, queue purge, mission and ambient release, area transitions and level changes."
+    },
+    "Streaming/bank_charge.cpp": {
+      "section": "game",
+      "sha256": "4fd1b023c24b7f3239e1a4952b20464fc434c966d012879a1c489b8fcaa85a8b",
+      "sites": [
+        "08ad6124",
+        "08ad6f80"
+      ],
+      "subject": "Collision image charges",
+      "why": "Translate collision slots and reconcile sector charges with heap release, membership and shared owners."
+    },
+    "Streaming/bank_release.cpp": {
+      "section": "game",
+      "sha256": "adbd197c1154d29c5b69ef18689f8501ba81089012f7e85b9ac0561accdbfb2c",
+      "sites": [
+        "08ad43f0",
+        "08ad6124",
+        "08ad6f80"
+      ],
+      "subject": "Ready collision stream release",
+      "why": "List removal and sector-rounded accounting"
+    },
+    "Streaming/eviction.cpp": {
+      "section": "game",
+      "sha256": "c9d54645cdd4a609ffc4d0f36f94035ddd771fc8d0b21ee5b5dfa5daf492c4b8",
+      "sites": [
+        "08ad5658",
+        "08ad6e34",
+        "08ad6eb4",
+        "08ad9098",
+        "08ad933c",
+        "08ad5de8"
+      ],
+      "subject": "Resource eviction",
+      "why": "Pending references, pool rankings and retries"
+    },
+    "Streaming/fallback.cpp": {
+      "section": "game",
+      "sha256": "ee38198cd7f2e5e44559446ef0b27d642a967bbc41720cdd1ecc1bc231fd4ff9",
+      "sites": [
+        "08ad867c",
+        "08ad6f90",
+        "08ad70fc",
+        "08ad8fe4"
+      ],
+      "subject": "Fallback traversal",
+      "why": "Controlled helpers and finite retry budgets"
+    },
+    "Streaming/file_services.cpp": {
+      "section": "support",
+      "sha256": "56a6bfbb4990deee8b24beee2a1b04e6a1c52771bea171c6cb55f51749b566e8",
+      "sites": [
+        "08938f04",
+        "08938f40",
+        "08938f7c",
+        "08938fd8",
+        "08939014",
+        "08939050",
+        "089390ac",
+        "08939138",
+        "08939174",
+        "089391c0",
+        "089391fc",
+        "08939238",
+        "08939268",
+        "08939298",
+        "089392c8",
+        "089392f8",
+        "08939328",
+        "08939374",
+        "089393cc",
+        "08939460",
+        "089394a4",
+        "089394fc",
+        "08939504",
+        "0893950c",
+        "0893987c",
+        "08939948",
+        "089399e0",
+        "08939a18",
+        "08939a20",
+        "08939c14",
+        "08939c38",
+        "08939c58",
+        "08939ce4",
+        "0893a0bc",
+        "0893a10c"
+      ],
+      "subject": "File services and worker loop",
+      "why": "Create the device, handle queued reads, select work, run bounded passes and recover from media changes"
+    },
+    "Streaming/io.cpp": {
+      "section": "game",
+      "sha256": "feafbfb04fa1e28a93b7f51d7cff93c57db59acdf7b33d3efa20a525a7c1d610",
+      "sites": [
+        "08954778",
+        "089567c0"
+      ],
+      "subject": "I/O completion",
+      "why": "One worker poll per invocation"
+    },
+    "Streaming/publish_slots.cpp": {
+      "section": "game",
+      "sha256": "bfd5a29f377361766b24c305822d61a6087a7b0cdddcbd799bebb7c8104d07a7",
+      "sites": [
+        "08958004",
+        "08956d88",
+        "08958300"
+      ],
+      "subject": "Sector resource handoff",
+      "why": "Publish incoming rows, apply visibility and restore outgoing owners during a fade"
+    },
+    "Streaming/queue.cpp": {
+      "section": "game",
+      "sha256": "f57f5347e162761f0ca8db6242bcebb6271f430f9b23afa9470ccb50f0723138",
+      "sites": [
+        "08954a74"
+      ],
+      "subject": "Deferred releases",
+      "why": "Queue ownership and release callbacks"
+    },
+    "Streaming/read_selection.cpp": {
+      "section": "support",
+      "sha256": "e6a35fa0005c002fc5a159f31ff15f215d9201b4acda2fce475947e5f7a4bc5c",
+      "sites": [
+        "08939efc",
+        "08939a4c",
+        "08939b4c"
+      ],
+      "subject": "Worker ticket selection",
+      "why": "Select the shortest seek unless a deadline has a positive predicted overrun"
+    },
+    "Streaming/read_worker.cpp": {
+      "section": "support",
+      "sha256": "61064f482399aadfe2467423935c1e58ce10704f1ee8c4bd82f927045c2559a2",
+      "sites": [
+        "08939704",
+        "0893a3b8",
+        "0893a558"
+      ],
+      "subject": "Worker reads and cancellation",
+      "why": "Advance aligned reads, retain short requests for retry and distinguish queued and active cancellation"
+    },
+    "Streaming/reader.cpp": {
+      "section": "game",
+      "sha256": "08de41888f55aff7220b79dd72408dfef9849ff2ad8a0e3448f2285bdef18552",
+      "sites": [
+        "08956160",
+        "08955dcc",
+        "089563c0"
+      ],
+      "subject": "Asset reader",
+      "why": "Bounded reads and dependency callbacks"
+    },
+    "Streaming/resource_index.cpp": {
+      "section": "game",
+      "sha256": "27cd7ecb511bad2f6b3cb789a87db47b07708fd9f8c62a62a656cffee3eeaca6",
+      "sites": [
+        "08954b84",
+        "08a7cfac"
+      ],
+      "subject": "Streamed model lookup",
+      "why": "Sorted model and variant keys, duplicate rows and bounded end misses"
+    },
+    "Streaming/retire_slots.cpp": {
+      "section": "game",
+      "sha256": "ba0e57196699a6638ce0cc6152b9c266d747f59d4ecd83fb60c8256828123647",
+      "sites": [
+        "08956690",
+        "08956bb8",
+        "08956cc8",
+        "08955020"
+      ],
+      "subject": "Slot retirement and release queue",
+      "why": "Compare current owners, retire grouped and alternate bindings, then queue payloads for delayed release"
+    },
+    "Streaming/sector_promotion.cpp": {
+      "section": "game",
+      "sha256": "a623f27401885f0987704bc49bc9aa735b829eabc603bddd07c52dac48bb92ce",
+      "sites": [
+        "08955d50",
+        "08955dcc",
+        "08955ec0",
+        "08956160",
+        "0895629c",
+        "089563c0",
+        "089567b8",
+        "089567c0",
+        "08956924",
+        "089569c0",
+        "089569e0",
+        "0895742c",
+        "08957d74",
+        "08958764",
+        "08960424",
+        "0896093c",
+        "08953f94",
+        "08954778"
+      ],
+      "subject": "Sector requests and promotion",
+      "why": "Dispatch sector dependencies, finish reads and publish current and previous owners with the streaming worker."
+    },
+    "Streaming/stream_dispatch.cpp": {
+      "section": "game",
+      "sha256": "b0c4b2de90f515bec7fb20b2f676837b79246e741b86ecbb9496453c4b47cd21",
+      "sites": [
+        "08ad7400",
+        "08ad32d8",
+        "08ad3300",
+        "08a8c7f4",
+        "088df720",
+        "088df80c",
+        "08aec9b0",
+        "0886a440",
+        "08aaeca4",
+        "08b7085c",
+        "08aaebc8",
+        "088df7b8",
+        "0890d44c",
+        "0890c80c",
+        "0882b9ec"
+      ],
+      "subject": "Named model requests",
+      "why": "Player and cutscene aliases, two pools of current users, temporary dictionary references, common texture fallback and archive lookup."
+    },
+    "Streaming/stream_pressure.cpp": {
+      "section": "game",
+      "sha256": "d20a50c5e549136665560de1bbf22e79913efaa5962a2df49abcfec64d882b7b",
+      "sites": [
+        "08ad5de8",
+        "08ad6f90",
+        "08ad70fc",
+        "08ad867c",
+        "0890c798",
+        "08aff508",
+        "08afef7c",
+        "08aaf2ac"
+      ],
+      "subject": "Emergency streaming reclamation",
+      "why": "Sweep entity lists and retry with actor and vehicle eviction while tracking resource references, links and available space."
+    },
+    "Streaming/stream_queue.cpp": {
+      "section": "game",
+      "sha256": "1f154dded38e2c8688283a2797b73ecbb763e45c8ac37f3e1a44bb26bbfe90ef",
+      "sites": [
+        "08ad30d8",
+        "08ad3c44",
+        "08ad3cc4",
+        "08ad3f30",
+        "08ad3f48",
+        "08ad3f88",
+        "08ad4040",
+        "08ad49ac",
+        "08ad4c38",
+        "08ad4d20",
+        "08ad4e34",
+        "08ad5ef8",
+        "08ad6020",
+        "08ad6070",
+        "08ad610c",
+        "08ad6118",
+        "08ad6460",
+        "08ad64a0",
+        "08ad66d8",
+        "08ad8384"
+      ],
+      "subject": "Image requests and vehicle admission",
+      "why": "Queue images, check dependent assets, transfer buffers, enforce vehicle limits and handle failed binds"
+    },
+    "Streaming/stream_schedule.cpp": {
+      "section": "game",
+      "sha256": "a47bfb43d6fd27ca6993bf15c63eca131c2670fee8e93d0a117088e6ac75b8a1",
+      "sites": [
+        "08ad4ffc",
+        "08ad5498",
+        "08ad5658",
+        "08ad5914",
+        "08ad5a3c",
+        "08ad5bac",
+        "08ad5d88",
+        "08ad62dc",
+        "08ad63bc",
+        "08ad6e34",
+        "08ad6eb4",
+        "08ad726c",
+        "08ad72e8",
+        "08ad78dc",
+        "08ad7e94",
+        "08ad867c"
+      ],
+      "subject": "Eviction and spatial scheduling",
+      "why": "Select eviction victims, honour dependencies and sweep the entity grid before retrying an allocation"
+    },
+    "Streaming/streaming.cpp": {
+      "section": "game",
+      "sha256": "c9ed36843df3cc2a4c684634f81e9591acffa0bc87cfaf014cc9ef889be67004",
+      "sites": [
+        "08954988",
+        "08954a20",
+        "08958c40",
+        "08958c74"
+      ],
+      "subject": "Sector selection",
+      "why": "Selector and retention counters"
+    },
+    "Streaming/texture_ownership.cpp": {
+      "section": "game",
+      "sha256": "8d58099862294511b76094e26d9bab2066ff914e43ca68463d5fda99de668d3b",
+      "sites": [
+        "0887f5e4",
+        "0887f6b4",
+        "08abe988",
+        "08aaee00",
+        "08aaf008",
+        "08aaf24c",
+        "08b21348",
+        "08aaeea8"
+      ],
+      "subject": "Texture ownership and release",
+      "why": "Register dictionary fields, maintain the two counters, release cache owners and return the original image"
+    },
+    "Streaming/tickets.cpp": {
+      "section": "support",
+      "sha256": "7e0ce26f240be8f21e828429f367e8780da52c4d189ce77177701d2bbff07c55",
+      "sites": [
+        "08939590",
+        "089397cc",
+        "08939a10",
+        "0893998c",
+        "0887f5e4",
+        "0887f6b4"
+      ],
+      "subject": "Queued stream reads",
+      "why": "Issue reads, track movable destinations and return completed tickets to the free queue"
+    },
+    "Streaming/unload.cpp": {
+      "section": "game",
+      "sha256": "e5ec49cc7e1b73e959f2b54afbeeaaddf06d41c88bbabc839c2e7d3c4601f05d",
+      "sites": [
+        "08954988",
+        "08954a74",
+        "08954a20",
+        "08954ed0"
+      ],
+      "subject": "Scene resource release",
+      "why": "Pending IO, three release windows, resources and observed fence order"
+    },
+    "Streaming/world_cells.cpp": {
+      "section": "game",
+      "sha256": "db634df8c8acca971b5969ee1caa4dfa200593fa421c08416f28aaa3232b2400",
+      "sites": [
+        "08954de8",
+        "08954e4c",
+        "08954f80",
+        "08955300",
+        "08956594",
+        "0895697c",
+        "089569a0",
+        "08956a00",
+        "08956c14",
+        "08956c6c",
+        "08956e48",
+        "08956e7c",
+        "08956f48",
+        "08957098",
+        "08957710",
+        "089579b4"
+      ],
+      "subject": "World cell storage and readiness",
+      "why": "Poll ready cells, issue group reads, switch levels, transfer storage and retire object owners"
+    },
+    "Streaming/world_start.cpp": {
+      "section": "game",
+      "sha256": "f7e23cc9dda33f19cf13cc914e2c1e550c208b06b61e6d0374f8ca2f99dbbf61",
+      "sites": [
+        "089550c0",
+        "089547c8",
+        "08953bd4",
+        "08b6bca0",
+        "08b6bcd0",
+        "08953b30",
+        "08860358",
+        "0885f828",
+        "08860094"
+      ],
+      "subject": "World construction and view setup",
+      "why": "Create sector and animation arrays, install the storage listener and prepare the nested world view matrix list."
+    },
+    "World/alternate.cpp": {
+      "section": "game",
+      "sha256": "02f334444409ea1c33c2053b79b4b5b9f96075497fe9b22c868c49c1eba90d1e",
+      "sites": [
+        "08955398",
+        "08956080"
+      ],
+      "subject": "Alternate sector selection",
+      "why": "Variant preference, clearing displaced state and resolving the sector record"
+    },
+    "World/world.cpp": {
+      "section": "game",
+      "sha256": "3bf0485badead35be662138b661413cd24a14b3e34a121ed9b5b4920e26e9815",
+      "sites": [
+        "08956690",
+        "08958764",
+        "08955ec0"
+      ],
+      "subject": "Scene transitions",
+      "why": "Sector binding and cleanup"
+    }
+  },
+  "source_sha256": "da1b411b9f967b46e50f3feefffcf7b85dcf40d305ec675edc5fc1b91bf862dd"
+}

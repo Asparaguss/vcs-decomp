@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "actionByte": "0881dd84",
+    "actionFlags": "0881de58",
+    "actionScale": "0881df20",
+    "actionStart": "0881debc",
+    "findActionKey": "0881dde8"
+  },
+  "imports": {},
+  "profiles": {
+    "keys.cpp": "gp"
+  },
+  "symbolic_review": [
+    "actionByte",
+    "findActionKey",
+    "actionFlags",
+    "actionStart",
+    "actionScale"
+  ]
+}

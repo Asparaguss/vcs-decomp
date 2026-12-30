@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "actionGroup": "0881e044",
+    "prepareAction": "088215c8",
+    "selectAction": "088200e8"
+  },
+  "imports": {
+    "actionTable": "08baa5b0",
+    "keepPed": "0890d44c",
+    "unlinkActors": "0881f474"
+  },
+  "profiles": {
+    "select.cpp": "gp"
+  },
+  "symbolic_review": [
+    "actionGroup",
+    "selectAction",
+    "prepareAction"
+  ]
+}

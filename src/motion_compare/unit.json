@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "compareMotionText": "08b58180"
+  },
+  "imports": {
+    "characterFlags": "08ba38b8"
+  },
+  "profiles": {
+    "compare.cpp": "gp_nog"
+  },
+  "symbolic_review": [
+    "compareMotionText"
+  ]
+}

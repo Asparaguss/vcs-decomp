@@ -1,0 +1,770 @@
+{
+  "audit": "398fa903f670791cde3ddc131f375d27accbc1c85032ae7743ae06d8ddf00450",
+  "baseline": 230,
+  "boundaries": {
+    "createRadarService": [
+      "08b65844",
+      92,
+      "8899a493cb9825f838a54c24eae8be4968f70b5555a853ad697e247f2ec46fd7"
+    ],
+    "createService_08b657e8": [
+      "08b657e8",
+      92,
+      "30bcc472505332b253f4a088c5c06591c020e609abde12a9255e15c0342539ec"
+    ],
+    "drawIcon": [
+      "08af4650",
+      84,
+      "d2b9f83a80076c13820f9d05d9c2812c7b31c02c869c5621724c2cb8017cb079"
+    ],
+    "drawLabel": [
+      "08b0c1b0",
+      732,
+      "9cab81bd99cbe0a7717b362f158bf89c4c5d2facc02cbc659a8913e1e06b4f03"
+    ],
+    "formatPath": [
+      "08b562d8",
+      120,
+      "82463cd9b25f2af4561e14ad3b892986c61fcfd44c1ad870ae9c03325bf6547f"
+    ],
+    "initLabelService": [
+      "089f620c",
+      140,
+      "51a5f242049a2aaf5dd2860eebffbcd241d8044f068bcd8358ec399a1b5635bd"
+    ],
+    "labelLength": [
+      "08b0c660",
+      124,
+      "548ed86d1a3927c26f67e3520cbae6b8a772b28dde27b7b7fd45958161aecdd1"
+    ],
+    "printHudLabel": [
+      "08b0c138",
+      120,
+      "6a8e1945f89ae311fe655bc1152bfbd1f52c1638440b29f429257bb9c1eb1b4c"
+    ],
+    "readByte_089baa68": [
+      "089baa68",
+      8,
+      "d00b3842e693d827946c312f55ad707787bdc70dabe66373d68d709471de8fba"
+    ],
+    "readWord_08adc734": [
+      "08adc734",
+      8,
+      "6070540d718f3afc53d751b8bcc1cc69d1b465eb874946a7fe6cae78fcce2d7f"
+    ],
+    "readWord_08adc774": [
+      "08adc774",
+      8,
+      "ad5866dfc970b27e3abb9df0f9e8748d874f7f5d8a21c48d13d762b918671a38"
+    ],
+    "reserveObject_08abe278": [
+      "08abe278",
+      36,
+      "9c11686d8740903912db70d94572cc46ed6def9f657cfcbd9c97320f142383c4"
+    ],
+    "resetFont": [
+      "08b0c05c",
+      220,
+      "f8fabc899d86dd572d2f114cd15030fd723ec6c6788d1dbf55db303d49323130"
+    ],
+    "resolveLabel": [
+      "089f6390",
+      108,
+      "85549a9e584ce167b7a65e3ef9f7ba8f3c8bb4b953cffa70a7ea6d104b6fd08a"
+    ],
+    "selectFont_089bb298": [
+      "089bb298",
+      60,
+      "1763139a49cc954d1e43f3f8f87f7f5e98aef37534b3205958c258d2cf3fd268"
+    ],
+    "setFontBox": [
+      "08b0c4d4",
+      52,
+      "04d3163b26768221dd66aa9858763956a0fa47b406614d9f14ad15450c816227"
+    ],
+    "setFontFlag": [
+      "08b0c5c8",
+      52,
+      "e7c952f427cb581c79cccbbdd79f5e83d9dce509d3e2d848f7b6ccc27aa99119"
+    ],
+    "setFontTint": [
+      "08b0c4a8",
+      36,
+      "510b5e49ddf83806bea34bc9705e52f447a130eb9be361fcc2054348d0a409c8"
+    ],
+    "setJustification": [
+      "08b0c604",
+      52,
+      "bc78eb2855a7dcb322425db19c99e6b6243f094f19514a86893334156c7944f7"
+    ],
+    "widenLabel": [
+      "08887b04",
+      44,
+      "e3f6b35b395c84497826299dc3a5fb9997fecbe2739de493b2f13e445dca2bfb"
+    ],
+    "writeWord_08b0c498": [
+      "08b0c498",
+      8,
+      "6e6958a33dd6d3137dc5ca45b4127f23bb48a38c7596005e8fe854882adffa33"
+    ]
+  },
+  "caller_hash": "sha256 of each direct caller body",
+  "constants": {
+    "timeFormat": [
+      "08bb02c0",
+      8,
+      "e156d690663ed5102bf416abe25d383d1bf96d638ad2f09f07ec9c01e22f6aa3"
+    ],
+    "timeLabel": [
+      "08bb02c8",
+      5,
+      "40912cacce813509f506eb2063f685e880fc5e48b3c8333e70ef042845768224"
+    ]
+  },
+  "controls": {
+    "src/radar/sprite.hpp": "addafc6871608060761cd163edaaeb3880654547b83adbe382ff069ab1056ecb",
+    "src/script/labels.hpp": "5258019943c283ae5194f407f9f7ba58695c44ee6e9e8006b55b1d37eb3d9b12",
+    "src/session_clock/session.hpp": "2849b10af150aa155e004535ecb94517655fd8c90ce481e4e9aeeaf3fc37b2a1"
+  },
+  "credit": 0,
+  "data": [
+    "archivePath",
+    "escapeStreamLock",
+    "labelService",
+    "lineLeft",
+    "service_08bb3438",
+    "service_08bb343c",
+    "storage_08bc8fc0",
+    "timeFormat",
+    "timeLabel"
+  ],
+  "dependencies": {
+    "src/radar/sprite.hpp": "addafc6871608060761cd163edaaeb3880654547b83adbe382ff069ab1056ecb",
+    "src/script/labels.hpp": "5258019943c283ae5194f407f9f7ba58695c44ee6e9e8006b55b1d37eb3d9b12",
+    "src/session_clock/session.hpp": "2849b10af150aa155e004535ecb94517655fd8c90ce481e4e9aeeaf3fc37b2a1"
+  },
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Any millisecond count and color, live HUD, radar, label and session records or services that are created on demand, an active font from a small list and a radar with room for one more legend entry.",
+  "effects": "Text formatting, font state, map icon rectangle and tint, legend entry, label boxes and draws in original order, with single precision results read back from memory.",
+  "excluded": {},
+  "functions": {
+    "drawHudTimer": "08a356d4"
+  },
+  "generator": {
+    "mkproof.py": "8019b28ad382a7e59e86a3547102ade7970308bb6cc4c09a190c7569a83a186a",
+    "spec": "e4c28232485d8393b85ac1db6308a01266102f96669d54fb9327cf0b8592a0be"
+  },
+  "helper_data": {
+    "D_08bb2514": "08bb2514",
+    "D_08bb251c": "08bb251c",
+    "activeFonts": "08bb2510",
+    "radarIconTable": "08b8a658"
+  },
+  "helper_relocs": {
+    "code_08b0c55c": [
+      [
+        8,
+        4,
+        "currentFramedFont"
+      ],
+      [
+        16,
+        4,
+        "readHalf_08afd780"
+      ]
+    ],
+    "currentFramedFont": [
+      [
+        8,
+        4,
+        "readWord_08b0c4a0"
+      ],
+      [
+        16,
+        7,
+        "activeFonts"
+      ],
+      [
+        28,
+        4,
+        "identity_0897385c"
+      ]
+    ],
+    "drawMapIcon": [
+      [
+        44,
+        5,
+        "radarIconTable"
+      ],
+      [
+        56,
+        6,
+        "radarIconTable"
+      ],
+      [
+        112,
+        4,
+        "initRect"
+      ],
+      [
+        140,
+        4,
+        "radarTint"
+      ],
+      [
+        156,
+        4,
+        "drawIcon"
+      ]
+    ],
+    "fontHeight": [
+      [
+        12,
+        4,
+        "readFloat_08b0c554"
+      ],
+      [
+        20,
+        4,
+        "code_08b0c55c"
+      ]
+    ],
+    "identity_0897385c": [],
+    "initRect": [],
+    "makeRect": [],
+    "radarTint": [],
+    "readFloat_08b0c554": [
+      [
+        4,
+        7,
+        "D_08bb251c"
+      ]
+    ],
+    "readHalf_08afd780": [],
+    "readWord_08b0c4a0": [
+      [
+        4,
+        7,
+        "D_08bb2514"
+      ]
+    ],
+    "setFontScale": [
+      [
+        8,
+        4,
+        "readWord_08b0c4a0"
+      ],
+      [
+        12,
+        7,
+        "D_08bb251c"
+      ],
+      [
+        16,
+        7,
+        "activeFonts"
+      ],
+      [
+        32,
+        4,
+        "writeFloat_08974134"
+      ],
+      [
+        36,
+        7,
+        "D_08bb251c"
+      ]
+    ],
+    "writeFloat_08974134": []
+  },
+  "helpers": {
+    "code_08b0c55c": [
+      "08b0c55c",
+      36,
+      "ff6528ce04b8abe3311f092270b3e71a30c2f0bb43c96222cd199d6cebe1a41c"
+    ],
+    "currentFramedFont": [
+      "08b0c748",
+      48,
+      "967486811e87e1ce514853013d3be817deb5bfafd0626e433892221bf2c3dfe6"
+    ],
+    "drawMapIcon": [
+      "0880d7f8",
+      304,
+      "7c7bbd615c447a37fc793f475bbef825daf670f700d8c1211a81e826f4aa6da9"
+    ],
+    "fontHeight": [
+      "08b0c580",
+      72,
+      "d6dfa73bf608ef657de999c3b2c0fa781386d9ac1b3620a697acbb6c413c320d"
+    ],
+    "identity_0897385c": [
+      "0897385c",
+      8,
+      "e7f105b76f82936ad81b02ee2a012dbcfe69ed893238588250523d37b6504efa"
+    ],
+    "initRect": [
+      "089d1b1c",
+      24,
+      "2ec9ab94449cd9b6be6cfc1dfeecad7211e1a3042a54677829dc0ee4bffac120"
+    ],
+    "makeRect": [
+      "08873400",
+      24,
+      "2ec9ab94449cd9b6be6cfc1dfeecad7211e1a3042a54677829dc0ee4bffac120"
+    ],
+    "radarTint": [
+      "08a3550c",
+      24,
+      "cd35aa0d6a649f7489b75e8d36c9f8202427db710d4349810436b38d574271dc"
+    ],
+    "readFloat_08b0c554": [
+      "08b0c554",
+      8,
+      "a8b0692d07119c538bf1dba3858065d0d9909c83c6ca4a879112e78e49b8bf69"
+    ],
+    "readHalf_08afd780": [
+      "08afd780",
+      8,
+      "3b2940bbd46d3ac201d066ff314537801c1d2c2f2083e9206b75e2cfc57a730c"
+    ],
+    "readWord_08b0c4a0": [
+      "08b0c4a0",
+      8,
+      "0a3c5d2ef108d3017fadd731ab21e55572b0e695183b174ec0a79d197bfe5339"
+    ],
+    "setFontScale": [
+      "08b0c520",
+      52,
+      "e1d4fcf669b19ff4309a4b60138851cbfd1094bd6481e83a37d375bf0c566241"
+    ],
+    "writeFloat_08974134": [
+      "08974134",
+      8,
+      "b8c913cfde21a0b7119c01f438200e06cab9ad2e12f1391739fb212225c0d88a"
+    ]
+  },
+  "imports": {
+    "archivePath": "08be37e0",
+    "createRadarService": "08b65844",
+    "createService_08b657e8": "08b657e8",
+    "drawLabel": "08b0c1b0",
+    "drawMapIcon": "0880d7f8",
+    "escapeStreamLock": "08bb01b8",
+    "fontHeight": "08b0c580",
+    "formatPath": "08b562d8",
+    "initLabelService": "089f620c",
+    "labelLength": "08b0c660",
+    "labelService": "08baf748",
+    "lineLeft": "08bde030",
+    "makeRect": "08873400",
+    "printHudLabel": "08b0c138",
+    "readByte_089baa68": "089baa68",
+    "readWord_08adc734": "08adc734",
+    "readWord_08adc774": "08adc774",
+    "reserveObject_08abe278": "08abe278",
+    "resetFont": "08b0c05c",
+    "resolveLabel": "089f6390",
+    "selectFont_089bb298": "089bb298",
+    "service_08bb3438": "08bb3438",
+    "service_08bb343c": "08bb343c",
+    "setFontBox": "08b0c4d4",
+    "setFontFlag": "08b0c5c8",
+    "setFontScale": "08b0c520",
+    "setFontTint": "08b0c4a8",
+    "setJustification": "08b0c604",
+    "storage_08bc8fc0": "08bc8fc0",
+    "timeFormat": "08bb02c0",
+    "timeLabel": "08bb02c8",
+    "widenLabel": "08887b04",
+    "writeWord_08b0c498": "08b0c498"
+  },
+  "inputs": "38147610bd357b20d31223ff7a0081a005c4f9cf8963ef6d639e171f54754b1a",
+  "local_helpers": {
+    "__0F5Mclean_labelsGlabelsv": {
+      "bytes": 92,
+      "offset": 0,
+      "relocs": [
+        [
+          4,
+          7,
+          "labelService"
+        ],
+        [
+          32,
+          4,
+          "reserveObject_08abe278"
+        ],
+        [
+          52,
+          4,
+          "initLabelService"
+        ],
+        [
+          64,
+          7,
+          "labelService"
+        ],
+        [
+          68,
+          7,
+          "labelService"
+        ]
+      ],
+      "sha256": "2bb743895303410f0bbab92afb8e61ba4afdf14617176ca4a77838f8d2b4c8bd"
+    },
+    "__0F5Pclean_hud_timerDhudv": {
+      "bytes": 44,
+      "offset": 136,
+      "relocs": [
+        [
+          4,
+          7,
+          "service_08bb3438"
+        ],
+        [
+          20,
+          4,
+          "createService_08b657e8"
+        ],
+        [
+          28,
+          7,
+          "service_08bb3438"
+        ]
+      ],
+      "sha256": "a1b977e8016a7c61fbd8b4289b0e610c0bd3ed714276006db727c89ff983f446"
+    },
+    "__0F5Pclean_hud_timerFradarv": {
+      "bytes": 44,
+      "offset": 92,
+      "relocs": [
+        [
+          4,
+          7,
+          "service_08bb343c"
+        ],
+        [
+          20,
+          4,
+          "createRadarService"
+        ],
+        [
+          28,
+          7,
+          "service_08bb343c"
+        ]
+      ],
+      "sha256": "a1b977e8016a7c61fbd8b4289b0e610c0bd3ed714276006db727c89ff983f446"
+    }
+  },
+  "object_sha": "20cd236080ca5116abb5fd73cb88d727bfdfb8be08307a5bddd78fea1f17ec25",
+  "peers": [],
+  "profiles": {
+    "timer.cpp": "gp16"
+  },
+  "relocs": {
+    "drawHudTimer": [
+      [
+        40,
+        5,
+        "archivePath"
+      ],
+      [
+        48,
+        6,
+        "archivePath"
+      ],
+      [
+        52,
+        7,
+        "timeFormat"
+      ],
+      [
+        104,
+        4,
+        "formatPath"
+      ],
+      [
+        116,
+        7,
+        "service_08bb3438"
+      ],
+      [
+        124,
+        5,
+        "lineLeft"
+      ],
+      [
+        136,
+        6,
+        "lineLeft"
+      ],
+      [
+        140,
+        4,
+        "createService_08b657e8"
+      ],
+      [
+        148,
+        7,
+        "service_08bb3438"
+      ],
+      [
+        152,
+        4,
+        "selectFont_089bb298"
+      ],
+      [
+        208,
+        7,
+        "service_08bb3438"
+      ],
+      [
+        220,
+        4,
+        "createService_08b657e8"
+      ],
+      [
+        228,
+        7,
+        "service_08bb3438"
+      ],
+      [
+        232,
+        4,
+        "readByte_089baa68"
+      ],
+      [
+        244,
+        4,
+        "setFontTint"
+      ],
+      [
+        256,
+        4,
+        "widenLabel"
+      ],
+      [
+        264,
+        7,
+        "escapeStreamLock"
+      ],
+      [
+        276,
+        5,
+        "storage_08bc8fc0"
+      ],
+      [
+        280,
+        6,
+        "storage_08bc8fc0"
+      ],
+      [
+        288,
+        4,
+        "readWord_08adc734"
+      ],
+      [
+        308,
+        4,
+        "readWord_08adc734"
+      ],
+      [
+        332,
+        4,
+        "readWord_08adc774"
+      ],
+      [
+        352,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        364,
+        4,
+        "createRadarService"
+      ],
+      [
+        392,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        416,
+        4,
+        "drawMapIcon"
+      ],
+      [
+        424,
+        4,
+        "resetFont"
+      ],
+      [
+        432,
+        4,
+        "setJustification"
+      ],
+      [
+        440,
+        4,
+        "writeWord_08b0c498"
+      ],
+      [
+        456,
+        4,
+        "setFontScale"
+      ],
+      [
+        496,
+        4,
+        "makeRect"
+      ],
+      [
+        548,
+        4,
+        "drawLabel"
+      ],
+      [
+        564,
+        4,
+        "setFontFlag"
+      ],
+      [
+        604,
+        4,
+        "makeRect"
+      ],
+      [
+        628,
+        4,
+        "labelLength"
+      ],
+      [
+        648,
+        4,
+        "setFontFlag"
+      ],
+      [
+        664,
+        4,
+        "fontHeight"
+      ],
+      [
+        688,
+        4,
+        "makeRect"
+      ],
+      [
+        696,
+        4,
+        "setFontBox"
+      ],
+      [
+        704,
+        7,
+        "labelService"
+      ],
+      [
+        712,
+        7,
+        "labelService"
+      ],
+      [
+        720,
+        4,
+        "reserveObject_08abe278"
+      ],
+      [
+        740,
+        4,
+        "initLabelService"
+      ],
+      [
+        752,
+        7,
+        "labelService"
+      ],
+      [
+        756,
+        7,
+        "labelService"
+      ],
+      [
+        760,
+        4,
+        "resolveLabel"
+      ],
+      [
+        764,
+        7,
+        "timeLabel"
+      ],
+      [
+        776,
+        4,
+        "printHudLabel"
+      ],
+      [
+        784,
+        4,
+        "setFontTint"
+      ],
+      [
+        792,
+        4,
+        "setFontFlag"
+      ],
+      [
+        800,
+        4,
+        "fontHeight"
+      ],
+      [
+        824,
+        4,
+        "makeRect"
+      ],
+      [
+        832,
+        4,
+        "setFontBox"
+      ],
+      [
+        848,
+        4,
+        "printHudLabel"
+      ]
+    ]
+  },
+  "roots": {
+    "08a356d4": {
+      "callers": {
+        "089bcf8c": [
+          380,
+          "7261b0cb935f51b5b021bd5720bfacaaa234eb3f83e48ecb697c3d0b10c9ce56"
+        ],
+        "08a367f0": [
+          1232,
+          "ba16ffe5cca7806f9dd3b5893595f46385766d012c5571f2a916c4d6a43ccd98"
+        ]
+      },
+      "size": 900,
+      "stock": "13e9d6e5142f2b840733e71a37fb2008013384a390569fbc15c9b90d3740b595"
+    }
+  },
+  "sites": {
+    "08a356d4": [
+      "089bd010",
+      "089bd058",
+      "089bd0a0",
+      "089bd0f0",
+      "08a36998"
+    ]
+  },
+  "source": "0ba773a2bb3bd600e5a4eb5c2bc6cc88976d785857ae140701cccec2eb0bcb0e",
+  "symbolic_review": [],
+  "trial_inputs": "45bf8015e98d60e8f05eaaa94e3679968abf3218202beb3c9fc2ef48230e590c",
+  "trial_summary": "dc3253e6f8793e705fd362c3d1e33c840f717b3f77ed0108102fbfd60f1db866",
+  "uncredited": {}
+}

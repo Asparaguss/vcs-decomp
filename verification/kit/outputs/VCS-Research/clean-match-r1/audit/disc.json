@@ -1,0 +1,25 @@
+{
+  "retail": {
+    "public_header": {
+      "addresses": [
+        0,
+        3825008
+      ],
+      "alignment": [
+        16,
+        16
+      ],
+      "container_bytes": 4612336,
+      "elf_bytes": 4611996,
+      "entry": 3475928,
+      "memory_sizes": [
+        3825004,
+        3018164
+      ],
+      "module": "GTA3",
+      "module_info_file": 3602772,
+      "segments": 2,
+      "zero_fill": 2979500
+    }
+  }
+}

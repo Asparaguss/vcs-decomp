@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "assignEntityModel": "08acfa70",
+    "detachEntityInstance": "08acff50",
+    "setEntityModelId": "08acfb9c"
+  },
+  "imports": {
+    "modelCount": "08bb3b48",
+    "modelIds": "08bb1dc8",
+    "models": "08bb1d78",
+    "priorityModel": "08ad06f4",
+    "releaseDrawResource": "088df770",
+    "releaseMatrix": "089d89e0"
+  },
+  "profiles": {
+    "models.cpp": "gp"
+  },
+  "symbolic_review": []
+}

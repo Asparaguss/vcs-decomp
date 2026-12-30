@@ -1,0 +1,31 @@
+{
+  "functions": {
+    "findArchiveEntry": "0886a440",
+    "openPath": "0886a548",
+    "readPath": "0886a614",
+    "releasePath": "0886a5e0",
+    "seekPath": "0886a630"
+  },
+  "imports": {
+    "characterFlags": "08ba38b8",
+    "closeChannel": "08938f40",
+    "comparePathPrefix": "08b58100",
+    "discLabel": "08baac18",
+    "hostLabel": "08baac10",
+    "msLabel": "08baac28",
+    "openReadChannel": "08938f04",
+    "prfatLabel": "08baac20",
+    "readChannel": "08939050",
+    "seekImage": "08938f7c"
+  },
+  "profiles": {
+    "index.cpp": "gp_copyp1"
+  },
+  "symbolic_review": [
+    "findArchiveEntry",
+    "openPath",
+    "releasePath",
+    "readPath",
+    "seekPath"
+  ]
+}

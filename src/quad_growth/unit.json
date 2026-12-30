@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "growQuadValueRecords": "08a02840",
+    "growTaggedQuadRecords": "08888b64"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "releaseBytes": "08abe398",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "quads.cpp": "gp_mopt2"
+  },
+  "symbolic_review": []
+}

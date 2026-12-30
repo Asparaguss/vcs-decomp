@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "clearRegion": "08abe564",
+    "spanMarker": "08abfc04"
+  },
+  "imports": {},
+  "profiles": {
+    "heapstart.cpp": "gp"
+  },
+  "symbolic_review": [
+    "clearRegion",
+    "spanMarker"
+  ]
+}

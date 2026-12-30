@@ -1,0 +1,578 @@
+{
+  "audit": "398fa903f670791cde3ddc131f375d27accbc1c85032ae7743ae06d8ddf00450",
+  "baseline": 230,
+  "boundaries": {
+    "findScriptIndex": [
+      "08a93f1c",
+      168,
+      "8ab9d9ae76132cf739521c59d78bf697065339d8fd20176702c9bb8580484d0f"
+    ],
+    "findScriptName": [
+      "08a93fc4",
+      104,
+      "c335e3834798d662beaa00da28314a6ee02de1dc1895fe0a667f5e33f97681db"
+    ],
+    "findScriptObject": [
+      "08a93ea0",
+      124,
+      "2e2aafc27e7a7159fa0b32b4ecd56d6c7a4ff3fa16d10dd001a9d1fc23b642ce"
+    ],
+    "growScriptTable": [
+      "08a93bb0",
+      100,
+      "0ab60ec2a02629860198a359b730bf1434c6754a50890f5eefb5a4fd90061ee4"
+    ],
+    "insertScriptIndex": [
+      "08a94190",
+      132,
+      "63bce2a2599a0e277ed20c9da76ec62574173559bcd15160038fe3af5c4dfcb5"
+    ],
+    "linkScriptObject": [
+      "08a16d90",
+      32,
+      "f1c1c725213c663e4092eb81c72ff6419471e3d702b65f43041b6e2da98ab68e"
+    ],
+    "reallocateVector": [
+      "08a9d3cc",
+      248,
+      "e13f689d44e602a0e4b93ec35fa0b577b58351b7fd3ea21f90dc97699d4cc617"
+    ],
+    "resizeScriptList": [
+      "08a9382c",
+      112,
+      "72a7fd9b7fc12b71a187edc995a42caf8cf34254a97675d574564a1caba88e45"
+    ],
+    "scriptError": [
+      "089e77c8",
+      104,
+      "6a281a2a1865f974ef3b43e842fa2c48fc7e0dbde267d1b98253ce66fff313bc"
+    ],
+    "scriptIndexOf": [
+      "08a93364",
+      92,
+      "028a6d382f11f142b95d01bba318e99fe6a25fccc464a60b1e520b980c71593c"
+    ],
+    "scriptMainBucket": [
+      "08a9325c",
+      264,
+      "6544f59daad45c19f129ce98a4b641078f57974df458e4da1defdc985f93ad64"
+    ]
+  },
+  "caller_hash": "sha256 of each direct caller body",
+  "constants": {
+    "invalidKeyMessage": [
+      "08b824d0",
+      23,
+      "9c03ceb42efdf9dac5baa45911e8335dfcc4610a5084f5b693d2be6840232de7"
+    ],
+    "nilIndexMessage": [
+      "08b824e8",
+      19,
+      "69d2b85afbeac1bbcf0cbf5606e7c9665b90b916b4c75dc469e2c1db7df30e8a"
+    ],
+    "numberIndexMessage": [
+      "08b824fc",
+      19,
+      "ebfbf50beea99eb771b38f00713bf3e01b926c4de2136bfd8a02a930d2e6e7a3"
+    ],
+    "tableLimitMessage": [
+      "08bb0960",
+      15,
+      "a12b34a4abcfdb93027df864a45ade61390f4627956ea8b587f7a3a558200718"
+    ]
+  },
+  "controls": {
+    "src/emitter/constants.cpp": "90f7153ddd159a998e5d8bea9752291c60b8392c3a30a8d13f94cc02e2372f7f",
+    "src/emitter/emitter.hpp": "eb6fb968597a02e9a5318ab8b770792f8d6210b1cf7870dcff97c5610f1a8a6f",
+    "src/script_state/script_state.hpp": "11d06a3fd11ce05f3d008c2fd26ae069195d017feb3235ed5a4be2a261e159c8",
+    "src/script_tables/script_tables.cpp": "dd46810aee7d41d130b3dc1b37480307b689e0dfae7acdd763c78f146b5bf19c"
+  },
+  "credit": 0,
+  "data": [
+    "invalidKeyMessage",
+    "nilIndexMessage",
+    "numberIndexMessage",
+    "scriptNilValue",
+    "tableLimitMessage"
+  ],
+  "dependencies": {
+    "src/emitter/emitter.hpp": "eb6fb968597a02e9a5318ab8b770792f8d6210b1cf7870dcff97c5610f1a8a6f",
+    "src/script_state/script_state.hpp": "11d06a3fd11ce05f3d008c2fd26ae069195d017feb3235ed5a4be2a261e159c8"
+  },
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Live interpreter states and tables with an array part and a power of two node part or the shared empty node. Error reports return here, so the code after them is checked too. Exponents from 25 to 30 are left out, because the original would then clear millions of nodes after the error.",
+  "effects": "Every ordinary read, ordered write, service call with arguments, executed body, return value and preserved register is stated by the model and compared with the original instructions.",
+  "excluded": {},
+  "functions": {
+    "allocateScriptNodes": "08a9389c",
+    "createScriptNode": "08a93d44",
+    "insertConstant": "08a940d4",
+    "lookupConstant": "08a9402c",
+    "newScriptTable": "08a93c14",
+    "nextScriptKey": "08a93488",
+    "resizeScriptTable": "08a93998",
+    "scriptKeyPosition": "08a933c0"
+  },
+  "generator": {
+    "mkproof.py": "8019b28ad382a7e59e86a3547102ade7970308bb6cc4c09a190c7569a83a186a",
+    "spec": "658b0fa90e23c58ce70b0e34dfd05b9536dde63e044256914786d44dd4e6d9bf"
+  },
+  "helper_data": {},
+  "helper_relocs": {},
+  "helpers": {},
+  "imports": {
+    "findScriptIndex": "08a93f1c",
+    "findScriptName": "08a93fc4",
+    "findScriptObject": "08a93ea0",
+    "growScriptTable": "08a93bb0",
+    "insertScriptIndex": "08a94190",
+    "invalidKeyMessage": "08b824d0",
+    "linkScriptObject": "08a16d90",
+    "nilIndexMessage": "08b824e8",
+    "numberIndexMessage": "08b824fc",
+    "reallocateVector": "08a9d3cc",
+    "resizeScriptList": "08a9382c",
+    "scriptError": "089e77c8",
+    "scriptIndexOf": "08a93364",
+    "scriptMainBucket": "08a9325c",
+    "scriptNilValue": "08babdd0",
+    "tableLimitMessage": "08bb0960"
+  },
+  "inputs": "38147610bd357b20d31223ff7a0081a005c4f9cf8963ef6d639e171f54754b1a",
+  "local_helpers": {
+    "__0F5Sclean_script_nodesHmappingP65Sclean_script_stateFTable": {
+      "bytes": 8,
+      "offset": 0,
+      "relocs": [],
+      "sha256": "e7f105b76f82936ad81b02ee2a012dbcfe69ed893238588250523d37b6504efa"
+    },
+    "__0F5Sclean_script_nodesIaddEntryP65Sclean_script_stateFStateP65Sclean_script_stateFTableP65Sclean_script_stateFValue": {
+      "bytes": 28,
+      "offset": 852,
+      "relocs": [
+        [
+          8,
+          4,
+          "insertConstant"
+        ]
+      ],
+      "sha256": "971204856bc0e3d309a21f0f9d1623ba3589d90ee404c444966cb422b34223e4"
+    },
+    "__0F5Sclean_script_nodesJfindEntryP65Sclean_script_stateFTableP65Sclean_script_stateFValue": {
+      "bytes": 28,
+      "offset": 8,
+      "relocs": [
+        [
+          8,
+          4,
+          "lookupConstant"
+        ]
+      ],
+      "sha256": "971204856bc0e3d309a21f0f9d1623ba3589d90ee404c444966cb422b34223e4"
+    },
+    "__0F5Sclean_script_nodesJnodeCountP65Sclean_script_stateFTable": {
+      "bytes": 16,
+      "offset": 236,
+      "relocs": [],
+      "sha256": "485573561603db7ac846a31c14287dbed290830b2f46a6afb50a7397cf31b2c0"
+    }
+  },
+  "object_sha": "8d4c46d77da28054ffe0a780ad7cfc0b19ec14ce459edc12d722fddf2964099f",
+  "peers": [],
+  "profiles": {
+    "nodes.cpp": "gp16"
+  },
+  "relocs": {
+    "allocateScriptNodes": [
+      [
+        40,
+        4,
+        "scriptError"
+      ],
+      [
+        44,
+        7,
+        "tableLimitMessage"
+      ],
+      [
+        116,
+        4,
+        "reallocateVector"
+      ]
+    ],
+    "createScriptNode": [
+      [
+        40,
+        4,
+        "scriptMainBucket"
+      ],
+      [
+        68,
+        4,
+        "scriptMainBucket"
+      ],
+      [
+        296,
+        4,
+        "growScriptTable"
+      ],
+      [
+        308,
+        4,
+        "lookupConstant"
+      ]
+    ],
+    "insertConstant": [
+      [
+        36,
+        4,
+        "lookupConstant"
+      ],
+      [
+        44,
+        7,
+        "scriptNilValue"
+      ],
+      [
+        76,
+        4,
+        "scriptError"
+      ],
+      [
+        68,
+        5,
+        "nilIndexMessage"
+      ],
+      [
+        80,
+        6,
+        "nilIndexMessage"
+      ],
+      [
+        140,
+        4,
+        "scriptError"
+      ],
+      [
+        132,
+        5,
+        "numberIndexMessage"
+      ],
+      [
+        144,
+        6,
+        "numberIndexMessage"
+      ],
+      [
+        156,
+        4,
+        "createScriptNode"
+      ]
+    ],
+    "lookupConstant": [
+      [
+        72,
+        4,
+        "findScriptName"
+      ],
+      [
+        124,
+        4,
+        "findScriptIndex"
+      ],
+      [
+        148,
+        4,
+        "findScriptObject"
+      ]
+    ],
+    "newScriptTable": [
+      [
+        44,
+        4,
+        "reallocateVector"
+      ],
+      [
+        64,
+        4,
+        "linkScriptObject"
+      ],
+      [
+        116,
+        4,
+        "resizeScriptList"
+      ],
+      [
+        132,
+        4,
+        "allocateScriptNodes"
+      ]
+    ],
+    "nextScriptKey": [
+      [
+        20,
+        4,
+        "scriptKeyPosition"
+      ]
+    ],
+    "resizeScriptTable": [
+      [
+        180,
+        4,
+        "resizeScriptList"
+      ],
+      [
+        196,
+        4,
+        "allocateScriptNodes"
+      ],
+      [
+        272,
+        4,
+        "insertScriptIndex"
+      ],
+      [
+        340,
+        4,
+        "reallocateVector"
+      ],
+      [
+        404,
+        4,
+        "insertConstant"
+      ],
+      [
+        480,
+        4,
+        "reallocateVector"
+      ]
+    ],
+    "scriptKeyPosition": [
+      [
+        40,
+        4,
+        "scriptIndexOf"
+      ],
+      [
+        100,
+        4,
+        "lookupConstant"
+      ],
+      [
+        112,
+        7,
+        "scriptNilValue"
+      ],
+      [
+        132,
+        4,
+        "scriptError"
+      ],
+      [
+        124,
+        5,
+        "invalidKeyMessage"
+      ],
+      [
+        136,
+        6,
+        "invalidKeyMessage"
+      ]
+    ]
+  },
+  "roots": {
+    "08a933c0": {
+      "callers": {
+        "08a93488": [
+          348,
+          "d9a827d29b316a8df529759ad5de84cd8158db93f14c6c3bf4cc704a229c4d62"
+        ]
+      },
+      "size": 200,
+      "stock": "6b54406b405aebdd884b2bcc3ae7ea618e8dc0b7cf0181f513b114bdea1d9ab0"
+    },
+    "08a93488": {
+      "callers": {
+        "088078b0": [
+          84,
+          "86a8a9b30a7052643d451987f44124aadef2c1571e35358996f19ed79f4a8c5f"
+        ]
+      },
+      "size": 348,
+      "stock": "d9a827d29b316a8df529759ad5de84cd8158db93f14c6c3bf4cc704a229c4d62"
+    },
+    "08a9389c": {
+      "callers": {
+        "08a93998": [
+          536,
+          "c4d6c7eca93229c97e34a72261c047540d2a1c391977a8d356f96d60ae2aa9b4"
+        ],
+        "08a93c14": [
+          172,
+          "ffb71640610d5d5ffaab2c69b51d929eb13ddd661e74d5d9467dd7e2e234a06f"
+        ]
+      },
+      "size": 252,
+      "stock": "e1ce10ff7e38fb6d5e52b00f411aa58beebb541bff9c2227b15baa14b064f045"
+    },
+    "08a93998": {
+      "callers": {
+        "08a93bb0": [
+          100,
+          "0ab60ec2a02629860198a359b730bf1434c6754a50890f5eefb5a4fd90061ee4"
+        ]
+      },
+      "size": 536,
+      "stock": "c4d6c7eca93229c97e34a72261c047540d2a1c391977a8d356f96d60ae2aa9b4"
+    },
+    "08a93c14": {
+      "callers": {
+        "08807220": [
+          116,
+          "487bbe048feeacfa500610e8c29834166cacebbaeef3d5d1b293bff3cc37909b"
+        ],
+        "0886b280": [
+          404,
+          "cd9525b3b81312d77dd22ad4fadae9a81d40c4fc9db009573babd0df1ec09b7f"
+        ],
+        "08871e80": [
+          456,
+          "e4baf7562946d2f31cf04194f42b53dbb6d640b538fb01e0254dfd61bfc48953"
+        ],
+        "088c4228": [
+          5888,
+          "c5c2f9ab4900735d7a0229694cc3af5b32ae46b4c7936d1046c4404e034f02d9"
+        ],
+        "0893bd18": [
+          168,
+          "c73e9341cf69455707d3a2770026c2ac96c3c51c625460dfeaf9d882037d9ea6"
+        ]
+      },
+      "size": 172,
+      "stock": "ffb71640610d5d5ffaab2c69b51d929eb13ddd661e74d5d9467dd7e2e234a06f"
+    },
+    "08a93d44": {
+      "callers": {
+        "08a940d4": [
+          188,
+          "cbf53f6d476f35827455daa7d944a1b8464b0e1ae9ee366863937bd961b37865"
+        ],
+        "08a94190": [
+          132,
+          "63bce2a2599a0e277ed20c9da76ec62574173559bcd15160038fe3af5c4dfcb5"
+        ]
+      },
+      "size": 348,
+      "stock": "36a32b58d7ccb2a347541738798736022dc73496df13aeb72c82f709a5377970"
+    },
+    "08a9402c": {
+      "callers": {
+        "08807148": [
+          100,
+          "2b55a9dd900f9e60f15122c225bdaa1a20f7decb640e8af707f8d88bbdb587a5"
+        ],
+        "088c3464": [
+          188,
+          "ec8d2b9a1975f879b9b883d537e7b7af1337e896779e5193f12fa8cd29fa2db2"
+        ],
+        "088c4228": [
+          5888,
+          "c5c2f9ab4900735d7a0229694cc3af5b32ae46b4c7936d1046c4404e034f02d9"
+        ],
+        "08a933c0": [
+          200,
+          "6b54406b405aebdd884b2bcc3ae7ea618e8dc0b7cf0181f513b114bdea1d9ab0"
+        ],
+        "08a93d44": [
+          348,
+          "36a32b58d7ccb2a347541738798736022dc73496df13aeb72c82f709a5377970"
+        ],
+        "08a940d4": [
+          188,
+          "cbf53f6d476f35827455daa7d944a1b8464b0e1ae9ee366863937bd961b37865"
+        ],
+        "08abce64": [
+          280,
+          "e61f0aea2fffe27062766edca1ad4960cbac6e8dd80be58732522733c5783c5d"
+        ]
+      },
+      "size": 168,
+      "stock": "a5ebd264ebf48b06ada8d8f49f6396ae8f7371611dbd7a94be86cde091eace27"
+    },
+    "08a940d4": {
+      "callers": {
+        "08807414": [
+          120,
+          "824e8d63203b755f6d97a968fc936bcf8d80afcbe8cf02a0c6fbbe43a8a1074e"
+        ],
+        "08871e80": [
+          456,
+          "e4baf7562946d2f31cf04194f42b53dbb6d640b538fb01e0254dfd61bfc48953"
+        ],
+        "088c3520": [
+          488,
+          "5cc8286306058629bb4f1bc5c3105d6c1cd4ae05e8d8fa3fcd65503b86fc5b53"
+        ],
+        "08a93998": [
+          536,
+          "c4d6c7eca93229c97e34a72261c047540d2a1c391977a8d356f96d60ae2aa9b4"
+        ],
+        "08abce64": [
+          280,
+          "e61f0aea2fffe27062766edca1ad4960cbac6e8dd80be58732522733c5783c5d"
+        ]
+      },
+      "size": 188,
+      "stock": "cbf53f6d476f35827455daa7d944a1b8464b0e1ae9ee366863937bd961b37865"
+    }
+  },
+  "sites": {
+    "08a933c0": [
+      "08a9349c"
+    ],
+    "08a93488": [
+      "088078d0"
+    ],
+    "08a9389c": [
+      "08a93a5c",
+      "08a93c98"
+    ],
+    "08a93998": [
+      "08a93bf4"
+    ],
+    "08a93c14": [
+      "08807268",
+      "0886b354",
+      "0886b37c",
+      "0886b39c",
+      "08871f28",
+      "088c473c",
+      "0893bd7c"
+    ],
+    "08a93d44": [
+      "08a94170",
+      "08a941ec"
+    ],
+    "08a9402c": [
+      "08807170",
+      "088c34b8",
+      "088c455c",
+      "08a93424",
+      "08a93e78",
+      "08a940f8",
+      "08abce88"
+    ],
+    "08a940d4": [
+      "08807448",
+      "08871fbc",
+      "088c3588",
+      "08a93b2c",
+      "08abcf2c"
+    ]
+  },
+  "source": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+  "symbolic_review": [],
+  "trial_inputs": "b2df202017edbf680842186d99f17391700aca00c4c3b6085eab584e35979a32",
+  "trial_summary": "17b09a72f728edd7b5c767c6b7952dc42b1e278200640540db518f0d70e7f973",
+  "uncredited": {}
+}

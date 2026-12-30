@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "writeMotionDelta": "089d58f0"
+  },
+  "imports": {
+    "writeChannels": "08a9d6dc",
+    "writeMotionRow": "089d3708",
+    "writeVec3": "089647d0"
+  },
+  "profiles": {
+    "delta.cpp": "gp"
+  },
+  "symbolic_review": []
+}

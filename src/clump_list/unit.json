@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "attachClumpLevel": "089d8830",
+    "bindEachTree": "0885f334",
+    "detachClumpLevel": "089d885c",
+    "releaseLevelCallback": "089d8664",
+    "visitModelObjects": "089d86fc"
+  },
+  "imports": {
+    "bindLevelTree": "08969514",
+    "releaseLevel": "0895b97c"
+  },
+  "profiles": {
+    "list.cpp": "gp",
+    "visitors.cpp": "gp"
+  },
+  "symbolic_review": [
+    "visitModelObjects",
+    "attachClumpLevel",
+    "detachClumpLevel",
+    "bindEachTree",
+    "releaseLevelCallback"
+  ]
+}

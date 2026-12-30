@@ -1,0 +1,43 @@
+{
+  "functions": {
+    "applyRowFont": "08ac62a0",
+    "destroyCommandList": "08ac5a80",
+    "drawCaption": "08ac5c90",
+    "drawHighlight": "08ac5cc8",
+    "drawWidgetCaption": "08ac632c",
+    "initCommand": "08a00548",
+    "runCommands": "08ac5d44"
+  },
+  "imports": {
+    "drawLabel": "08b0c1b0",
+    "freeObject": "08abe2c0",
+    "getFontTint": "08b0c4cc",
+    "initLabelService": "089f620c",
+    "initMenuText": "08b6cc70",
+    "labelService": "08baf748",
+    "makeRect": "08873400",
+    "releaseBytes": "08abe398",
+    "reserveObject_08abe278": "08abe278",
+    "resetFont": "08b0c05c",
+    "resolveLabel": "089f6390",
+    "runCommand": "08a00640",
+    "setFontScale": "08b0c520",
+    "setFontTint": "08b0c4a8",
+    "setJustification": "08b0c604",
+    "vtable_08ba6e78": "08ba6e78",
+    "writeWord_08b0c498": "08b0c498"
+  },
+  "profiles": {
+    "caption.cpp": "gp",
+    "commands.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": [
+    "initCommand",
+    "destroyCommandList",
+    "drawCaption",
+    "runCommands",
+    "drawWidgetCaption",
+    "applyRowFont",
+    "drawHighlight"
+  ]
+}

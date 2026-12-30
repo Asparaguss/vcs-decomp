@@ -1,0 +1,44 @@
+{
+  "functions": {
+    "checkChunkSignature": "089e6500",
+    "checkChunkWidth": "089e6574",
+    "loadBinaryChunk": "089e67f8",
+    "readChunk": "089e67c8",
+    "readProtoCode": "089e6000",
+    "readProtoLines": "089e6138",
+    "readProtoLocals": "089e606c",
+    "readProtoNames": "089e61a4",
+    "readScriptHeader": "089e65dc"
+  },
+  "imports": {
+    "aLabel": "08baf294",
+    "bLabel": "08baf298",
+    "binaryLabel": "08baf2a8",
+    "cLabel": "08baf29c",
+    "constant_089e6870": "089e6870",
+    "incompatibleSize": "08b7f56c",
+    "instructionLabel": "08baf284",
+    "intLabel": "08baf278",
+    "invalidNumber": "08b7f61c",
+    "invalidSignature": "08b7f558",
+    "loadScriptArray": "089e5dfc",
+    "loadScriptByte": "089e5cac",
+    "loadScriptCount": "089e5ee4",
+    "loadScriptNumber": "089e5f58",
+    "loadScriptString": "089e5f7c",
+    "luaSignature": "08baf270",
+    "mismatchedNames": "08b7f50c",
+    "newVersion": "08b7f5ac",
+    "numberLabel": "08baf2a0",
+    "oldVersion": "08b7f5e4",
+    "opLabel": "08baf290",
+    "readScriptProto": "089e6410",
+    "reallocateVector": "08a9d3cc",
+    "scriptError": "089e77c8",
+    "sizeLabel": "08baf27c"
+  },
+  "profiles": {
+    "script_chunks.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

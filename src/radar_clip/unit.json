@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "clipRadarQuad": "0880f7e4"
+  },
+  "imports": {
+    "copyList": "089645dc",
+    "leaf_0880ca68": "0880ca68",
+    "radarEdgeDistance": "0880cb6c"
+  },
+  "profiles": {
+    "clip.cpp": "gp"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,54 @@
+"""Only read stock through strict PRX, extent and catalogue checks."""
+from strict_stock import checked
+LABELS={
+    'acceptsBank':(0x088091f4,148),
+    'installCollisionBank':(0x08809288,292),
+    'releaseCollisionBank':(0x088093ac,508),
+    'collisionBounds':(0x088095a8,88),
+    'focusCollisionBanks':(0x08809600,624),
+    'requestAreaBanks':(0x0880988c,204),
+    'inCollisionArea':(0x08809958,44),
+    'entityInCollisionArea':(0x08809984,28),
+    'dropUnprotectedBanks':(0x088099b0,200),
+    'bindCollisionPool':(0x08809a78,12),
+    'initializeBankDefaults':(0x08809a84,40),
+    'normalizeArchivePath':(0x08809abc,136),
+    'openArchive':(0x08809b44,520),
+    'resolveBankSlot':(0x08809d4c,72),
+    'initializeCollisionWork':(0x088b0818,84),
+    'overlapSphereBox':(0x088b11e0,200),
+    'cacheTriangleHit':(0x088b1a34,128),
+    'stringKey':(0x088b4fa8,56),
+    'countPathEntries':(0x088b4fe0,260),
+    'indexPathEntries':(0x088b50e4,336),
+    'sortNameIndex':(0x088b5234,220)}
+SERVICES={
+    0x089903b0:'initDefault',0x08b60680:'registerCleanup',0x08b60c7c:'initArray',
+    0x08b7366c:'openDirectory',0x08b7367c:'nextEntry',0x08b73684:'closeDirectory',
+    0x08b562d8:'formatPath',0x08b58ba0:'copyPath',0x08b58294:'findChar',
+    0x088b5564:'openStreamingFile',0x088b54e4:'openPlainFile',0x08b3b264:'seekArchive',
+    0x0887f5e4:'retainField',0x0887f6b4:'forgetField',0x089904b0:'clearShapes',0x08abe8f4:'releaseImage',
+    0x08ad3220:'streamLocked',0x08ad3698:'streamReady',0x08a114e4:'pauseStreaming',
+    0x08ad3610:'drainStreaming',0x0896d084:'refreshWorld',0x08a11504:'resumeStreaming',
+    0x08ad33c0:'requestBank',0x08a8e094:'zoneAt',0x08ad375c:'streamBankFlags',
+    0x08ad34d8:'bankStreamId',0x08ad3780:'releaseStreamId',0x08b59ee4:'setCase',
+    0x08b58974:'stringBytes',0x088b18ec:'intersectTriangle',0x08a9061c:'getCorners',
+    0x088b55e4:'nameChecksum'}
+GP={
+    'bankCleanup':-0x7ef8,'workCleanup':-0x60d0,'archiveStart':-0x7ee8,
+    'slotsReady':0x1740,'pathKey':-0x60bc,'subdirFormat':-0x60b0,'pathFormat':-0x60a8,
+    'models':0x18,'modelCount':0x1de8,'escapeStreamLock':-0x1ba8,'collisionPending':0x1720,
+    'collisionPool':-0x7f10,'collisionFlags':-0x7f0c,
+    'collisionZones':-0x14d8,'collisionArea':0x1de4}
+GLOBALS={
+    'initializeBankDefaults':[(4,[16],1,0x08bc8f70,'defaultCollision')],
+    'openArchive':[(0xe8,[0xf0],1,0x08bb4700,'archiveSlots'),
+                   (0x10c,[0x120],0,0x08809aac,'initOffsetSlot')],
+    'initializeCollisionWork':[
+        (4,[0x14],1,0x08c61470,'rayLines'),(8,[0x20],0,0x088aacf8,'initLine'),
+        (0x24,[0x34],1,0x08c62e70,'rayBoxes'),(0x28,[0x3c],0,0x088ab5e8,'initBox')],
+    'releaseCollisionBank':[
+        (0xfc,[0x108],1,0x08bc8f70,'defaultCollision'),
+        (0x1c8,[0x1d4],1,0x08bc7cf0,'collisionHeap')]}
+def stock_bodies():
+    return checked(LABELS,GLOBALS,SERVICES)

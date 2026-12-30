@@ -1,0 +1,28 @@
+{
+  "functions": {
+    "fillScriptStream": "08a952d4",
+    "loadScriptArray": "089e5dfc",
+    "loadScriptBlock": "089e5d2c",
+    "loadScriptByte": "089e5cac",
+    "loadScriptCount": "089e5ee4",
+    "loadScriptNumber": "089e5f58",
+    "loadScriptScalar": "089e5d64",
+    "loadScriptSize": "089e5f34",
+    "loadScriptString": "089e5f7c",
+    "peekScriptStream": "08a95348",
+    "readScriptStream": "08a953c8",
+    "reportTruncated": "089e5c84"
+  },
+  "imports": {
+    "copyImage": "089645dc",
+    "internScriptKey": "089d1d64",
+    "negativeCount": "08b7f4f8",
+    "reserveScriptBuffer": "08a954a0",
+    "scriptError": "089e77c8",
+    "truncatedChunk": "08b7f4d8"
+  },
+  "profiles": {
+    "script_input.cpp": "gp"
+  },
+  "symbolic_review": []
+}

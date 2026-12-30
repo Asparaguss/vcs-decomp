@@ -1,0 +1,13 @@
+{
+  "clump": 12,
+  "control": 12,
+  "display-state": 16,
+  "draw-math": 12,
+  "frame-index": 8,
+  "glyph-page": 12,
+  "lighting": 12,
+  "motion-core": 16,
+  "ownership": 12,
+  "projection": 16,
+  "span-tree": 12
+}

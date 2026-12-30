@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "chooseObjects": "0895439c",
+    "findObject": "08954624"
+  },
+  "imports": {
+    "objectPool": "08badf00",
+    "objectToHandle": "08b6bc84",
+    "setOption": "08954310",
+    "startObject": "08a3cc2c",
+    "worldMarker": "0895742c"
+  },
+  "profiles": {
+    "objects.cpp": "gp"
+  },
+  "symbolic_review": [
+    "findObject",
+    "chooseObjects"
+  ]
+}

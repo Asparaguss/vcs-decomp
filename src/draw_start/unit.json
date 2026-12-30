@@ -1,0 +1,39 @@
+{
+  "functions": {
+    "startDrawQueues": "08944d9c"
+  },
+  "imports": {
+    "createDrawQueue": "08b6b6ac",
+    "createSavedQueue": "08b6b8c0",
+    "drawClosePart": "08945c94",
+    "drawDefaultLevel": "0895bba4",
+    "drawDistantPart": "08945b60",
+    "drawFarPart": "089456b0",
+    "drawFarWhole": "0894604c",
+    "drawMidPart": "08945b9c",
+    "drawModelLevel": "08945930",
+    "drawNearPart": "08945424",
+    "drawNearWhole": "08945fc8",
+    "fadeDistantPart": "089453dc",
+    "fadeFarWhole": "08946088",
+    "fadeNearWhole": "08946004",
+    "fadeRoot": "089460d0",
+    "object_08be4420": "08be4420",
+    "object_08c72220": "08c72220",
+    "object_08c72268": "08c72268",
+    "object_08c722c0": "08c722c0",
+    "queueBlade": "0894599c",
+    "queueClosePart": "08945e94",
+    "queueFarPart": "089457c8",
+    "queueMidPart": "08945d78",
+    "queueNearPart": "0894553c",
+    "queueTail": "08945a7c",
+    "registerLevelDraw": "08a31530"
+  },
+  "profiles": {
+    "register.cpp": "gp"
+  },
+  "symbolic_review": [
+    "startDrawQueues"
+  ]
+}

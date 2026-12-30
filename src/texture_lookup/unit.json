@@ -1,0 +1,26 @@
+{
+  "functions": {
+    "acquireSpriteTexture": "08a65c4c",
+    "dictionaryByKey": "08a65aac",
+    "dictionaryByName": "08a65a24",
+    "findNamedTexture": "08a65b34"
+  },
+  "imports": {
+    "D_08bb06e8": "08bb06e8",
+    "compareMotionText": "08b58180",
+    "dictionaries": "08bb06e0",
+    "findTextureSlot": "08aaeca4",
+    "genericTexture": "08bb06ec",
+    "nameKey": "08a8c7f4",
+    "textureSlots": "08bb1260"
+  },
+  "profiles": {
+    "texture_lookup.cpp": "gp"
+  },
+  "symbolic_review": [
+    "dictionaryByName",
+    "dictionaryByKey",
+    "findNamedTexture",
+    "acquireSpriteTexture"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "detectArea": "08a8df08",
+    "findDistrict": "08a8e188",
+    "findTraffic": "08a8e2ac",
+    "findZoneTree": "08a8e3d0",
+    "zoneValuesAt": "08a8e4e8"
+  },
+  "imports": {
+    "__extendsfdf2": "08b61b60",
+    "collisionArea": "08bb3b44",
+    "formatPath": "08b562d8",
+    "leaf_08a8daa0": "08a8daa0",
+    "zoneWarning": "08b82324"
+  },
+  "profiles": {
+    "lookup.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

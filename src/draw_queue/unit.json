@@ -1,0 +1,51 @@
+{
+  "functions": {
+    "clearDrawQueue": "08b6b74c",
+    "clearMainDrawQueue": "08944f2c",
+    "clearMainSavedQueue": "08944f4c",
+    "clearSavedQueue": "08b6b970",
+    "createDrawQueue": "08b6b6ac",
+    "createSavedQueue": "08b6b8c0",
+    "drawMainEntities": "08945050",
+    "insertDraw": "08b6b79c",
+    "insertSaved": "08b6b9c0",
+    "linkDraw": "08b6b890",
+    "linkSaved": "08b6babc",
+    "recycleDraw": "08b6b850",
+    "recycleSaved": "08b6ba7c",
+    "registerLevelDraw": "08a31530",
+    "unlinkDraw": "08b6b8a8",
+    "unlinkSaved": "08b6bad4"
+  },
+  "imports": {
+    "drawIndex": "08bb01ec",
+    "drawQueuedEntities": "08945070",
+    "drawTable": "08bbd1a0",
+    "object_08be4420": "08be4420",
+    "object_08c72220": "08c72220",
+    "object_08c72268": "08c72268",
+    "reserveArray": "08abe29c"
+  },
+  "profiles": {
+    "dispatch.cpp": "gp",
+    "queues.cpp": "gp"
+  },
+  "symbolic_review": [
+    "registerLevelDraw",
+    "createDrawQueue",
+    "createSavedQueue",
+    "clearDrawQueue",
+    "clearSavedQueue",
+    "insertDraw",
+    "insertSaved",
+    "recycleDraw",
+    "recycleSaved",
+    "linkDraw",
+    "linkSaved",
+    "unlinkDraw",
+    "unlinkSaved",
+    "clearMainDrawQueue",
+    "clearMainSavedQueue",
+    "drawMainEntities"
+  ]
+}

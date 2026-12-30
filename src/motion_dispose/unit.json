@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "disposeMotion": "0888fe40"
+  },
+  "imports": {
+    "freeObject": "08abe2c0",
+    "releaseMotionTracks": "088903f4"
+  },
+  "profiles": {
+    "dispose.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": [
+    "disposeMotion"
+  ]
+}

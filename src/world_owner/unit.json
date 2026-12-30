@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "constructWorld": "089550c0",
+    "resetSelected": "08954c1c",
+    "worldArrayCategory": "089574ec"
+  },
+  "imports": {
+    "freeObject": "08abe2c0",
+    "growListeners": "08953bd4",
+    "initArray": "08b60c7c",
+    "initHook": "08955050",
+    "initPrimary": "089550a0",
+    "initSecondary": "08955084",
+    "initWorldListener": "08b6bca0",
+    "reserveArray": "08abe29c",
+    "reserveObject": "08abe278",
+    "sceneHeap": "08bc7230",
+    "slotCallbackCode": "08bad7c4",
+    "slotCallbackShift": "08bad7c0",
+    "vtable_08ba956c": "08ba956c"
+  },
+  "profiles": {
+    "world_owner.cpp": "gp"
+  },
+  "symbolic_review": [
+    "resetSelected",
+    "constructWorld",
+    "worldArrayCategory"
+  ]
+}

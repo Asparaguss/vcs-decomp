@@ -1,0 +1,26 @@
+{
+  "display-independent": {
+    "hash": "e48a179676eb46ad8bdc1d1129bffb82b09e42ea9946231a75e08a470e33977f",
+    "rejected": 16029
+  },
+  "display-primary": {
+    "hash": "4d8e734aeaf9c4ed1ace58a67515324b8eee0ea281813120061657c2e8c3b0fe",
+    "rejected": 16209
+  },
+  "flow-independent": {
+    "hash": "7aeeccf381d02f74d64285cec5a11fdf23c2fe248057b54b373b6f0bc91e4be8",
+    "rejected": 12026
+  },
+  "flow-primary": {
+    "hash": "ae4b82164b372b2c55e14d56136434924f2c5235d794f23ead212437a1f46f1c",
+    "rejected": 11664
+  },
+  "light-independent": {
+    "hash": "0dbaedfd3ea09587cc8666bc85fc8884e31c9794207c3704daaced2838f71f93",
+    "rejected": 8262
+  },
+  "light-primary": {
+    "hash": "33db9146665a41878597fe0a97fa8b52de42e674454b15d5ff8a417479b7e03f",
+    "rejected": 8271
+  }
+}

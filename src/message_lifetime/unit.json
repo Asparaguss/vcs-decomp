@@ -1,0 +1,43 @@
+{
+  "functions": {
+    "advanceMessages": "08ab8bac",
+    "dismissBig": "08abaa04",
+    "displayMessages": "08ab8e04",
+    "removeBig": "08aba704",
+    "removePrint": "08aba450",
+    "resetMessageQueue": "08abaa8c",
+    "showMarkedMessage": "08abaad8"
+  },
+  "imports": {
+    "D_08bb3b4c": "08bb3b4c",
+    "bigLabelProgress": "08e74630",
+    "bigQueue": "08bf9360",
+    "clearAllQueues": "08ab92e8",
+    "clearMessageHistory": "08ab9680",
+    "client_08c72308": "08c72308",
+    "createService_08b657e8": "08b657e8",
+    "expandControls": "08ab9a5c",
+    "expandMessage": "08ab96bc",
+    "insertNumbers": "08abad24",
+    "printQueue": "08bf9960",
+    "rememberLabel": "08abab74",
+    "renderLabelState": "0889e7c4",
+    "resetLabelClient": "0893abac",
+    "resetLabelDisplay": "089bab28",
+    "service_08bb3438": "08bb3438",
+    "showBigLabel": "089baeb8",
+    "showPrint": "089bb208"
+  },
+  "profiles": {
+    "message_lifetime.cpp": "gp"
+  },
+  "symbolic_review": [
+    "advanceMessages",
+    "displayMessages",
+    "removePrint",
+    "removeBig",
+    "dismissBig",
+    "resetMessageQueue",
+    "showMarkedMessage"
+  ]
+}

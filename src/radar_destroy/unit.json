@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "destroyRadar": "0880cc40"
+  },
+  "imports": {
+    "clearMarkers": "08b65788",
+    "deleteObject_08abe2c0": "08abe2c0",
+    "destroyObject_08af42d0": "08af42d0",
+    "releaseBytes": "08abe398",
+    "service_08bb343c": "08bb343c",
+    "vtable_08ba8f9c": "08ba8f9c",
+    "vtable_08ba900c": "08ba900c",
+    "vtable_08ba901c": "08ba901c"
+  },
+  "profiles": {
+    "destroy.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": []
+}

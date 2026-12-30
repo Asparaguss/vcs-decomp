@@ -1,0 +1,48 @@
+{
+  "functions": {
+    "attachCameraFrame": "0889078c",
+    "callViewList": "08890dc0",
+    "clearCamera": "088908d4",
+    "endProjection": "08890618",
+    "setFarClip": "088907e8",
+    "setFogDistance": "08890970",
+    "setNearClip": "08890798",
+    "setViewWindow": "088906e4",
+    "showCameraBuffer": "08890838"
+  },
+  "imports": {
+    "D_08bab988": "08bab988",
+    "activeViewBuffer": "08baab58",
+    "beginProjection": "08890f48",
+    "cameraFrameSample": "08bb34e8",
+    "clearBuffers": "088dfe80",
+    "frameCounter": "08bb3bb4",
+    "geDisplay": "08bc7370",
+    "markFrame": "08972d80",
+    "previousCameraTime": "08bb34e0",
+    "readSecond": "08890828",
+    "sceKernelGetSystemTimeWide": "08b73514",
+    "sceKernelSysClock2USecWide": "08b7343c",
+    "swapViewBuffer": "08a06fe0",
+    "viewCommands": "08c60680",
+    "viewFrameCount": "08bab9a8",
+    "viewFrameTime": "08bafabc",
+    "viewListDirty": "08bb3e40"
+  },
+  "profiles": {
+    "call.cpp": "gp",
+    "camera.cpp": "gp",
+    "swap.cpp": "gp_alias0"
+  },
+  "symbolic_review": [
+    "endProjection",
+    "attachCameraFrame",
+    "setNearClip",
+    "setFarClip",
+    "setFogDistance",
+    "setViewWindow",
+    "clearCamera",
+    "callViewList",
+    "showCameraBuffer"
+  ]
+}

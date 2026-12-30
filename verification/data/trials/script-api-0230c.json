@@ -1,0 +1,78 @@
+{
+  "credit": 0,
+  "files": {
+    "emitter/emitter.hpp": "eb6fb968597a02e9a5318ab8b770792f8d6210b1cf7870dcff97c5610f1a8a6f",
+    "script_api/api.cpp": "2f281281872a0e29b658e91e6225b259193d73208b0b0dd9edb8b9e44e70dd29",
+    "script_api/api.hpp": "b919ada2f56306a86287ec53b9cc1e32c3845dcb2d46871d4592e1758bbfcfff",
+    "script_api/unit.json": "0f4878babd7ab06f9e5430fb93b7ab6ed5cf86d35814c78a623a9adf0437889f",
+    "script_state/script_state.hpp": "11d06a3fd11ce05f3d008c2fd26ae069195d017feb3235ed5a4be2a261e159c8"
+  },
+  "functions": {
+    "assignScriptIndex": "0880748c",
+    "assignScriptRaw": "08807414",
+    "callScriptProtected": "0880768c",
+    "copyScriptValue": "0880682c",
+    "dumpScript": "08807790",
+    "joinScriptValues": "08807904",
+    "loadScript": "0880771c",
+    "pushScriptEnvironment": "08807344",
+    "pushScriptFormatList": "08806ec0",
+    "pushScriptValue": "08806450",
+    "readScriptIndex": "088071ac",
+    "readScriptPair": "088070dc",
+    "readScriptRaw": "08807148",
+    "replaceScriptValue": "088067c4",
+    "reserveScriptStack": "088064c0",
+    "runScriptCall": "0880766c",
+    "scriptCapture": "08807a44",
+    "scriptSlot": "0880639c",
+    "scriptTypeName": "088068b4",
+    "setScriptThreshold": "08807824"
+  },
+  "imports": {
+    "binaryMark": "08ba9e20",
+    "concatScriptValues": "088c3c94",
+    "emptyScriptText": "08ba9e2c",
+    "executeScriptCall": "088724c4",
+    "findScriptIndex": "08a93f1c",
+    "formatScriptText": "088b9a78",
+    "growScriptStack": "08871cec",
+    "guardScriptCall": "08872958",
+    "insertConstant": "08a940d4",
+    "insertScriptIndex": "08a94190",
+    "internScriptKey": "089d1d64",
+    "lookupConstant": "08a9402c",
+    "noScriptType": "08ba9e10",
+    "openScriptStream": "08a953b0",
+    "parseScriptGuarded": "08872afc",
+    "peekScriptStream": "08a95348",
+    "readScriptValue": "088c3464",
+    "scriptTypeNames": "08b88360",
+    "specialScriptValue": "08806308",
+    "stepScriptCollector": "08a16d40",
+    "unnamedChunk": "08ba9e1c",
+    "writeScriptProto": "08a0c434"
+  },
+  "profiles": {
+    "gp16": [
+      "-O2",
+      "-g",
+      "-G16"
+    ]
+  },
+  "tools": {
+    "binaries": {
+      "demangle.dll": "604a24a0c72e9307fe68fd3b106a168dfb9914758f90c4070b1a6796a4b8de1c",
+      "pspas.exe": "48feaeb31ba159953d2efc8a4422faaca8e41f0e1ae61c10bce65944b9a403cc",
+      "pspcfe.exe": "092bc36c8208a709dc30af13fc3490a33a746a727dc41a6e64e679934fad191a",
+      "pspcor.exe": "36e43e9f098e235a8ed66487e5f1881d230294b3171c73f56b345dc738d64b9f",
+      "pspcq.exe": "761fb5f30a63e7e185a6b4c87c6255e6a89479c1da3d40b005d1c578abf5fef9",
+      "pspdemangle.dll": "730fa29c047fb1036d9ed46efd820df98ef3dcbb0553ffad50c5deb19c97e3e4",
+      "pspipa.exe": "b975c69975fa70514a86a44ced3ee30f7f5586aed0ea615c9d4dd9ceae35e103",
+      "pspsnc.exe": "b02e70f0319f1309171deeac730e6b821a0a91afb536e65ee61e2a85962621c2"
+    },
+    "objdiff": "dd12dfb5e9e94a7f6c949a37e1815963cf2cffe4c87b4999b7ebc8c15b398a1f",
+    "snc": "0d10a4b387e45b62369eea21b6693fc5517335033bf65e65aa7b543a916f4d6d",
+    "zig": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "scriptCellIdle": "08932ee8",
+    "scriptReloadCell": "08932e40"
+  },
+  "imports": {
+    "cellIdle": "08954778",
+    "initSceneManager": "08b65b0c",
+    "reloadCell": "08954704",
+    "sceneManager": "08bb3448"
+  },
+  "profiles": {
+    "scene.cpp": "gp"
+  },
+  "symbolic_review": []
+}

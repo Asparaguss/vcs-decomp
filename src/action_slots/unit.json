@@ -1,0 +1,40 @@
+{
+  "functions": {
+    "attachAction": "08af55ac",
+    "blendAction": "08af565c",
+    "initializeSelection": "08af5564",
+    "initializeSlots": "08af571c",
+    "selectVariant": "08af599c",
+    "setChoice": "08af58c8",
+    "setFourth": "08af5980",
+    "setPair": "08af58f8",
+    "setSecond": "08af5964",
+    "setThird": "08af5948"
+  },
+  "imports": {
+    "actionSlots": "08e82f30",
+    "actionSlotsReady": "08bb1f38",
+    "attachAnimation": "0893e914",
+    "blendAnimation": "0893ea14",
+    "initModelManager": "08b65564",
+    "mapVehicleAction": "08af5adc",
+    "modelManager": "08bb342c",
+    "selectGroup": "08af5a3c",
+    "updateAnimation": "0890f694"
+  },
+  "profiles": {
+    "action_slots.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initializeSelection",
+    "attachAction",
+    "blendAction",
+    "initializeSlots",
+    "setChoice",
+    "setPair",
+    "setThird",
+    "setSecond",
+    "setFourth",
+    "selectVariant"
+  ]
+}

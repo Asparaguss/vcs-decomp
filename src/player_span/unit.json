@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "withinPlayerSpan": "08b13748"
+  },
+  "imports": {
+    "playerSpan": "08bb26d8",
+    "playerState": "08960424"
+  },
+  "profiles": {
+    "span.cpp": "gp"
+  },
+  "symbolic_review": [
+    "withinPlayerSpan"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "hookForName": "08af72ac"
+  },
+  "imports": {
+    "HOOK_BRIGHTNESS": "08bb2008",
+    "HOOK_CRIMINAL_RATING": "08b874a0",
+    "HOOK_HUD_MODE": "08bb2028",
+    "HOOK_MUSIC_VOLUME": "08b87478",
+    "HOOK_NONE": "08bb1fec",
+    "HOOK_PAD_INVERT_LOOK": "08b874b8",
+    "HOOK_PAD_SETUP": "08bb2038",
+    "HOOK_PAD_SWAP_ANALOGUE_AND_DPAD": "08b874d0",
+    "HOOK_PAD_VIEW_ONFOOT": "08b874f0",
+    "HOOK_RADAR_MODE": "08bb2018",
+    "HOOK_RADIO_STATION": "08b87520",
+    "HOOK_SFX_VOLUME": "08bb1ff8",
+    "HOOK_SHOW_SUBTITLES": "08b8748c",
+    "HOOK_USE_CUSTOM_TRACKS": "08b87508",
+    "comparePathPrefix": "08b58100",
+    "stringBytes": "08b58974"
+  },
+  "profiles": {
+    "menu_names.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,35 @@
+{
+  "functions": {
+    "alternatePaint": "08aa312c",
+    "alternateSecondPaint": "08aa31e8",
+    "applyPaint": "08aa1ba4",
+    "cyclePaint": "08aa1cc8",
+    "primaryPaint": "08aa2fb4",
+    "secondaryPaint": "08aa3070",
+    "varyPaint": "08aa1fe0"
+  },
+  "imports": {
+    "__muldi3": "08b60e5c",
+    "createPaletteService": "08b656d8",
+    "currentVehicle": "089602c8",
+    "forceClearPaint": "08bb10d5",
+    "forceDarkPaint": "08bb10d4",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "radarTint": "08a3550c",
+    "randomWord": "08b20934",
+    "service_08bb3430": "08bb3430"
+  },
+  "profiles": {
+    "vehicle_paint.cpp": "gp"
+  },
+  "symbolic_review": [
+    "primaryPaint",
+    "secondaryPaint",
+    "alternatePaint",
+    "alternateSecondPaint",
+    "applyPaint",
+    "cyclePaint",
+    "varyPaint"
+  ]
+}

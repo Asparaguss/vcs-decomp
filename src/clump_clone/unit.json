@@ -1,0 +1,33 @@
+{
+  "functions": {
+    "beginClump": "089d85d8",
+    "cloneActorClump": "089d8908",
+    "copyClumpLevel": "089d887c",
+    "releaseClump": "089d868c"
+  },
+  "imports": {
+    "attachClumpLevel": "089d8830",
+    "clearClumpAnimations": "0886d420",
+    "cloneFrameHierarchy": "08973670",
+    "cloneLevel": "0895b708",
+    "clumpDefaultDraw": "089462e8",
+    "freeObject": "08abe2c0",
+    "initialize_0895b9c8": "0895b9c8",
+    "refreshFrameRoot": "089736bc",
+    "releaseClumpTracks": "08b19850",
+    "releaseFrameHierarchy": "089732f4",
+    "releaseLevel": "0895b97c",
+    "releaseLevelCallback": "089d8664",
+    "reserveObject": "08abe278",
+    "visitModelObjects": "089d86fc"
+  },
+  "profiles": {
+    "clone.cpp": "gp"
+  },
+  "symbolic_review": [
+    "releaseClump",
+    "cloneActorClump",
+    "copyClumpLevel",
+    "beginClump"
+  ]
+}

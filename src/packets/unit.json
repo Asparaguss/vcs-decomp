@@ -1,0 +1,38 @@
+{
+  "functions": {
+    "beginDecode": "08aaf5b8",
+    "decodeFull": "08aaf6b4",
+    "decodeReady": "08aaf6a0",
+    "decodeState": "08aaf5cc",
+    "finishDecode": "08aaf5d8",
+    "freePackets": "08aaf710",
+    "initDecode": "08aaf568",
+    "stopDecode": "08aaf6fc",
+    "waitDecode": "08aaf5f8"
+  },
+  "imports": {
+    "currentThread": "08b7347c",
+    "decodeSleepName": "08b826f8",
+    "decodeStatus": "08bb3a00",
+    "deleteSemaphore": "08b73474",
+    "mainThread": "08bb2ee4",
+    "newSemaphore": "08b7341c",
+    "packetRoom": "08b731bc",
+    "serviceEvents": "08a07260",
+    "waitDecodeSemaphore": "08b734e4"
+  },
+  "profiles": {
+    "packets.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initDecode",
+    "beginDecode",
+    "decodeState",
+    "finishDecode",
+    "waitDecode",
+    "decodeReady",
+    "decodeFull",
+    "stopDecode",
+    "freePackets"
+  ]
+}

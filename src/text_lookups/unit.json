@@ -1,0 +1,28 @@
+{
+  "functions": {
+    "describeLuaStatus": "0897513c",
+    "hookTypeForName": "08af7800",
+    "sourceForName": "08af78e0"
+  },
+  "imports": {
+    "HOOK_TYPE_INT": "08bb2048",
+    "HOOK_TYPE_STRING": "08b87534",
+    "TEXT_SOURCE_BRIEF": "08b87594",
+    "TEXT_SOURCE_NONE": "08b87548",
+    "TEXT_SOURCE_STATS_TITLES": "08b8755c",
+    "TEXT_SOURCE_STATS_VALUES": "08b87578",
+    "assignText": "08b655b8",
+    "comparePathPrefix": "08b58100",
+    "luaAllocationError": "08b7e354",
+    "luaChunkError": "08b7e308",
+    "luaHandlerError": "08b7e374",
+    "luaOpenError": "08b7e3bc",
+    "luaSyntaxError": "08b7e328",
+    "luaUnknownError": "08b7e3e4",
+    "stringBytes": "08b58974"
+  },
+  "profiles": {
+    "lookups.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

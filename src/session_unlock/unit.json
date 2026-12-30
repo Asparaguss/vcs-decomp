@@ -1,0 +1,26 @@
+{
+  "functions": {
+    "sessionVehicleAllowed": "08aeecf8",
+    "vehicleUnlockTier": "08a01484"
+  },
+  "imports": {
+    "cases_sessionVehicleAllowed": "08b84538",
+    "completionPercent": "0899103c",
+    "feature_08baf970": "08baf970",
+    "feature_08baf971": "08baf971",
+    "feature_08baf972": "08baf972",
+    "feature_08baf973": "08baf973",
+    "ferrisModels": "08bb1dc8",
+    "unlockAllVehicles": "08bb2dbc",
+    "unlockStage1": "08bb3dbc",
+    "unlockStage2": "08bb3dc0",
+    "unlockStage3": "08bb3dc4"
+  },
+  "profiles": {
+    "session_unlock.cpp": "gp"
+  },
+  "symbolic_review": [
+    "vehicleUnlockTier",
+    "sessionVehicleAllowed"
+  ]
+}

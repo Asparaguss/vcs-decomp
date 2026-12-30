@@ -1,0 +1,23 @@
+{
+  "functions": {
+    "mapSkinnedMotion": "0886d06c"
+  },
+  "imports": {
+    "allocateMotionList": "08934354",
+    "firstLevelTree": "0889eb08",
+    "firstModelLevel": "0889e8f8",
+    "memset": "08b5814c",
+    "prepareSkinRow": "0886d064",
+    "readWord_08968f88": "08968f88",
+    "readWord_08968f9c": "08968f9c",
+    "resizeClumpTracks": "08b198dc",
+    "skinOffsets": "0889ecd0",
+    "visitMotionFrames": "08b19938"
+  },
+  "profiles": {
+    "rows.cpp": "gp"
+  },
+  "symbolic_review": [
+    "mapSkinnedMotion"
+  ]
+}

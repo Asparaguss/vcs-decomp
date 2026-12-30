@@ -1,0 +1,48 @@
+{
+  "functions": {
+    "scheduleVehicles": "08ad7e94"
+  },
+  "imports": {
+    "D_08bb41b0": "08bb41b0",
+    "activePlayerPosition": "08960154",
+    "ambientVehicleLabel": "08bb1c38",
+    "armyPedLabel": "08bb1c1c",
+    "armyRequired": "08ab3fb8",
+    "barracksLabel": "08bb1c10",
+    "bikeCopLabel": "08bb1bdc",
+    "chooseVehicle": "08b41db8",
+    "collisionArea": "08bb3b44",
+    "collisionZones": "08bb0888",
+    "enforcerLabel": "08bb1be4",
+    "escapeStreamLock": "08bb01b8",
+    "fbiCarLabel": "08bb1bf8",
+    "fbiPedLabel": "08bb1c00",
+    "fbiRequired": "08ab3f70",
+    "imageReady": "08ad4e34",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "playerState": "08960424",
+    "policeBikeLabel": "08bb1bd0",
+    "policeHeliLabel": "08bb1c24",
+    "policeHelis": "08ab4000",
+    "readZone": "08a8eb48",
+    "releasePriority": "08ad5ef8",
+    "requestImage": "08ad4040",
+    "rhinoLabel": "08bb1c08",
+    "swatLabel": "08bb1bf0",
+    "swatRequired": "08ab3f28",
+    "vehicleGroupCounts": "08bb3294",
+    "vehicleScores": "08e82eb0",
+    "vehicleTimer": "08bb1bc8",
+    "viceBlock": "08baef38",
+    "viceIndex": "08bb32c0",
+    "viceLabel": "08bb1c30",
+    "viceRequired": "08ab3f00"
+  },
+  "profiles": {
+    "traffic.cpp": "gp"
+  },
+  "symbolic_review": [
+    "scheduleVehicles"
+  ]
+}

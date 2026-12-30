@@ -1,0 +1,154 @@
+// Inferred accessors for complete US routines. Types describe the observed
+// transfer width. Provisional entry names preserve address identity until
+// callers establish class and field names. These are M1 candidates only.
+typedef unsigned Word;
+typedef unsigned char Byte;
+typedef signed char SignedByte;
+typedef unsigned short Half;
+extern "C" {
+void writeWord_0880effc(Word* record, Word value) { record[1725]=value; }
+void clearWord_0881a06c(Word* record) { record[12]=0; }
+Word readWord_0881dcc4(const Word* record) { return record[4]; }
+void clearWord_0881ff4c(Word* record) { record[1]=0; }
+void writeWord_0882e9bc(Word* record, Word value) { record[14]=value; }
+void writeWord_0882e9d8(Word* record, Word value) { record[9]=value; }
+void writeWord_0882eb78(Word* record, Word value) { record[16]=value; }
+Word readWord_08830b3c(const Word* record) { return record[84]; }
+Word readWord_08830e24(const Word* record) { return record[213]; }
+Word readWord_088a2a24(const Word* record) { return record[213]; }
+Word readWord_08833764(const Word* record) { return record[549]; }
+Word readWord_08833d0c(const Word* record) { return record[340]; }
+Word readWord_08833f4c(const Word* record) { return record[569]; }
+Word readWord_08833f54(const Word* record) { return record[580]; }
+Word readWord_088b693c(const Word* record) { return record[12]; }
+void writeWord_088c59f0(Word* record, Word value) { record[2]=value; }
+void writeWord_08903f08(Word* record, Word value) { record[2]=value; }
+Word readWord_089051a4(const Word* record) { return record[288]; }
+void writeWord_08905380(Word* record, Word value) { record[560]=value; }
+Word readWord_08905388(const Word* record) { return record[560]; }
+Word readWord_08905ee4(const Word* record) { return record[84]; }
+Word readWord_08905f90(const Word* record) { return record[213]; }
+Word readWord_08905f98(const Word* record) { return record[225]; }
+Word readWord_08905fb8(const Word* record) { return record[1]; }
+Word readWord_08905fe4(const Word* record) { return record[569]; }
+Word readWord_0890652c(const Word* record) { return record[519]; }
+Word readWord_08906550(const Word* record) { return record[340]; }
+Word readWord_0890711c(const Word* record) { return record[561]; }
+Word readWord_08907124(const Word* record) { return record[549]; }
+Word readWord_08907484(const Word* record) { return record[548]; }
+Word readWord_08907b54(const Word* record) { return record[88]; }
+void writeWord_08908e78(Word* record, Word value) { record[558]=value; }
+Word readWord_08909054(const Word* record) { return record[559]; }
+Word readWord_08909c20(const Word* record) { return record[530]; }
+void writeWord_0890be50(Word* record, Word value) { record[561]=value; }
+void writeWord_0890be58(Word* record, Word value) { record[563]=value; }
+Word readWord_0890f6b4(const Word* record) { return record[195]; }
+void writeWord_0890ff54(Word* record, Word value) { record[283]=value; }
+Word readWord_0890ff5c(const Word* record) { return record[283]; }
+void clearWord_0890ff64(Word* record) { record[258]=0; }
+Word readWord_089101a4(const Word* record) { return record[282]; }
+Word readWord_08911130(const Word* record) { return record[562]; }
+void writeWord_08911138(Word* record, Word value) { record[562]=value; }
+Word readWord_08911218(const Word* record) { return record[529]; }
+void writeWord_0893e20c(Word* record, Word value) { record[2]=value; }
+Word readWord_089452fc(const Word* record) { return record[43]; }
+void writeWord_08945304(Word* record, Word value) { record[5]=value; }
+Word readWord_0894530c(const Word* record) { return record[5]; }
+Word readWord_08948040(const Word* record) { return record[826]; }
+void clearWord_08953728(Word* record) { record[0]=0; }
+Word readWord_08968f88(const Word* record) { return record[6]; }
+Word readWord_08968f9c(const Word* record) { return record[0]; }
+Word readWord_0896918c(const Word* record) { return record[10]; }
+Word readWord_089694f0(const Word* record) { return record[3]; }
+Word readWord_089694f8(const Word* record) { return record[41]; }
+Word readWord_0896950c(const Word* record) { return record[11]; }
+void clearWord_0896fd6c(Word* record) { record[1]=0; }
+Word readWord_08973864(const Word* record) { return record[5]; }
+void writeWord_08974154(Word* record, Word value) { record[10]=value; }
+Word readWord_0897415c(const Word* record) { return record[10]; }
+void writeWord_08974950(Word* record, Word value) { record[18]=value; }
+Word readWord_08974958(const Word* record) { return record[18]; }
+void writeWord_0898bb34(Word* record, Word value) { record[36]=value; }
+Word readWord_089baa78(const Word* record) { return record[2807]; }
+Word readWord_089babb4(const Word* record) { return record[2]; }
+Word readWord_089babbc(const Word* record) { return record[5]; }
+void writeWord_089bb018(Word* record, Word value) { record[2730]=value; }
+void writeWord_089bb020(Word* record, Word value) { record[2721]=value; }
+void writeWord_089bb200(Word* record, Word value) { record[2807]=value; }
+void writeWord_089bb260(Word* record, Word value) { record[2708]=value; }
+void writeWord_089bb268(Word* record, Word value) { record[2725]=value; }
+void writeWord_089bb278(Word* record, Word value) { record[2]=value; }
+void writeWord_089bb280(Word* record, Word value) { record[2313]=value; }
+void writeWord_089bb288(Word* record, Word value) { record[3]=value; }
+void writeWord_089bb290(Word* record, Word value) { record[5]=value; }
+Word readWord_089c6d78(const Word* record) { return record[3]; }
+void writeWord_089c6d80(Word* record, Word value) { record[3]=value; }
+Word readWord_089c70a8(const Word* record) { return record[8]; }
+void writeWord_089c70b0(Word* record, Word value) { record[8]=value; }
+Word readWord_089c70b8(const Word* record) { return record[7]; }
+void writeWord_089c70c0(Word* record, Word value) { record[7]=value; }
+Word readWord_089c70c8(const Word* record) { return record[9]; }
+Word readWord_089c7164(const Word* record) { return record[5]; }
+void writeWord_089c716c(Word* record, Word value) { record[5]=value; }
+Word readWord_089e69d0(const Word* record) { return record[15]; }
+Word readWord_089e69e0(const Word* record) { return record[13]; }
+void writeWord_089f23ac(Word* record, Word value) { record[1452]=value; }
+Word readWord_08a1adc0(const Word* record) { return record[11]; }
+void writeWord_08a1adc8(Word* record, Word value) { record[11]=value; }
+Word readWord_08a1ae64(const Word* record) { return record[213]; }
+Word readWord_08a1e968(const Word* record) { return record[519]; }
+Word readWord_08a1e970(const Word* record) { return record[288]; }
+Word readWord_08a1e978(const Word* record) { return record[530]; }
+Word readWord_08a586e8(const Word* record) { return record[51]; }
+Word readWord_08a587e4(const Word* record) { return record[225]; }
+Word readWord_08a587ec(const Word* record) { return record[213]; }
+Word readWord_08a65e84(const Word* record) { return record[5]; }
+Word readWord_08a66488(const Word* record) { return record[88]; }
+Word readWord_08a68cbc(const Word* record) { return record[111]; }
+void writeWord_08a68cc4(Word* record, Word value) { record[111]=value; }
+Word readWord_08a68ccc(const Word* record) { return record[112]; }
+Word readWord_08a68cd4(const Word* record) { return record[529]; }
+void writeWord_08a68cdc(Word* record, Word value) { record[529]=value; }
+Word readWord_08ac77a4(const Word* record) { return record[0]; }
+Word readWord_08ac77b4(const Word* record) { return record[1]; }
+Word readWord_08ac7940(const Word* record) { return record[1]; }
+Word readWord_08ac7970(const Word* record) { return record[225]; }
+Word readWord_08ac7978(const Word* record) { return record[213]; }
+void writeWord_08ac7980(Word* record, Word value) { record[170]=value; }
+Word readWord_08ac79a8(const Word* record) { return record[3]; }
+Word readWord_08ac79cc(const Word* record) { return record[519]; }
+Word readWord_08ac7a04(const Word* record) { return record[561]; }
+Word readWord_08ac7a0c(const Word* record) { return record[340]; }
+Word readWord_08ac7a48(const Word* record) { return record[549]; }
+void writeWord_08ac7a50(Word* record, Word value) { record[549]=value; }
+Word readWord_08ac7c50(const Word* record) { return record[288]; }
+Word readWord_08ac7c58(const Word* record) { return record[289]; }
+Word readWord_08ac8054(const Word* record) { return record[548]; }
+Word readWord_08ac80b4(const Word* record) { return record[559]; }
+Word readWord_08ac80bc(const Word* record) { return record[560]; }
+void writeWord_08ac80c4(Word* record, Word value) { record[560]=value; }
+Word readWord_08ac80cc(const Word* record) { return record[530]; }
+Word readWord_08ac80fc(const Word* record) { return record[569]; }
+Word readWord_08ac8104(const Word* record) { return record[0]; }
+Word readWord_08ac810c(const Word* record) { return record[0]; }
+Word readWord_08ac8114(const Word* record) { return record[2]; }
+void writeWord_08adc72c(Word* record, Word value) { record[5]=value; }
+Word readWord_08adc734(const Word* record) { return record[5]; }
+Word readWord_08adc754(const Word* record) { return record[6]; }
+void writeWord_08adc75c(Word* record, Word value) { record[7]=value; }
+Word readWord_08adc764(const Word* record) { return record[7]; }
+void writeWord_08adc76c(Word* record, Word value) { record[8]=value; }
+Word readWord_08adc774(const Word* record) { return record[8]; }
+void writeWord_08adc77c(Word* record, Word value) { record[10]=value; }
+Word readWord_08adc784(const Word* record) { return record[10]; }
+void writeWord_08adc78c(Word* record, Word value) { record[11]=value; }
+Word readWord_08adc794(const Word* record) { return record[11]; }
+Word readWord_08add684(const Word* record) { return record[16]; }
+Word readWord_08add68c(const Word* record) { return record[17]; }
+void writeWord_08add694(Word* record, Word value) { record[16]=value; }
+void writeWord_08add69c(Word* record, Word value) { record[17]=value; }
+void writeWord_08add6a4(Word* record, Word value) { record[20]=value; }
+Word readWord_08add6ac(const Word* record) { return record[20]; }
+Word readWord_08afeb40(const Word* record) { return record[213]; }
+Word readWord_08b1150c(const Word* record) { return record[15]; }
+}

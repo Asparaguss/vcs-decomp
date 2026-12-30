@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "vehicleKind0": "08aecaa8",
+    "vehicleKind1Or2": "08aeca18",
+    "vehicleKind5": "08aecbb4",
+    "vehicleKind6": "08aecc3c",
+    "vehicleKind8": "08aeccc0",
+    "vehicleKind9": "08aecd48"
+  },
+  "imports": {
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78"
+  },
+  "profiles": {
+    "model_kinds.cpp": "gp"
+  },
+  "symbolic_review": []
+}

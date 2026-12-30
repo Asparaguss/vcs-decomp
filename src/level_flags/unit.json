@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "addLevelFlags": "089452d0",
+    "disableLevelFlags": "08aa2420",
+    "enableLevelFlags": "08aa23f8",
+    "removeLevelFlags": "089452e0"
+  },
+  "imports": {},
+  "profiles": {
+    "flags.cpp": "gp",
+    "masks.cpp": "gp"
+  },
+  "symbolic_review": [
+    "enableLevelFlags",
+    "disableLevelFlags",
+    "addLevelFlags",
+    "removeLevelFlags"
+  ]
+}

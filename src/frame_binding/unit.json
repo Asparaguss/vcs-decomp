@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "bindFrameAnimation": "08969500",
+    "bindLevelTree": "08969514",
+    "rotationMatrix": "08968cf0"
+  },
+  "imports": {
+    "quaternionMatrix": "08b1d07c"
+  },
+  "profiles": {
+    "bindings.cpp": "gp"
+  },
+  "symbolic_review": [
+    "rotationMatrix",
+    "bindFrameAnimation",
+    "bindLevelTree"
+  ]
+}

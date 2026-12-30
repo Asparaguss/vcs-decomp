@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "joinText": "08b6804c",
+    "nextBucket": "08b67f44"
+  },
+  "imports": {
+    "allocateImage": "08abe57c",
+    "copyImage": "089645dc",
+    "emptyText": "08bb3420",
+    "mainHeap": "08bc6500"
+  },
+  "profiles": {
+    "keys.cpp": "gp"
+  },
+  "symbolic_review": [
+    "nextBucket",
+    "joinText"
+  ]
+}

@@ -1,0 +1,1872 @@
+{
+  "audit": "398fa903f670791cde3ddc131f375d27accbc1c85032ae7743ae06d8ddf00450",
+  "baseline": 230,
+  "boundaries": {
+    "attachCamera": [
+      "08a1d178",
+      128,
+      "10d4171ea03cfd65ea98d52e2333481919797287925396d662b450b83c5bd54f"
+    ],
+    "chooseSplash": [
+      "089353a0",
+      212,
+      "dd1c7bb27b2549c0b40214becf04146f5d66a305599fc3b2e04f31b8abb53a9e"
+    ],
+    "clearByte_08990b60": [
+      "08990b60",
+      8,
+      "a61548d83f14d48e7165f83d473d8d1a1ca48a0661bf4944d55877dca450a34f"
+    ],
+    "clearDisplays": [
+      "08953898",
+      60,
+      "33f5b111ef35587f72c9b59810a8337e59a30cf5a5d90dfdfe559172bed91fe3"
+    ],
+    "clearEmpireHud": [
+      "0886db9c",
+      660,
+      "d804da17a6a23ba227ce1d620060b4c96fce40e588c95b23853b897b645f329b"
+    ],
+    "clearHalf_08932c94": [
+      "08932c94",
+      8,
+      "801a25d48a986b68dc405234763e99af2685156f9cc466f5867662ab1db89cd1"
+    ],
+    "clearHalf_08990b50": [
+      "08990b50",
+      8,
+      "8d74401126b8b2ae0f82d33c972da66b18bf99ebee6f3cc339709125a4af992b"
+    ],
+    "clearHalf_08a35524": [
+      "08a35524",
+      8,
+      "f7b77dd80404169dc01dc2e16f00313f1c6da3149af47a987ee7ef368b485472"
+    ],
+    "clearLoadingProgress": [
+      "08935484",
+      12,
+      "02cdcd5fe764fa3749b546a9ab38b7bbe1fda35d795728da8607d38706c85428"
+    ],
+    "clearPositionTables": [
+      "08a94214",
+      244,
+      "5932c818c00392feaffa22ee3f5b58eed47bc89952050c2ed20f5e9c0c2e36c4"
+    ],
+    "clearRecords_0882766c": [
+      "0882766c",
+      196,
+      "976d91569e3dcca90f3f8c9889acfcdc430c67d00e9abc50252c7a1cb359e6ea"
+    ],
+    "clearRecords_0893f9b8": [
+      "0893f9b8",
+      40,
+      "1813b5bd82fef20afb209d798f2d73c2df3860d4305cd5752f70618c612977f1"
+    ],
+    "clearRecords_0897fe60": [
+      "0897fe60",
+      108,
+      "1eb17e4ad828a67448b4d04451602b3144518bc9ceb365b27f0d526d43114184"
+    ],
+    "clearRecords_089cf18c": [
+      "089cf18c",
+      76,
+      "1e8c4f412a4343bc56cd4f0c889ad8479ff64aa32024960c8e5de0789aca2db2"
+    ],
+    "clearRecords_089edee8": [
+      "089edee8",
+      140,
+      "b4fab5a23bb1b04050e7a5c2631c8eb468f006f9376390cee5320e7be32c1eff"
+    ],
+    "clearRecords_08ab4b00": [
+      "08ab4b00",
+      92,
+      "8b659874e778b0af3202a6101cc9f559f8f1bebf32033c66a529e13cdfe166ba"
+    ],
+    "clearSceneInput": [
+      "0898ba34",
+      240,
+      "485a11865a8b45be41c5b8e12b512940ef893deb2a7b81095d36d357267051dc"
+    ],
+    "clearStatistics": [
+      "08991788",
+      980,
+      "13ac045fc007e32f98b3cba9e19db5e86b3af74fd0f51ee872892fb404491bc8"
+    ],
+    "clearTimerSlots": [
+      "088f27e4",
+      136,
+      "1db2f14b87467ea979da6922d218beefca66f56519889cb4eeb725d14ffe1624"
+    ],
+    "collectPlacedObjects": [
+      "089f4f70",
+      232,
+      "2a84c5fe633771c647fca13502c0d211f1aeebfcfa59b79b6a17a2fd71a9cda4"
+    ],
+    "controllerForPlayer": [
+      "0898b428",
+      32,
+      "775a3b91871db53ac4885c91cfa1b7c1ec8e6e65129410510d6af8ec3e5ee015"
+    ],
+    "copyTextureName": [
+      "08b5831c",
+      68,
+      "648ad0f30ecf1d85339b7266fd53605353248dfe2b8adc73aeb5f228fcc711cb"
+    ],
+    "createFakePlanes": [
+      "089fd8a0",
+      336,
+      "14449f349edf69a489e441de7216bb860b9e1470b395f353ffbbfa5c46546f0b"
+    ],
+    "createObjectPools": [
+      "08990190",
+      256,
+      "d10332834593b0f3b393552b553b2152bb242eac8783aa4afd9a4a2eeb46ce5b"
+    ],
+    "createRadarService": [
+      "08b65844",
+      92,
+      "8899a493cb9825f838a54c24eae8be4968f70b5555a853ad697e247f2ec46fd7"
+    ],
+    "createService_08b657e8": [
+      "08b657e8",
+      92,
+      "30bcc472505332b253f4a088c5c06591c020e609abde12a9255e15c0342539ec"
+    ],
+    "createService_08b65b0c": [
+      "08b65b0c",
+      92,
+      "29533b9ba088b317912060082caeca4b77e08132e16c666f2b4486817429a42b"
+    ],
+    "createService_08b671d4": [
+      "08b671d4",
+      92,
+      "2b0deffe4efd16effd3fa01d3c9128973bc281a9735f5e395dacebab5a2d13c1"
+    ],
+    "drainStreaming": [
+      "08ad3610",
+      36,
+      "c7403eb533a5f03fd6d920a5665ea72a76430e5476a42b973955c5c3c6c691dd"
+    ],
+    "empty_08ab043c": [
+      "08ab043c",
+      8,
+      "6d64edf91449c1b17746c1ef18afa2eb25c70bdf1322ab3df5a2630993b7e2f1"
+    ],
+    "empty_08ad3598": [
+      "08ad3598",
+      8,
+      "6d64edf91449c1b17746c1ef18afa2eb25c70bdf1322ab3df5a2630993b7e2f1"
+    ],
+    "empty_08ad35a0": [
+      "08ad35a0",
+      8,
+      "6d64edf91449c1b17746c1ef18afa2eb25c70bdf1322ab3df5a2630993b7e2f1"
+    ],
+    "enterArea": [
+      "08ad3558",
+      32,
+      "c2688926dd7105f1b974748745d0f47cab63f565a18162b1a88385b4b4d16b24"
+    ],
+    "fillPoints_088b9d3c": [
+      "088b9d3c",
+      164,
+      "14c82cc0768f899c0e626ccf88cbd60b565e03a411ea6850f3306ec17bd0d3c5"
+    ],
+    "fillZoneModels": [
+      "08a87458",
+      272,
+      "679f44433d0006a4d0a3a3b57676a6f9a4f06fc755d95ccd42413905bf8c2515"
+    ],
+    "findTrafficLights": [
+      "08b22eb0",
+      176,
+      "70644ce5d13bde593d7426a284011f87077697e718361ca06aa9e3528ec33326"
+    ],
+    "forward_0886a6b4": [
+      "0886a6b4",
+      28,
+      "5ca4e93cfc81e90cb144caec1bc036d786aaa96fc1aa1235d05dd475702e0ca9"
+    ],
+    "forward_0897f7fc": [
+      "0897f7fc",
+      28,
+      "74048a936609a99fe476aa61167d04782c8334866ca4327a3b8bc06f502ca086"
+    ],
+    "initGameCamera": [
+      "08a22268",
+      828,
+      "4060ccbf1054e09f2aa807a23b10a4c13f297fb13daaa279d4ebdc4e3f7d4db7"
+    ],
+    "initMessages": [
+      "08ab8970",
+      196,
+      "285ecaa2d718763286b92e5c25b7c10562b7bb101423d80f96b047d5bfc37668"
+    ],
+    "initReferences": [
+      "08a92d14",
+      72,
+      "2315f5789e63e64bef101de57076f0f00ea84254aec33f6a28525555a8c6f89b"
+    ],
+    "initSkidmarks": [
+      "08b20004",
+      224,
+      "6a193371508a75147e00d543d831549cebc9933f4f14b3dd4e9a9e081bd5232a"
+    ],
+    "leaf_089606d0": [
+      "089606d0",
+      272,
+      "cdcb85de59006525d09ceea4f27ded1243d6ba12fc35cfebd63ed01bf1eb35bc"
+    ],
+    "loadCloudTextures": [
+      "0888ccd4",
+      152,
+      "7ec0e4b613c816b962fd59d170df9f9f2d11427d960efeb3c6cfbeb642683db3"
+    ],
+    "loadCoronaTextures": [
+      "0898124c",
+      216,
+      "a38f509a835941d4923bb59c3ef4850b1a9e53f95da67612c9166d74a47eabb9"
+    ],
+    "loadLeafTextures": [
+      "08a906d0",
+      368,
+      "d2e1b9109e5ec8a364e167e682aa3295a53a08a2d3c6d0e5958746407f1cb58e"
+    ],
+    "loadMarkerTextures": [
+      "08a17928",
+      220,
+      "671166e886be137240df13acc506c6b45879d4a2f9aebae3b2887272be542dac"
+    ],
+    "loadParticleSprites": [
+      "088ff808",
+      3124,
+      "74f2a03231202cdf09bd05d5483ff12709d4f88506c880c76403d133de95ad4c"
+    ],
+    "loadRadarIcons": [
+      "088101b8",
+      716,
+      "e157f52209853ca5dd81912fb3021e4d6726ad14a096dfbeba118ddd4ede7c4a"
+    ],
+    "loadShadowTextures": [
+      "08a96074",
+      376,
+      "d67e27055d6e0cab8c0f9123eb05862a9121bc8665c94f52ab1af8521181f7d1"
+    ],
+    "prepareScripts": [
+      "088690ac",
+      1856,
+      "a81887ab65c6f208cb7c45b5b29d88781d9b853e45edf77b45a797932821a014"
+    ],
+    "processCamera": [
+      "08a225a4",
+      8136,
+      "bfba56b8abe78403c2a9cd450279df017850ed8b6525846e7618581bb7672de5"
+    ],
+    "processScripts": [
+      "088697ec",
+      1152,
+      "3f8365a210d99730e1f2ba61b8177232c70fc8bedd76f7c39235da92fac25265"
+    ],
+    "registerModels_0895ca94": [
+      "0895ca94",
+      476,
+      "8bc097a542c924afadeabd18c0d28c55764257d529a95d9bdb82dd87f44db880"
+    ],
+    "registerModels_0896fd74": [
+      "0896fd74",
+      420,
+      "3146d1c5ed9687a6d8f76dc64516bbcc8582d14ef59fb7b2156269e15bc92a1e"
+    ],
+    "releaseArrays_0895d300": [
+      "0895d300",
+      80,
+      "1da73bf51e541fe7df781987a9a13abf2ed912042ccd84b8791d92eb07c429d6"
+    ],
+    "requestInitialPedestrians": [
+      "08ad312c",
+      80,
+      "6884d2bfc079893235bb25c173fce14cf2bfef1546c9260b63fc19c47eda2726"
+    ],
+    "requestInitialWeapons": [
+      "08ad317c",
+      80,
+      "aa7586142b848378e746139bb5a22a702176c895a48bed9f89babb68e59a73de"
+    ],
+    "resetCameraCollision": [
+      "089737f8",
+      36,
+      "2daeb062cf3872daf388f067a4d4783a950bab752a9ba26704df45446b600678"
+    ],
+    "resetCount_08b3e27c": [
+      "08b3e27c",
+      12,
+      "7ddf65e83c65ab96f248e35421766c9d1ba888393972d454fc9d24a03883ac87"
+    ],
+    "resetCounters_089c7248": [
+      "089c7248",
+      112,
+      "ab9a9a32432b30355dd84c39ccaa654a593e053a817b36de5ca56d8cc3589c8b"
+    ],
+    "resetGameClock": [
+      "08941918",
+      48,
+      "e92aa41e860b0e879d1c8ab62fcbd692009e8646dda7d4cd95ee9a7b1aa33629"
+    ],
+    "resetGameTimer": [
+      "08a11120",
+      224,
+      "13e60fc0cc403d1b3c3dcac246d26e40738df918b75a28caa6d42a48b7d2aa94"
+    ],
+    "resetGenerators": [
+      "08aed434",
+      20,
+      "2397ec4a9ff3cf2200bc7bf00734696a708a45e14df2442730174114f80fe216"
+    ],
+    "resetHudAfterLoad": [
+      "089bacf0",
+      416,
+      "a0799adf9ceadc92742516501e78cecd991db6dfc23e53d445f0e442df646cac"
+    ],
+    "resetMessageQueue": [
+      "08abaa8c",
+      76,
+      "fc9ff39449a5c619a85fc52c956702c1ffd831d16f2b0c9c529ee6860d21cf07"
+    ],
+    "resetPartConditions": [
+      "08afb424",
+      188,
+      "cc70877cfcba19f73332d2842b9975b46b0f22c047fd2627482828403fad0824"
+    ],
+    "resetParticleRecords": [
+      "088ff0a0",
+      220,
+      "59d452ab1152a10e66bfb98409b92cee0852ee8855f6ad71e139fea6e346a2f0"
+    ],
+    "resetRadar": [
+      "0880cf70",
+      356,
+      "4af564a79037c106691b1b98f07fb751ef1825ece73a5351b8beb179bf0c495d"
+    ],
+    "resetRecords_08a8606c": [
+      "08a8606c",
+      96,
+      "35403bdeac7476b00ff4f23db36686f33fd25a0aa4bd8003c4b9718b00980ece"
+    ],
+    "resetSceneObjects": [
+      "08953f1c",
+      120,
+      "9db95d0649dab75f067055a4991c3672e2f61b473fecd84aa18a1c9f73f53320"
+    ],
+    "resetState_088919fc": [
+      "088919fc",
+      48,
+      "c300ef5a635ceca3f315a935a4eec1291541bc470aff1d69b956aa1b4f882164"
+    ],
+    "resetState_088abc44": [
+      "088abc44",
+      332,
+      "ecc5cdef45035526dcd7c8d6fd8193bd8a32d2aa6e12c0afdbe468c3ff4663ef"
+    ],
+    "resetState_0896ce30": [
+      "0896ce30",
+      204,
+      "612478bf5277aa5a7a67604f309dd52df38ec34b6679c26c33f57591a3f45159"
+    ],
+    "resetTables_08a40afc": [
+      "08a40afc",
+      60,
+      "bc9fd1709cf0764939924781a51868b4d42b2a82285fec752b56b0e05fa611b3"
+    ],
+    "resetTrafficCounts": [
+      "08b41148",
+      116,
+      "dea10e925bd6c222ae816d55607d7986a62c35517ca0bc8a9f222a9917ebba63"
+    ],
+    "resetTrafficState": [
+      "08b41098",
+      176,
+      "71d3965c15a092ce86856a7f649f3986696c7b913353f1e7c083fee6c8fabc95"
+    ],
+    "resetTransition": [
+      "08966dc8",
+      24,
+      "3adb0aba4c06fc6c69264bd571a75ce56f22588f3daacbe0d7a84e08adcea28c"
+    ],
+    "resetVehicles": [
+      "08ad31cc",
+      28,
+      "14371be7085c95139bac5eb5b99d8e4390c6cb4139329fb025a5154d55a46d50"
+    ],
+    "setTransitionMode": [
+      "08a063cc",
+      36,
+      "52680b3f76243b6d29b66ec1595e71acad390b9c3a02c6b2ff26e389d4077935"
+    ],
+    "showLoadingStep": [
+      "0893570c",
+      920,
+      "7676fcf6baa3f9c8112eb8e93a933834f84685e4c4adc39538b26b14157cebfe"
+    ],
+    "startMainScript": [
+      "088634dc",
+      28,
+      "f57f89b358efe7ccb580eb89ab506c693f179ece8918af80de196bd1eb259251"
+    ],
+    "startPoolSelection": [
+      "08a79bac",
+      44,
+      "21b1982f2799dec25ccc9ce1ebf4013edbd42c07ccd322a0d595ccf314bff65e"
+    ]
+  },
+  "caller_hash": "sha256 of each direct caller body",
+  "constants": {
+    "cameraSceneText": [
+      "08b83748",
+      47,
+      "185e3c71a027a4f89652f5c6f8b0bedeff9d6ec9c7f6983adddc5a27716ab7e3"
+    ],
+    "loadSceneText": [
+      "08bb19c8",
+      11,
+      "9de7c7d7107e5ade51b6040187218599fccd366814dc5ddcaf3de7a51f740f01"
+    ],
+    "loadScriptsText": [
+      "08bb19a8",
+      13,
+      "5b45c775f1c1819e76a77f3cb812aa061bd4c146985ff98732dc519acbfb70b3"
+    ],
+    "loadingTitleText": [
+      "08b836a0",
+      17,
+      "6b0bffa2d9bfdddd097b25ea6c0a4ff378da1e154baa8592e69d457ae83c3706"
+    ],
+    "positionObjectsText": [
+      "08b836e4",
+      25,
+      "dd362a85969fe1095d619da028ae9e42e2103c9d719efd8bf4f2137be59c8097"
+    ],
+    "processCameraText": [
+      "08b83734",
+      18,
+      "9771612cb6a1734e1e59bfde44d2ca4a6c602a26cb95c3d70cc037f0593b8a46"
+    ],
+    "processScriptsText": [
+      "08b8371c",
+      21,
+      "1e2d19cf2704f3c073c0f991afa442815f50c596536d72d0605f6e8ca019c6cf"
+    ],
+    "setupStreamingText": [
+      "08bb1998",
+      16,
+      "6e454f8bbfb8a2f91ab4d41233c0bf0c13fe63ab25534afab8c548e3ae3303bd"
+    ],
+    "setupTrafficLightsText": [
+      "08b836cc",
+      21,
+      "f3cde4e33540cd618d1998d0cf118730502c528ffb3aac74b0d7d2fba1c9cbdf"
+    ],
+    "setupVariablesText": [
+      "08b836b4",
+      21,
+      "cb6bf71500994a9449b75e04d394027ae1dde7b541d19ea2dec389e01f9bfd9c"
+    ],
+    "startScriptText": [
+      "08bb19b8",
+      13,
+      "bf8621d51d57934df19d73e62b420af0dba19f7f2220244ee89096e881498977"
+    ],
+    "vehiclePathsText": [
+      "08b83700",
+      25,
+      "3929b77b1b8e1a02d9f38c79e1e5d9622c1b4e5a1803bdb1f83c22b0cfcf5b8f"
+    ]
+  },
+  "controls": {
+    "src/radar/sprite.hpp": "addafc6871608060761cd163edaaeb3880654547b83adbe382ff069ab1056ecb"
+  },
+  "credit": 0,
+  "data": [
+    "D_08bb194c",
+    "D_08bb3bdc",
+    "D_08bb3c10",
+    "D_08bb3e44",
+    "cameraSceneText",
+    "captionCamera",
+    "collisionArea",
+    "currentPlayerIndex",
+    "escapeStreamLock",
+    "loadSaveOnStart",
+    "loadSceneText",
+    "loadScriptsText",
+    "loadingTitleText",
+    "playerTable",
+    "positionObjectsText",
+    "processCameraText",
+    "processScriptsText",
+    "sceneManager",
+    "service_08bb3438",
+    "service_08bb343c",
+    "service_08bb3460",
+    "service_08bb3bb8",
+    "setupStreamingText",
+    "setupTrafficLightsText",
+    "setupVariablesText",
+    "spriteCamera",
+    "startDataPath",
+    "startScriptText",
+    "storage_08c65bb0",
+    "vehiclePathsText"
+  ],
+  "dependencies": {},
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "Any path pointer, save flag word, script lock and set of services that exist or are created on demand. Every called subsystem is modeled, so only the order, arguments and own state of the two functions are covered.",
+  "effects": "The complete ordered call sequence with arguments, the words and bytes that both functions store, services created on demand, reloads after calls, results and preserved registers.",
+  "excluded": {},
+  "functions": {
+    "restartGame": "08ac3418",
+    "startGame": "08ac3e5c"
+  },
+  "generator": {
+    "mkproof.py": "8019b28ad382a7e59e86a3547102ade7970308bb6cc4c09a190c7569a83a186a",
+    "spec": "0f08bc9915ac4af9e8a92723f4bb3f712b75eab212e02a5012db5637d73ea323"
+  },
+  "helper_data": {
+    "D_08badb10": "08badb10"
+  },
+  "helper_relocs": {
+    "writeFloat_08975d44": [
+      [
+        4,
+        7,
+        "D_08badb10"
+      ]
+    ]
+  },
+  "helpers": {
+    "writeFloat_08975d44": [
+      "08975d44",
+      8,
+      "0a57967c43ffa76a7cca3dbc8fdad44b92c7a1c9c5bf04072d04212aadadd87c"
+    ]
+  },
+  "imports": {
+    "D_08bb194c": "08bb194c",
+    "D_08bb3bdc": "08bb3bdc",
+    "D_08bb3c10": "08bb3c10",
+    "D_08bb3e44": "08bb3e44",
+    "attachCamera": "08a1d178",
+    "cameraSceneText": "08b83748",
+    "captionCamera": "08bc7e30",
+    "chooseSplash": "089353a0",
+    "clearByte_08990b60": "08990b60",
+    "clearDisplays": "08953898",
+    "clearEmpireHud": "0886db9c",
+    "clearHalf_08932c94": "08932c94",
+    "clearHalf_08990b50": "08990b50",
+    "clearHalf_08a35524": "08a35524",
+    "clearLoadingProgress": "08935484",
+    "clearPositionTables": "08a94214",
+    "clearRecords_0882766c": "0882766c",
+    "clearRecords_0893f9b8": "0893f9b8",
+    "clearRecords_0897fe60": "0897fe60",
+    "clearRecords_089cf18c": "089cf18c",
+    "clearRecords_089edee8": "089edee8",
+    "clearRecords_08ab4b00": "08ab4b00",
+    "clearSceneInput": "0898ba34",
+    "clearStatistics": "08991788",
+    "clearTimerSlots": "088f27e4",
+    "collectPlacedObjects": "089f4f70",
+    "collisionArea": "08bb3b44",
+    "controllerForPlayer": "0898b428",
+    "copyTextureName": "08b5831c",
+    "createFakePlanes": "089fd8a0",
+    "createObjectPools": "08990190",
+    "createRadarService": "08b65844",
+    "createService_08b657e8": "08b657e8",
+    "createService_08b65b0c": "08b65b0c",
+    "createService_08b671d4": "08b671d4",
+    "currentPlayerIndex": "08bb3bd8",
+    "drainStreaming": "08ad3610",
+    "empty_08ab043c": "08ab043c",
+    "empty_08ad3598": "08ad3598",
+    "empty_08ad35a0": "08ad35a0",
+    "enterArea": "08ad3558",
+    "escapeStreamLock": "08bb01b8",
+    "fillPoints_088b9d3c": "088b9d3c",
+    "fillZoneModels": "08a87458",
+    "findTrafficLights": "08b22eb0",
+    "forward_0886a6b4": "0886a6b4",
+    "forward_0897f7fc": "0897f7fc",
+    "initGameCamera": "08a22268",
+    "initMessages": "08ab8970",
+    "initReferences": "08a92d14",
+    "initSkidmarks": "08b20004",
+    "leaf_089606d0": "089606d0",
+    "loadCloudTextures": "0888ccd4",
+    "loadCoronaTextures": "0898124c",
+    "loadLeafTextures": "08a906d0",
+    "loadMarkerTextures": "08a17928",
+    "loadParticleSprites": "088ff808",
+    "loadRadarIcons": "088101b8",
+    "loadSaveOnStart": "08bb2dd3",
+    "loadSceneText": "08bb19c8",
+    "loadScriptsText": "08bb19a8",
+    "loadShadowTextures": "08a96074",
+    "loadingTitleText": "08b836a0",
+    "playerTable": "08bde4b0",
+    "positionObjectsText": "08b836e4",
+    "prepareScripts": "088690ac",
+    "processCamera": "08a225a4",
+    "processCameraText": "08b83734",
+    "processScripts": "088697ec",
+    "processScriptsText": "08b8371c",
+    "registerModels_0895ca94": "0895ca94",
+    "registerModels_0896fd74": "0896fd74",
+    "releaseArrays_0895d300": "0895d300",
+    "requestInitialPedestrians": "08ad312c",
+    "requestInitialWeapons": "08ad317c",
+    "resetCameraCollision": "089737f8",
+    "resetCount_08b3e27c": "08b3e27c",
+    "resetCounters_089c7248": "089c7248",
+    "resetGameClock": "08941918",
+    "resetGameTimer": "08a11120",
+    "resetGenerators": "08aed434",
+    "resetHudAfterLoad": "089bacf0",
+    "resetMessageQueue": "08abaa8c",
+    "resetPartConditions": "08afb424",
+    "resetParticleRecords": "088ff0a0",
+    "resetRadar": "0880cf70",
+    "resetRecords_08a8606c": "08a8606c",
+    "resetSceneObjects": "08953f1c",
+    "resetState_088919fc": "088919fc",
+    "resetState_088abc44": "088abc44",
+    "resetState_0896ce30": "0896ce30",
+    "resetTables_08a40afc": "08a40afc",
+    "resetTrafficCounts": "08b41148",
+    "resetTrafficState": "08b41098",
+    "resetTransition": "08966dc8",
+    "resetVehicles": "08ad31cc",
+    "sceneManager": "08bb3448",
+    "service_08bb3438": "08bb3438",
+    "service_08bb343c": "08bb343c",
+    "service_08bb3460": "08bb3460",
+    "service_08bb3bb8": "08bb3bb8",
+    "setTransitionMode": "08a063cc",
+    "setupStreamingText": "08bb1998",
+    "setupTrafficLightsText": "08b836cc",
+    "setupVariablesText": "08b836b4",
+    "showLoadingStep": "0893570c",
+    "spriteCamera": "08bb4020",
+    "startDataPath": "08e80910",
+    "startMainScript": "088634dc",
+    "startPoolSelection": "08a79bac",
+    "startScriptText": "08bb19b8",
+    "storage_08c65bb0": "08c65bb0",
+    "vehiclePathsText": "08b83700",
+    "writeFloat_08975d44": "08975d44"
+  },
+  "inputs": "38147610bd357b20d31223ff7a0081a005c4f9cf8963ef6d639e171f54754b1a",
+  "local_helpers": {
+    "__0F5Qclean_game_startDhudv": {
+      "bytes": 44,
+      "offset": 88,
+      "relocs": [
+        [
+          4,
+          7,
+          "service_08bb3438"
+        ],
+        [
+          20,
+          4,
+          "createService_08b657e8"
+        ],
+        [
+          28,
+          7,
+          "service_08bb3438"
+        ]
+      ],
+      "sha256": "a1b977e8016a7c61fbd8b4289b0e610c0bd3ed714276006db727c89ff983f446"
+    },
+    "__0F5Qclean_game_startFradarv": {
+      "bytes": 44,
+      "offset": 44,
+      "relocs": [
+        [
+          4,
+          7,
+          "service_08bb343c"
+        ],
+        [
+          20,
+          4,
+          "createRadarService"
+        ],
+        [
+          28,
+          7,
+          "service_08bb343c"
+        ]
+      ],
+      "sha256": "a1b977e8016a7c61fbd8b4289b0e610c0bd3ed714276006db727c89ff983f446"
+    },
+    "__0F5Qclean_game_startGscenesv": {
+      "bytes": 44,
+      "offset": 0,
+      "relocs": [
+        [
+          4,
+          7,
+          "sceneManager"
+        ],
+        [
+          20,
+          4,
+          "createService_08b65b0c"
+        ],
+        [
+          28,
+          7,
+          "sceneManager"
+        ]
+      ],
+      "sha256": "a1b977e8016a7c61fbd8b4289b0e610c0bd3ed714276006db727c89ff983f446"
+    },
+    "__0F5Qclean_game_startJempireHudv": {
+      "bytes": 44,
+      "offset": 132,
+      "relocs": [
+        [
+          4,
+          7,
+          "service_08bb3460"
+        ],
+        [
+          20,
+          4,
+          "createService_08b671d4"
+        ],
+        [
+          28,
+          7,
+          "service_08bb3460"
+        ]
+      ],
+      "sha256": "a1b977e8016a7c61fbd8b4289b0e610c0bd3ed714276006db727c89ff983f446"
+    }
+  },
+  "object_sha": "5fdf3e7b91b935a51b8edc508c6ba0ab103778917f195dda1a9f9d963ede9b29",
+  "peers": [],
+  "profiles": {
+    "start.cpp": "gp16"
+  },
+  "relocs": {
+    "restartGame": [
+      [
+        28,
+        4,
+        "resetGameClock"
+      ],
+      [
+        36,
+        4,
+        "resetTransition"
+      ],
+      [
+        44,
+        5,
+        "captionCamera"
+      ],
+      [
+        48,
+        6,
+        "captionCamera"
+      ],
+      [
+        52,
+        4,
+        "initGameCamera"
+      ],
+      [
+        60,
+        7,
+        "spriteCamera"
+      ],
+      [
+        64,
+        4,
+        "attachCamera"
+      ],
+      [
+        72,
+        4,
+        "clearHalf_08932c94"
+      ],
+      [
+        80,
+        4,
+        "resetPartConditions"
+      ],
+      [
+        88,
+        4,
+        "clearDisplays"
+      ],
+      [
+        96,
+        4,
+        "initMessages"
+      ],
+      [
+        104,
+        7,
+        "service_08bb3460"
+      ],
+      [
+        116,
+        4,
+        "createService_08b671d4"
+      ],
+      [
+        124,
+        4,
+        "clearEmpireHud"
+      ],
+      [
+        128,
+        7,
+        "service_08bb3460"
+      ],
+      [
+        132,
+        4,
+        "clearPositionTables"
+      ],
+      [
+        140,
+        7,
+        "D_08bb3e44"
+      ],
+      [
+        144,
+        7,
+        "service_08bb3438"
+      ],
+      [
+        156,
+        4,
+        "createService_08b657e8"
+      ],
+      [
+        164,
+        4,
+        "resetHudAfterLoad"
+      ],
+      [
+        168,
+        7,
+        "service_08bb3438"
+      ],
+      [
+        172,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        184,
+        4,
+        "createRadarService"
+      ],
+      [
+        192,
+        4,
+        "resetRadar"
+      ],
+      [
+        196,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        200,
+        4,
+        "resetTrafficCounts"
+      ],
+      [
+        212,
+        4,
+        "writeFloat_08975d44"
+      ],
+      [
+        228,
+        7,
+        "sceneManager"
+      ],
+      [
+        236,
+        7,
+        "D_08bb3bdc"
+      ],
+      [
+        240,
+        4,
+        "createService_08b65b0c"
+      ],
+      [
+        248,
+        4,
+        "resetSceneObjects"
+      ],
+      [
+        252,
+        7,
+        "sceneManager"
+      ],
+      [
+        256,
+        4,
+        "empty_08ad3598"
+      ],
+      [
+        264,
+        4,
+        "empty_08ad35a0"
+      ],
+      [
+        272,
+        4,
+        "empty_08ad35a0"
+      ],
+      [
+        280,
+        4,
+        "drainStreaming"
+      ],
+      [
+        288,
+        4,
+        "clearRecords_0897fe60"
+      ],
+      [
+        292,
+        7,
+        "D_08bb194c"
+      ],
+      [
+        296,
+        4,
+        "resetTables_08a40afc"
+      ],
+      [
+        304,
+        4,
+        "resetCounters_089c7248"
+      ],
+      [
+        312,
+        5,
+        "playerTable"
+      ],
+      [
+        320,
+        6,
+        "playerTable"
+      ],
+      [
+        344,
+        4,
+        "leaf_089606d0"
+      ],
+      [
+        376,
+        4,
+        "clearRecords_089cf18c"
+      ],
+      [
+        380,
+        7,
+        "currentPlayerIndex"
+      ],
+      [
+        384,
+        4,
+        "clearRecords_0882766c"
+      ],
+      [
+        392,
+        7,
+        "escapeStreamLock"
+      ],
+      [
+        404,
+        4,
+        "clearStatistics"
+      ],
+      [
+        416,
+        4,
+        "collectPlacedObjects"
+      ],
+      [
+        412,
+        5,
+        "storage_08c65bb0"
+      ],
+      [
+        420,
+        6,
+        "storage_08c65bb0"
+      ],
+      [
+        424,
+        7,
+        "escapeStreamLock"
+      ],
+      [
+        436,
+        4,
+        "prepareScripts"
+      ],
+      [
+        448,
+        4,
+        "fillZoneModels"
+      ],
+      [
+        456,
+        4,
+        "resetGameTimer"
+      ],
+      [
+        464,
+        4,
+        "resetGenerators"
+      ],
+      [
+        472,
+        4,
+        "clearRecords_089edee8"
+      ],
+      [
+        480,
+        4,
+        "registerModels_0895ca94"
+      ],
+      [
+        488,
+        4,
+        "clearHalf_08a35524"
+      ],
+      [
+        496,
+        4,
+        "clearTimerSlots"
+      ],
+      [
+        512,
+        4,
+        "resetState_0896ce30"
+      ],
+      [
+        520,
+        4,
+        "resetState_088abc44"
+      ],
+      [
+        528,
+        4,
+        "clearRecords_0893f9b8"
+      ],
+      [
+        536,
+        4,
+        "resetRecords_08a8606c"
+      ],
+      [
+        544,
+        4,
+        "releaseArrays_0895d300"
+      ],
+      [
+        552,
+        4,
+        "resetParticleRecords"
+      ],
+      [
+        560,
+        4,
+        "registerModels_0896fd74"
+      ],
+      [
+        568,
+        4,
+        "createFakePlanes"
+      ],
+      [
+        576,
+        4,
+        "empty_08ab043c"
+      ],
+      [
+        584,
+        4,
+        "controllerForPlayer"
+      ],
+      [
+        596,
+        4,
+        "clearSceneInput"
+      ],
+      [
+        604,
+        4,
+        "controllerForPlayer"
+      ],
+      [
+        616,
+        4,
+        "clearSceneInput"
+      ]
+    ],
+    "startGame": [
+      [
+        36,
+        4,
+        "clearLoadingProgress"
+      ],
+      [
+        52,
+        4,
+        "copyTextureName"
+      ],
+      [
+        44,
+        5,
+        "startDataPath"
+      ],
+      [
+        56,
+        6,
+        "startDataPath"
+      ],
+      [
+        60,
+        4,
+        "createObjectPools"
+      ],
+      [
+        72,
+        7,
+        "collisionArea"
+      ],
+      [
+        84,
+        7,
+        "D_08bb194c"
+      ],
+      [
+        76,
+        5,
+        "loadingTitleText"
+      ],
+      [
+        88,
+        6,
+        "loadingTitleText"
+      ],
+      [
+        92,
+        4,
+        "chooseSplash"
+      ],
+      [
+        80,
+        5,
+        "setupVariablesText"
+      ],
+      [
+        96,
+        6,
+        "setupVariablesText"
+      ],
+      [
+        112,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        120,
+        4,
+        "resetTransition"
+      ],
+      [
+        128,
+        4,
+        "initReferences"
+      ],
+      [
+        136,
+        5,
+        "captionCamera"
+      ],
+      [
+        140,
+        6,
+        "captionCamera"
+      ],
+      [
+        144,
+        4,
+        "initGameCamera"
+      ],
+      [
+        152,
+        7,
+        "spriteCamera"
+      ],
+      [
+        156,
+        4,
+        "attachCamera"
+      ],
+      [
+        164,
+        4,
+        "clearHalf_08932c94"
+      ],
+      [
+        172,
+        4,
+        "releaseArrays_0895d300"
+      ],
+      [
+        180,
+        4,
+        "resetPartConditions"
+      ],
+      [
+        188,
+        4,
+        "resetCameraCollision"
+      ],
+      [
+        196,
+        4,
+        "resetCount_08b3e27c"
+      ],
+      [
+        204,
+        4,
+        "clearDisplays"
+      ],
+      [
+        212,
+        4,
+        "initMessages"
+      ],
+      [
+        220,
+        7,
+        "service_08bb3460"
+      ],
+      [
+        224,
+        5,
+        "playerTable"
+      ],
+      [
+        232,
+        6,
+        "playerTable"
+      ],
+      [
+        236,
+        4,
+        "createService_08b671d4"
+      ],
+      [
+        244,
+        4,
+        "clearEmpireHud"
+      ],
+      [
+        248,
+        7,
+        "service_08bb3460"
+      ],
+      [
+        252,
+        4,
+        "resetMessageQueue"
+      ],
+      [
+        260,
+        4,
+        "clearHalf_08990b50"
+      ],
+      [
+        268,
+        4,
+        "clearPositionTables"
+      ],
+      [
+        276,
+        4,
+        "resetState_088919fc"
+      ],
+      [
+        284,
+        4,
+        "loadCoronaTextures"
+      ],
+      [
+        292,
+        4,
+        "loadParticleSprites"
+      ],
+      [
+        300,
+        4,
+        "resetTrafficState"
+      ],
+      [
+        308,
+        4,
+        "clearTimerSlots"
+      ],
+      [
+        316,
+        4,
+        "resetGenerators"
+      ],
+      [
+        324,
+        4,
+        "fillPoints_088b9d3c"
+      ],
+      [
+        344,
+        4,
+        "leaf_089606d0"
+      ],
+      [
+        372,
+        4,
+        "writeFloat_08975d44"
+      ],
+      [
+        388,
+        7,
+        "setupStreamingText"
+      ],
+      [
+        392,
+        7,
+        "D_08bb3bdc"
+      ],
+      [
+        404,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        412,
+        4,
+        "drainStreaming"
+      ],
+      [
+        420,
+        4,
+        "resetVehicles"
+      ],
+      [
+        428,
+        4,
+        "requestInitialPedestrians"
+      ],
+      [
+        436,
+        4,
+        "drainStreaming"
+      ],
+      [
+        444,
+        4,
+        "drainStreaming"
+      ],
+      [
+        452,
+        4,
+        "clearRecords_08ab4b00"
+      ],
+      [
+        460,
+        4,
+        "clearRecords_0897fe60"
+      ],
+      [
+        468,
+        4,
+        "requestInitialWeapons"
+      ],
+      [
+        476,
+        4,
+        "drainStreaming"
+      ],
+      [
+        484,
+        4,
+        "startPoolSelection"
+      ],
+      [
+        504,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        512,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        524,
+        4,
+        "createRadarService"
+      ],
+      [
+        532,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        536,
+        4,
+        "resetRadar"
+      ],
+      [
+        544,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        556,
+        4,
+        "createRadarService"
+      ],
+      [
+        564,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        568,
+        4,
+        "loadRadarIcons"
+      ],
+      [
+        576,
+        4,
+        "resetTables_08a40afc"
+      ],
+      [
+        600,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        584,
+        5,
+        "setupTrafficLightsText"
+      ],
+      [
+        604,
+        6,
+        "setupTrafficLightsText"
+      ],
+      [
+        608,
+        4,
+        "findTrafficLights"
+      ],
+      [
+        628,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        636,
+        4,
+        "resetCounters_089c7248"
+      ],
+      [
+        644,
+        4,
+        "loadShadowTextures"
+      ],
+      [
+        648,
+        7,
+        "currentPlayerIndex"
+      ],
+      [
+        652,
+        4,
+        "loadMarkerTextures"
+      ],
+      [
+        660,
+        4,
+        "initSkidmarks"
+      ],
+      [
+        668,
+        4,
+        "clearRecords_089cf18c"
+      ],
+      [
+        676,
+        4,
+        "clearRecords_0882766c"
+      ],
+      [
+        688,
+        4,
+        "collectPlacedObjects"
+      ],
+      [
+        684,
+        5,
+        "storage_08c65bb0"
+      ],
+      [
+        692,
+        6,
+        "storage_08c65bb0"
+      ],
+      [
+        696,
+        7,
+        "loadScriptsText"
+      ],
+      [
+        708,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        716,
+        4,
+        "resetGameClock"
+      ],
+      [
+        724,
+        4,
+        "clearStatistics"
+      ],
+      [
+        732,
+        4,
+        "resetState_0896ce30"
+      ],
+      [
+        740,
+        7,
+        "escapeStreamLock"
+      ],
+      [
+        752,
+        4,
+        "prepareScripts"
+      ],
+      [
+        756,
+        7,
+        "loadSaveOnStart"
+      ],
+      [
+        764,
+        7,
+        "loadSaveOnStart"
+      ],
+      [
+        768,
+        4,
+        "fillZoneModels"
+      ],
+      [
+        788,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        796,
+        4,
+        "clearRecords_089edee8"
+      ],
+      [
+        804,
+        4,
+        "registerModels_0896fd74"
+      ],
+      [
+        812,
+        4,
+        "registerModels_0895ca94"
+      ],
+      [
+        820,
+        4,
+        "clearHalf_08a35524"
+      ],
+      [
+        828,
+        4,
+        "loadLeafTextures"
+      ],
+      [
+        836,
+        4,
+        "loadCloudTextures"
+      ],
+      [
+        844,
+        4,
+        "resetState_088abc44"
+      ],
+      [
+        852,
+        4,
+        "clearRecords_0893f9b8"
+      ],
+      [
+        860,
+        4,
+        "resetRecords_08a8606c"
+      ],
+      [
+        868,
+        4,
+        "forward_0886a6b4"
+      ],
+      [
+        892,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        876,
+        5,
+        "positionObjectsText"
+      ],
+      [
+        896,
+        6,
+        "positionObjectsText"
+      ],
+      [
+        916,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        900,
+        5,
+        "vehiclePathsText"
+      ],
+      [
+        920,
+        6,
+        "vehiclePathsText"
+      ],
+      [
+        924,
+        4,
+        "createFakePlanes"
+      ],
+      [
+        932,
+        4,
+        "forward_0897f7fc"
+      ],
+      [
+        940,
+        4,
+        "clearByte_08990b60"
+      ],
+      [
+        948,
+        4,
+        "chooseSplash"
+      ],
+      [
+        952,
+        7,
+        "startScriptText"
+      ],
+      [
+        968,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        976,
+        7,
+        "escapeStreamLock"
+      ],
+      [
+        988,
+        4,
+        "startMainScript"
+      ],
+      [
+        1012,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        996,
+        5,
+        "processScriptsText"
+      ],
+      [
+        1016,
+        6,
+        "processScriptsText"
+      ],
+      [
+        1020,
+        4,
+        "processScripts"
+      ],
+      [
+        1044,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        1028,
+        5,
+        "processCameraText"
+      ],
+      [
+        1048,
+        6,
+        "processCameraText"
+      ],
+      [
+        1052,
+        4,
+        "processCamera"
+      ],
+      [
+        1076,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        1060,
+        5,
+        "cameraSceneText"
+      ],
+      [
+        1080,
+        6,
+        "cameraSceneText"
+      ],
+      [
+        1084,
+        4,
+        "enterArea"
+      ],
+      [
+        1092,
+        7,
+        "loadSceneText"
+      ],
+      [
+        1104,
+        4,
+        "showLoadingStep"
+      ],
+      [
+        1112,
+        7,
+        "collisionArea"
+      ],
+      [
+        1120,
+        4,
+        "controllerForPlayer"
+      ],
+      [
+        1124,
+        7,
+        "D_08bb3c10"
+      ],
+      [
+        1132,
+        4,
+        "clearSceneInput"
+      ],
+      [
+        1140,
+        4,
+        "controllerForPlayer"
+      ],
+      [
+        1152,
+        4,
+        "clearSceneInput"
+      ],
+      [
+        1160,
+        7,
+        "service_08bb3bb8"
+      ],
+      [
+        1164,
+        4,
+        "setTransitionMode"
+      ]
+    ]
+  },
+  "roots": {
+    "08ac3418": {
+      "callers": {
+        "08ac327c": [
+          412,
+          "10e53ca0d9ceef06cafb22cbb97ea97f847b63e1e7ca30b4c9491d34fa3dc276"
+        ]
+      },
+      "size": 656,
+      "stock": "28d14f7ce558079297967df55bb5a53eca4d33a6a3818b64b3599d0b3ada735a"
+    },
+    "08ac3e5c": {
+      "callers": {
+        "08935e28": [
+          612,
+          "3d2e2c2a7537e966893ce7c3de5733a155b6264c00ccc2a800f77ca5d18cda27"
+        ]
+      },
+      "size": 1212,
+      "stock": "e57f03e65538ef941b59d77c17f1e7378f5726f4f31c73260bc4ff4b87a1c05c"
+    }
+  },
+  "sites": {
+    "08ac3418": [
+      "08ac3308",
+      "08ac3388",
+      "08ac33cc"
+    ],
+    "08ac3e5c": [
+      "08935f50"
+    ]
+  },
+  "source": "ea95d7873427ffece1e6ba5030eda3d6b7300532d412200f5762b27506c89fc6",
+  "symbolic_review": [],
+  "trial_inputs": "e9c6f5eee8dcac2027c00a705db506ad72c6ad3c64d84e2fba3b3fd3e475f312",
+  "trial_summary": "16bb67c105a82f7eff020ec9d460368ece50428e99aa273e8df3c9254a8e58f9",
+  "uncredited": {}
+}

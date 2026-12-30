@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "pointListIndex": "08a8eaac",
+    "zoneValuesByName": "08a8e55c"
+  },
+  "imports": {
+    "firstZoneLabel": "08a8db38",
+    "leaf_08a8daa0": "08a8daa0",
+    "zoneAt0c": "08a8ea74",
+    "zoneAt10": "08a8ea58"
+  },
+  "profiles": {
+    "lookup.cpp": "gp"
+  },
+  "symbolic_review": []
+}

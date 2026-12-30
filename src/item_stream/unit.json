@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "fillItemClip": "08a40fcc",
+    "invoke_088635ac": "088635ac",
+    "isItemCategoryZero": "08a40d34",
+    "itemSlot": "089082a8",
+    "releaseItem": "08a40c70",
+    "requestPendingItem": "089081bc",
+    "setPendingItem": "0890819c"
+  },
+  "imports": {
+    "drainStreaming": "08ad3610",
+    "itemRecord": "08b1fd70",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "pendingLabel": "08bace28",
+    "playerState": "08960424",
+    "releaseDrawResource": "088df770",
+    "releaseStreamId": "08ad3780",
+    "requestById": "08ad3258",
+    "restoreItem": "0891b7dc",
+    "savedItems": "08bf9308",
+    "streamFlags": "08ad3708",
+    "streamReady": "08ad3698"
+  },
+  "profiles": {
+    "items.cpp": "gp"
+  },
+  "symbolic_review": []
+}

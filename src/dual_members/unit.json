@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "releasePair_08a01904": "08a01904",
+    "releasePair_08a022ac": "08a022ac",
+    "releasePair_08a023fc": "08a023fc",
+    "releasePair_08a024d4": "08a024d4",
+    "releasePair_08a025ac": "08a025ac",
+    "releasePair_08a026ac": "08a026ac"
+  },
+  "imports": {
+    "freeObject": "08abe2c0",
+    "releaseBytes": "08abe398",
+    "vtable_08ba6e88": "08ba6e88",
+    "vtable_08ba6ed0": "08ba6ed0",
+    "vtable_08ba6f18": "08ba6f18",
+    "vtable_08ba6f60": "08ba6f60",
+    "vtable_08ba6fa8": "08ba6fa8",
+    "vtable_08ba6ff0": "08ba6ff0"
+  },
+  "profiles": {
+    "release.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": []
+}

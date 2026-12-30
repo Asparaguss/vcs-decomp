@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "linkArrayScope": "08b609e4"
+  },
+  "imports": {
+    "arrayScope": "08ba47ec"
+  },
+  "profiles": {
+    "scope.cpp": "O2"
+  },
+  "symbolic_review": [
+    "linkArrayScope"
+  ]
+}

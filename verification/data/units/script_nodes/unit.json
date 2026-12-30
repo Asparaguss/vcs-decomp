@@ -1,0 +1,34 @@
+{
+  "functions": {
+    "scriptKeyPosition": "08a933c0",
+    "nextScriptKey": "08a93488",
+    "allocateScriptNodes": "08a9389c",
+    "resizeScriptTable": "08a93998",
+    "newScriptTable": "08a93c14",
+    "createScriptNode": "08a93d44",
+    "lookupConstant": "08a9402c",
+    "insertConstant": "08a940d4"
+  },
+  "imports": {
+    "findScriptIndex": "08a93f1c",
+    "findScriptName": "08a93fc4",
+    "findScriptObject": "08a93ea0",
+    "growScriptTable": "08a93bb0",
+    "insertScriptIndex": "08a94190",
+    "invalidKeyMessage": "08b824d0",
+    "linkScriptObject": "08a16d90",
+    "nilIndexMessage": "08b824e8",
+    "numberIndexMessage": "08b824fc",
+    "reallocateVector": "08a9d3cc",
+    "resizeScriptList": "08a9382c",
+    "scriptError": "089e77c8",
+    "scriptIndexOf": "08a93364",
+    "scriptMainBucket": "08a9325c",
+    "scriptNilValue": "08babdd0",
+    "tableLimitMessage": "08bb0960"
+  },
+  "profiles": {
+    "nodes.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# The source manifest hashes the original bytes, including a few CRLF files.
+src/**/*.cpp -text
+src/**/*.hpp -text
+config/checksums.json linguist-generated=true
+config/sources.json linguist-generated=true
+src/**/unit.json linguist-generated=true
+progress.csv linguist-generated=true
+# Preserve exact, independently audited verification inputs on every OS.
+verification/** -text linguist-vendored=true

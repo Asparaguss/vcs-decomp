@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "moveFramedSelection": "08b52060"
+  },
+  "imports": {
+    "abortRuntime": "08b576c0",
+    "allocationMessage": "0893685c",
+    "controllerForPlayer": "0898b428",
+    "framedVectorError": "08bb3358"
+  },
+  "profiles": {
+    "selection.cpp": "gp"
+  },
+  "symbolic_review": []
+}

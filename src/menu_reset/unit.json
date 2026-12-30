@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "resetRows": "0884ebcc"
+  },
+  "imports": {
+    "rebuildExtraLines": "0884f7dc",
+    "rowCount": "0884ef30"
+  },
+  "profiles": {
+    "rows.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": []
+}

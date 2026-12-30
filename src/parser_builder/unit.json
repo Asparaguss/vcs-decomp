@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "attachChild": "0893bbdc",
+    "beginBuilder": "0893bd18",
+    "finishBuilder": "0893bdc0"
+  },
+  "imports": {
+    "allocatePrototype": "08ab0668",
+    "closeLocals": "0893b5a4",
+    "emitABC": "08abdfcc",
+    "emitABx": "08abe004",
+    "growVector": "08a9d300",
+    "nestedLimit": "08b7d640",
+    "newScriptTable": "08a93c14",
+    "reallocateVector": "08a9d3cc",
+    "recordExpression": "0893b394"
+  },
+  "profiles": {
+    "lifecycle.cpp": "gp"
+  },
+  "symbolic_review": []
+}

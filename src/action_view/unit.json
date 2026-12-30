@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "setActionMode": "088201d0"
+  },
+  "imports": {
+    "cameraImpact": "08a1bc64",
+    "keepPed": "0890d44c",
+    "sceneCamera": "08bc7e30",
+    "setCameraFour": "08821a40",
+    "setCameraThree": "08821968"
+  },
+  "profiles": {
+    "mode.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setActionMode"
+  ]
+}

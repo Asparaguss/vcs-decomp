@@ -1,0 +1,31 @@
+{
+  "functions": {
+    "admitVehicle": "08ad64a0",
+    "clearZone": "08ad5a3c",
+    "rotateVehicle": "08ad5de8"
+  },
+  "imports": {
+    "baseAltLabel": "08bb1b20",
+    "basePedLabel": "08bb1b14",
+    "emptyVehicleSlot": "08ad6460",
+    "entryAt": "08ad3f30",
+    "imageReady": "08ad4e34",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "releaseArchiveImage": "08ad43f0",
+    "releasePriority": "08ad5ef8",
+    "releaseTexturePriority": "08ad6020",
+    "requestImage": "08ad4040",
+    "setVehicleVariant": "08b41e40",
+    "zoneModels": "08c677f8",
+    "zonePeds": "08baef20"
+  },
+  "profiles": {
+    "vehicles.cpp": "gp_fcm"
+  },
+  "symbolic_review": [
+    "clearZone",
+    "rotateVehicle",
+    "admitVehicle"
+  ]
+}

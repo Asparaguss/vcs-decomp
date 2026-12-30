@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "initPartition": "08abe3e4"
+  },
+  "imports": {
+    "allocateTail": "08abf1f8",
+    "startRegion": "08abf578"
+  },
+  "profiles": {
+    "heapstart.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initPartition"
+  ]
+}

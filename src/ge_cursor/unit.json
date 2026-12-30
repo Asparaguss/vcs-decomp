@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "openCursor": "088df9d0",
+    "resetCursor": "088df9b0"
+  },
+  "imports": {},
+  "profiles": {
+    "cursor.cpp": "gp_nog"
+  },
+  "symbolic_review": [
+    "resetCursor",
+    "openCursor"
+  ]
+}

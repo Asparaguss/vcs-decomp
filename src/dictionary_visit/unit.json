@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "selectDictionary": "08a6598c",
+    "visitTextures": "08a65998"
+  },
+  "imports": {
+    "D_08bb06e8": "08bb06e8"
+  },
+  "profiles": {
+    "dictionary_visit.cpp": "gp"
+  },
+  "symbolic_review": [
+    "selectDictionary",
+    "visitTextures"
+  ]
+}

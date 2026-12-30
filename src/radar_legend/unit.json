@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "drawMapIcon": "0880d7f8",
+    "prepareMapLegend": "0880d0d4"
+  },
+  "imports": {
+    "createService_08b657e8": "08b657e8",
+    "drawIcon": "08af4650",
+    "initRect": "089d1b1c",
+    "radarIconTable": "08b8a658",
+    "radarOriginX": "08bb34a4",
+    "radarOriginY": "08bb34a8",
+    "radarTint": "08a3550c",
+    "readByte_089baa68": "089baa68",
+    "refreshRadarOrientation": "0880f1bc",
+    "service_08bb3438": "08bb3438"
+  },
+  "profiles": {
+    "legend.cpp": "gp"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "clearBuffers": "088dfe80",
+    "drawScaledStrips": "088dfa08"
+  },
+  "imports": {
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38"
+  },
+  "profiles": {
+    "strips.cpp": "gp"
+  },
+  "symbolic_review": [
+    "clearBuffers",
+    "drawScaledStrips"
+  ]
+}

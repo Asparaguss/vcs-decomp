@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "setCameraFour": "08821a40",
+    "setCameraThree": "08821968"
+  },
+  "imports": {
+    "actionTable": "08baa5b0",
+    "addActorReference": "08a92f78",
+    "findActionView": "088216bc",
+    "positionActionView": "08a1cf5c",
+    "removeActorReference": "08a93004",
+    "sceneCamera": "08bc7e30",
+    "trackActionView": "08a1d43c"
+  },
+  "profiles": {
+    "camera.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setCameraThree",
+    "setCameraFour"
+  ]
+}

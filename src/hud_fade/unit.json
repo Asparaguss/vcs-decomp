@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "updateHudFade": "089bf18c"
+  },
+  "imports": {
+    "D_08bb3b5c": "08bb3b5c"
+  },
+  "profiles": {
+    "fade.cpp": "gp"
+  },
+  "symbolic_review": []
+}

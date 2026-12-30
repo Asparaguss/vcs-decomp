@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "appendXmlSpan": "089e8fa8",
+    "appendXmlText": "089e9130",
+    "initXmlString": "089e8c7c"
+  },
+  "imports": {
+    "copyImage": "089645dc",
+    "freeArray": "08abe2e4",
+    "reserveArray": "08abe29c",
+    "stringBytes": "08b58974"
+  },
+  "profiles": {
+    "xml_text.cpp": "gp"
+  },
+  "symbolic_review": []
+}

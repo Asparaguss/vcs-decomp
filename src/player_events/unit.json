@@ -1,0 +1,36 @@
+{
+  "functions": {
+    "grantCash": "08af5f50",
+    "grantEquipment": "08af5db8",
+    "restoreArmour": "08af6024",
+    "restoreHealth": "08af60d8"
+  },
+  "imports": {
+    "createService_08b657e8": "08b657e8",
+    "currentPlayerIndex": "08bb3bd8",
+    "currentVehicle": "089602c8",
+    "displayLabel": "089bb028",
+    "giveEquipment": "0891b7dc",
+    "initLabelService": "089f620c",
+    "key_CHEAT2": "08bb1f48",
+    "key_CHEAT3": "08bb1f60",
+    "key_CHEAT4": "08bb1f58",
+    "key_CHEAT6": "08bb1f50",
+    "labelService": "08baf748",
+    "playerState": "08960424",
+    "playerTable": "08bde4b0",
+    "repairStatus": "08b0d94c",
+    "reserveObject": "08abe278",
+    "resolveLabel": "089f6390",
+    "service_08bb3438": "08bb3438"
+  },
+  "profiles": {
+    "player_events.cpp": "gp"
+  },
+  "symbolic_review": [
+    "grantEquipment",
+    "grantCash",
+    "restoreArmour",
+    "restoreHealth"
+  ]
+}

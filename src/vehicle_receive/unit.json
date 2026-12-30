@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "readVehicleBase": "08a83758"
+  },
+  "imports": {
+    "readTimedFields": "08a81854",
+    "readVehiclePart": "08a8450c",
+    "readVehiclePosition": "0888f3cc"
+  },
+  "profiles": {
+    "receive.cpp": "gp"
+  },
+  "symbolic_review": []
+}

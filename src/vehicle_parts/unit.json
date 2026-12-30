@@ -1,0 +1,40 @@
+{
+  "functions": {
+    "setPlanePart": "08aa2d24",
+    "setRoadPart": "08aa26bc",
+    "setRotorPart": "08aa2860"
+  },
+  "imports": {
+    "checkVehicleAlpha": "08aa2f60",
+    "detachClumpLevel": "089d885c",
+    "distantName": "08bb1118",
+    "drawClosePart": "08945c94",
+    "drawDistantPart": "08945b60",
+    "drawMidPart": "08945b9c",
+    "drawNearPart": "08945424",
+    "extraPrefix": "08bb110c",
+    "fadeDistantPart": "089453dc",
+    "findPartName": "08b58c5c",
+    "getMotionFrameName": "08a39b54",
+    "highName": "08bb1108",
+    "leaf_08b58b3c": "08b58b3c",
+    "lowName": "08bb1114",
+    "markVehicleDamage": "08aa2ed4",
+    "propPrefix": "08bb0e60",
+    "queueBlade": "0894599c",
+    "queueClosePart": "08945e94",
+    "queueMidPart": "08945d78",
+    "queueNearPart": "0894553c",
+    "queueTail": "08945a7c",
+    "releaseLevel": "0895b97c",
+    "rotorPrefix": "08bb0d4c",
+    "screenPrefix": "08bb0d24",
+    "setPartRender": "08946130",
+    "tailPrefix": "08bb0f8c",
+    "visitLevelMaterials": "0881dccc"
+  },
+  "profiles": {
+    "callbacks.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

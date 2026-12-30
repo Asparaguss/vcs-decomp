@@ -1,0 +1,63 @@
+{
+  "functions": {
+    "addSpriteQuad": "08af43ac",
+    "clearSprite": "08af44d0",
+    "drawIcon": "08af4650",
+    "drawShadedSprite": "08af46a4",
+    "drawSpriteQuad": "08af46fc",
+    "drawSpriteRect": "08af4574",
+    "drawUvSprite": "08af4770",
+    "flushSpriteBatch": "08af447c",
+    "initSprite": "08af42c4",
+    "loadMaskedSprite": "08af4530",
+    "loadSprite": "08af44e8",
+    "resetSpriteBatch": "08af431c",
+    "setSpriteScale": "08af43a0",
+    "spriteBatchFull": "08af445c"
+  },
+  "imports": {
+    "acquireSpriteTexture": "08a65c4c",
+    "bindSpriteTexture": "08af50f0",
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38",
+    "drawIndexedSprites": "08aee294",
+    "drawRadarPrimitive": "08aee120",
+    "fillUvVertices": "08af4ee4",
+    "initRect": "089d1b1c",
+    "radarVertexBuffer": "08bddfb0",
+    "readFloat_08890830": "08890830",
+    "reciprocalNear": "08bb45d8",
+    "screenScaleX": "08bb1f20",
+    "screenScaleY": "08bb1f24",
+    "setBoxVertices": "08af47c0",
+    "setQuadVertices": "08af49b4",
+    "setRadarState": "08861668",
+    "setUvVertices": "08af4b70",
+    "spriteCamera": "08bb4020",
+    "spriteDepth": "08bb45dc",
+    "spriteIndexCount": "08bb45e4",
+    "spriteIndices": "08be2ef0",
+    "spriteVertexCount": "08bb45e0",
+    "spriteVertices": "08bdfef0"
+  },
+  "profiles": {
+    "sprite_batch.cpp": "gp_nosourcedebug1",
+    "sprite_clients.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initSprite",
+    "resetSpriteBatch",
+    "setSpriteScale",
+    "spriteBatchFull",
+    "flushSpriteBatch",
+    "clearSprite",
+    "loadSprite",
+    "loadMaskedSprite",
+    "drawSpriteRect",
+    "drawIcon",
+    "drawShadedSprite",
+    "drawSpriteQuad",
+    "drawUvSprite",
+    "addSpriteQuad"
+  ]
+}

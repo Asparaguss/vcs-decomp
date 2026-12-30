@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "stepAction": "08821b0c"
+  },
+  "imports": {
+    "actionMask": "08b7d518"
+  },
+  "profiles": {
+    "buttons.cpp": "gp"
+  },
+  "symbolic_review": [
+    "stepAction"
+  ]
+}

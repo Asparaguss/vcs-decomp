@@ -1,0 +1,34 @@
+{
+  "functions": {
+    "allocateWorldRegion": "08953e60",
+    "updateSceneArea": "08953f94"
+  },
+  "imports": {
+    "activateSceneHeap": "089b9abc",
+    "allocateImage": "08abe57c",
+    "cellIdle": "08954778",
+    "cellReady": "08956f48",
+    "collisionArea": "08bb3b44",
+    "drainWindows": "08954a20",
+    "groupReady": "08957098",
+    "mainHeap": "08bc6500",
+    "newEventFlag": "08b734c4",
+    "newSemaphore": "08b7341c",
+    "promoteSector": "08957d74",
+    "requestCell": "08955ec0",
+    "retireSlots": "08956690",
+    "sceneHeap": "08bc7230",
+    "serviceCell": "089567c0",
+    "settleCells": "08956594",
+    "streamArea": "089579b4",
+    "streamEventName": "08b7dcb0",
+    "streamSemaphoreName": "08bad7f0"
+  },
+  "profiles": {
+    "prepare.cpp": "gp"
+  },
+  "symbolic_review": [
+    "allocateWorldRegion",
+    "updateSceneArea"
+  ]
+}

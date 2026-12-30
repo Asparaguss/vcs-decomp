@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "advanceScriptKey": "088078b0",
+    "insertScriptValue": "0880673c",
+    "pushScriptCallback": "08806fa8",
+    "pushScriptCapture": "08807b18",
+    "pushScriptMetatable": "08807294",
+    "pushScriptUserBlock": "088079d0",
+    "removeScriptValue": "088066c0",
+    "setScriptCapture": "08807b78",
+    "setScriptEnvironment": "088075c4",
+    "setScriptMetatable": "08807510"
+  },
+  "imports": {
+    "newScriptCallback": "08ab0454",
+    "newScriptUserBlock": "089d1e68",
+    "nextScriptKey": "08a93488",
+    "scriptCapture": "08807a44",
+    "scriptSlot": "0880639c",
+    "scriptValueAt": "088063ec",
+    "stepScriptCollector": "08a16d40"
+  },
+  "profiles": {
+    "script_slots.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,59 @@
+{
+  "functions": {
+    "clearDisplays": "08953898",
+    "initDistrict": "089534d4",
+    "initializeDisplays": "08953910",
+    "sectorCentre": "08953a08",
+    "showDistrict": "08953614",
+    "showVehicle": "089537a8",
+    "trackVehicle": "08953730",
+    "updateDisplays": "089538d4"
+  },
+  "imports": {
+    "clearClient_0893a860": "0893a860",
+    "clearClient_08aa3900": "08aa3900",
+    "clearWord_08953728": "08953728",
+    "client_08bf9ae0": "08bf9ae0",
+    "client_08c72308": "08c72308",
+    "collisionArea": "08bb3b44",
+    "createService_08b657e8": "08b657e8",
+    "createService_08b66dbc": "08b66dbc",
+    "currentPlayerIndex": "08bb3bd8",
+    "district": "08bb4058",
+    "initLabelService": "089f620c",
+    "initialize_089534ac": "089534ac",
+    "initialize_08953700": "08953700",
+    "isInVehicle": "08910b38",
+    "labelService": "08baf748",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "playerTable": "08bde4b0",
+    "previousVehicle": "08bb4068",
+    "readWord_089babbc": "089babbc",
+    "reserveObject": "08abe278",
+    "resolveLabel": "089f6390",
+    "sceneCamera": "08bc7e30",
+    "service_08bb3438": "08bb3438",
+    "service_08bb345c": "08bb345c",
+    "transport": "08bb4064",
+    "updateClient_0893a8a0": "0893a8a0",
+    "updateClient_08aa3b90": "08aa3b90",
+    "updateDistrict": "089534e4",
+    "writeWord_089bb260": "089bb260",
+    "writeWord_089bb278": "089bb278",
+    "zoneName": "08a8d904"
+  },
+  "profiles": {
+    "clients.cpp": "gp16"
+  },
+  "symbolic_review": [
+    "initDistrict",
+    "showDistrict",
+    "trackVehicle",
+    "showVehicle",
+    "clearDisplays",
+    "updateDisplays",
+    "initializeDisplays",
+    "sectorCentre"
+  ]
+}

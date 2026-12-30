@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "alignCarView": "08a1ceec",
+    "alignPedView": "08a1ce7c"
+  },
+  "imports": {
+    "angleFromSlope": "08964540",
+    "playerState": "08960424"
+  },
+  "profiles": {
+    "heading.cpp": "stream"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,28 @@
+{
+  "functions": {
+    "dropClumpInstances": "0887f3f0",
+    "releaseClumpGeometry": "0887f5c0",
+    "releaseGeometry": "0887f4dc",
+    "retainClumpGeometry": "0887f59c",
+    "retainClumpInstances": "0887f39c",
+    "retainGeometry": "0887f414"
+  },
+  "imports": {
+    "dropInstance": "0887f3c0",
+    "forgetField": "0887f6b4",
+    "retainField": "0887f5e4",
+    "retainInstance": "0887f368",
+    "visitModelObjects": "089d86fc"
+  },
+  "profiles": {
+    "geometry_fields.cpp": "gp"
+  },
+  "symbolic_review": [
+    "retainClumpInstances",
+    "dropClumpInstances",
+    "retainGeometry",
+    "releaseGeometry",
+    "retainClumpGeometry",
+    "releaseClumpGeometry"
+  ]
+}

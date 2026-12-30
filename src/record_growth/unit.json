@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "growSixWordRecords": "08b3fa1c",
+    "growWordFieldsRecords": "088b5e1c",
+    "growWordPairRecords": "0897f1d8",
+    "growWordTripleRecords": "088e4a4c"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "releaseBytes": "08abe398",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "grow.cpp": "gp"
+  },
+  "symbolic_review": []
+}

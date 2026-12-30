@@ -1,0 +1,23 @@
+{
+  "functions": {
+    "flushWindow": "08954a74",
+    "resolveObjects": "08955300",
+    "startRead": "08955d50"
+  },
+  "imports": {
+    "objectPool": "08badf00",
+    "readPrimary": "08956160",
+    "readSecondary": "08955dcc",
+    "releaseImage": "08abe8f4",
+    "sceneHeap": "08bc7230"
+  },
+  "profiles": {
+    "read_job.cpp": "stream",
+    "window.cpp": "gp"
+  },
+  "symbolic_review": [
+    "flushWindow",
+    "resolveObjects",
+    "startRead"
+  ]
+}

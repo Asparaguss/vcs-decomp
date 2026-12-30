@@ -1,0 +1,71 @@
+{
+  "credit": 0,
+  "files": {
+    "hud_timer/timer.cpp": "0ba773a2bb3bd600e5a4eb5c2bc6cc88976d785857ae140701cccec2eb0bcb0e",
+    "hud_timer/timer.hpp": "09f6c0b23f04afa4ccbdd8e3bdb8e6a235f45c8d71173676e69f264ed1fa4359",
+    "hud_timer/unit.json": "5d4553831adb355c10085b90fad5223cf316a12a711413c156d11785c6f06bd9",
+    "radar/sprite.hpp": "addafc6871608060761cd163edaaeb3880654547b83adbe382ff069ab1056ecb",
+    "script/labels.hpp": "5258019943c283ae5194f407f9f7ba58695c44ee6e9e8006b55b1d37eb3d9b12",
+    "session_clock/session.hpp": "2849b10af150aa155e004535ecb94517655fd8c90ce481e4e9aeeaf3fc37b2a1"
+  },
+  "functions": {
+    "drawHudTimer": "08a356d4"
+  },
+  "imports": {
+    "archivePath": "08be37e0",
+    "createRadarService": "08b65844",
+    "createService_08b657e8": "08b657e8",
+    "drawLabel": "08b0c1b0",
+    "drawMapIcon": "0880d7f8",
+    "escapeStreamLock": "08bb01b8",
+    "fontHeight": "08b0c580",
+    "formatPath": "08b562d8",
+    "initLabelService": "089f620c",
+    "labelLength": "08b0c660",
+    "labelService": "08baf748",
+    "lineLeft": "08bde030",
+    "makeRect": "08873400",
+    "printHudLabel": "08b0c138",
+    "readByte_089baa68": "089baa68",
+    "readWord_08adc734": "08adc734",
+    "readWord_08adc774": "08adc774",
+    "reserveObject_08abe278": "08abe278",
+    "resetFont": "08b0c05c",
+    "resolveLabel": "089f6390",
+    "selectFont_089bb298": "089bb298",
+    "service_08bb3438": "08bb3438",
+    "service_08bb343c": "08bb343c",
+    "setFontBox": "08b0c4d4",
+    "setFontFlag": "08b0c5c8",
+    "setFontScale": "08b0c520",
+    "setFontTint": "08b0c4a8",
+    "setJustification": "08b0c604",
+    "storage_08bc8fc0": "08bc8fc0",
+    "timeFormat": "08bb02c0",
+    "timeLabel": "08bb02c8",
+    "widenLabel": "08887b04",
+    "writeWord_08b0c498": "08b0c498"
+  },
+  "profiles": {
+    "gp16": [
+      "-O2",
+      "-g",
+      "-G16"
+    ]
+  },
+  "tools": {
+    "binaries": {
+      "demangle.dll": "604a24a0c72e9307fe68fd3b106a168dfb9914758f90c4070b1a6796a4b8de1c",
+      "pspas.exe": "48feaeb31ba159953d2efc8a4422faaca8e41f0e1ae61c10bce65944b9a403cc",
+      "pspcfe.exe": "092bc36c8208a709dc30af13fc3490a33a746a727dc41a6e64e679934fad191a",
+      "pspcor.exe": "36e43e9f098e235a8ed66487e5f1881d230294b3171c73f56b345dc738d64b9f",
+      "pspcq.exe": "761fb5f30a63e7e185a6b4c87c6255e6a89479c1da3d40b005d1c578abf5fef9",
+      "pspdemangle.dll": "730fa29c047fb1036d9ed46efd820df98ef3dcbb0553ffad50c5deb19c97e3e4",
+      "pspipa.exe": "b975c69975fa70514a86a44ced3ee30f7f5586aed0ea615c9d4dd9ceae35e103",
+      "pspsnc.exe": "b02e70f0319f1309171deeac730e6b821a0a91afb536e65ee61e2a85962621c2"
+    },
+    "objdiff": "dd12dfb5e9e94a7f6c949a37e1815963cf2cffe4c87b4999b7ebc8c15b398a1f",
+    "snc": "0d10a4b387e45b62369eea21b6693fc5517335033bf65e65aa7b543a916f4d6d",
+    "zig": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84"
+  }
+}

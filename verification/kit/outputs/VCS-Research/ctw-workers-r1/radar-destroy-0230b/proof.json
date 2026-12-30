@@ -1,0 +1,495 @@
+{
+  "audit": "398fa903f670791cde3ddc131f375d27accbc1c85032ae7743ae06d8ddf00450",
+  "baseline": 230,
+  "boundaries": {
+    "clearMarkers": [
+      "08b65788",
+      96,
+      "2401755e2ef7e24322129f6c35d207e425099b81bec60f7427f52a4f0756a01a"
+    ],
+    "deleteObject_08abe2c0": [
+      "08abe2c0",
+      36,
+      "d94637296b4557699400a41e9216165cd70223fd5c6f4f307169cabefea00d10"
+    ],
+    "destroyObject_08af42d0": [
+      "08af42d0",
+      76,
+      "5ad900c0c097c09fbb2823e11072115fd25f5fc9277cd1b65995694e799ae820"
+    ],
+    "releaseBytes": [
+      "08abe398",
+      36,
+      "d94637296b4557699400a41e9216165cd70223fd5c6f4f307169cabefea00d10"
+    ]
+  },
+  "caller_hash": "sha256 of each direct caller body",
+  "constants": {},
+  "controls": {
+    "src/radar/sprite.hpp": "addafc6871608060761cd163edaaeb3880654547b83adbe382ff069ab1056ecb"
+  },
+  "credit": 0,
+  "data": [
+    "service_08bb343c",
+    "vtable_08ba8f9c",
+    "vtable_08ba900c",
+    "vtable_08ba901c"
+  ],
+  "dependencies": {
+    "src/radar/sprite.hpp": "addafc6871608060761cd163edaaeb3880654547b83adbe382ff069ab1056ecb"
+  },
+  "desktop_holds": "1b1475350327d6d8a4975274cbdc4d1bb849cc316284c2e0cc8f40164d9b709c",
+  "domain": "A null or live radar object of 0x1afc bytes with a marker list whose sentinel is null or owned, and any destructor flag word.",
+  "effects": "Method table writes, marker release, 54 icon destructors in falling order, cleared service word and the optional release of the object, compared with the original instructions.",
+  "excluded": {},
+  "functions": {
+    "destroyRadar": "0880cc40"
+  },
+  "generator": {
+    "mkproof.py": "8019b28ad382a7e59e86a3547102ade7970308bb6cc4c09a190c7569a83a186a",
+    "spec": "c18bf9f1a61d2f13a996ab801c37b872704cbef514f69eb7f6f6ac1292326736"
+  },
+  "helper_data": {},
+  "helper_relocs": {},
+  "helpers": {},
+  "imports": {
+    "clearMarkers": "08b65788",
+    "deleteObject_08abe2c0": "08abe2c0",
+    "destroyObject_08af42d0": "08af42d0",
+    "releaseBytes": "08abe398",
+    "service_08bb343c": "08bb343c",
+    "vtable_08ba8f9c": "08ba8f9c",
+    "vtable_08ba900c": "08ba900c",
+    "vtable_08ba901c": "08ba901c"
+  },
+  "inputs": "38147610bd357b20d31223ff7a0081a005c4f9cf8963ef6d639e171f54754b1a",
+  "local_helpers": {
+    "__0F5Tclean_radar_destroyOdestroyMarkersP65Tclean_radar_destroyKMarkerList": {
+      "bytes": 72,
+      "offset": 64,
+      "relocs": [
+        [
+          28,
+          4,
+          "clearMarkers"
+        ],
+        [
+          48,
+          4,
+          "releaseBytes"
+        ]
+      ],
+      "sha256": "95cd4e3485162d7d1d0b8c20dd62b41db406328ee896c4f58c2a97929ef08451"
+    },
+    "__0F5Tclean_radar_destroyOdestroyServiceP65Tclean_radar_destroyFRadar": {
+      "bytes": 24,
+      "offset": 136,
+      "relocs": [
+        [
+          4,
+          5,
+          "vtable_08ba8f9c"
+        ],
+        [
+          8,
+          6,
+          "vtable_08ba8f9c"
+        ]
+      ],
+      "sha256": "64732ef241460170c6ee21081ebdfdb40aeb448a0f567d45c98ebd2fed241f41"
+    },
+    "__0F5Tclean_radar_destroyOdiscardMarkersP65Tclean_radar_destroyKMarkerList": {
+      "bytes": 64,
+      "offset": 0,
+      "relocs": [
+        [
+          20,
+          4,
+          "clearMarkers"
+        ],
+        [
+          40,
+          4,
+          "releaseBytes"
+        ]
+      ],
+      "sha256": "50f61ac5e74455194a1475b84f00ee6998b93253dbd44b35d6a6ee32de66bab1"
+    },
+    "__0F5Tclean_radar_destroyQdestroyRadarBaseP65Tclean_radar_destroyFRadar": {
+      "bytes": 44,
+      "offset": 160,
+      "relocs": [
+        [
+          4,
+          5,
+          "vtable_08ba900c"
+        ],
+        [
+          8,
+          6,
+          "vtable_08ba900c"
+        ],
+        [
+          20,
+          7,
+          "service_08bb343c"
+        ],
+        [
+          24,
+          5,
+          "vtable_08ba8f9c"
+        ],
+        [
+          28,
+          6,
+          "vtable_08ba8f9c"
+        ]
+      ],
+      "sha256": "45e729199b6a3941863f496e7ea5fff496135271a50724ecf6b3230f8b9d839f"
+    }
+  },
+  "object_sha": "783f534c0803425a849cbf0144d7193c07f5c36937277d6feca015c958ae918e",
+  "peers": [],
+  "profiles": {
+    "destroy.cpp": "gp_nosourcedebug1"
+  },
+  "relocs": {
+    "destroyRadar": [
+      [
+        28,
+        5,
+        "vtable_08ba901c"
+      ],
+      [
+        32,
+        6,
+        "vtable_08ba901c"
+      ],
+      [
+        60,
+        4,
+        "clearMarkers"
+      ],
+      [
+        80,
+        4,
+        "releaseBytes"
+      ],
+      [
+        92,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        104,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        116,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        128,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        140,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        152,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        164,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        176,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        188,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        200,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        212,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        224,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        236,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        248,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        260,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        272,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        284,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        296,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        308,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        320,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        332,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        344,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        356,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        368,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        380,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        392,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        404,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        416,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        428,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        440,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        452,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        464,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        476,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        488,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        500,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        512,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        524,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        536,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        548,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        560,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        572,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        584,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        596,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        608,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        620,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        632,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        644,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        656,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        668,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        680,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        692,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        704,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        716,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        728,
+        4,
+        "destroyObject_08af42d0"
+      ],
+      [
+        744,
+        5,
+        "vtable_08ba900c"
+      ],
+      [
+        748,
+        6,
+        "vtable_08ba900c"
+      ],
+      [
+        760,
+        7,
+        "service_08bb343c"
+      ],
+      [
+        764,
+        5,
+        "vtable_08ba8f9c"
+      ],
+      [
+        768,
+        6,
+        "vtable_08ba8f9c"
+      ],
+      [
+        788,
+        4,
+        "deleteObject_08abe2c0"
+      ]
+    ]
+  },
+  "roots": {
+    "0880cc40": {
+      "callers": {},
+      "size": 816,
+      "stock": "b59d1ecae2f7fc2036eee0172edc9888959aadf0a9671d98d9292f8b375edecf"
+    }
+  },
+  "sites": {
+    "0880cc40": []
+  },
+  "source": "7154c090c3bfa506c082d11e619a88f6599a47af139d3513b7684de89dda6ac4",
+  "symbolic_review": [],
+  "trial_inputs": "f176e6ef78219018fef3bb8f6596b2aa51545a596d083a8853b9593f15cb60cd",
+  "trial_summary": "ea72765dab77cfca7aa7db50d50e72f65b1b16a6a98bb990f649189db1c5d697",
+  "uncredited": {}
+}

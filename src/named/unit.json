@@ -1,0 +1,41 @@
+{
+  "functions": {
+    "requestNamedImage": "08ad7400"
+  },
+  "imports": {
+    "archiveExtra": "08ad6148",
+    "clearModelTexture": "088df80c",
+    "cutsceneLabel": "08bb1b78",
+    "cutsceneNames": "08ba33a4",
+    "decrementSlot": "08aaf24c",
+    "findArchiveEntry": "0886a440",
+    "findTextureSlot": "08aaeca4",
+    "genericLabel": "08bb1b80",
+    "keepPed": "0890d44c",
+    "mayRemoveObject": "0882b9ec",
+    "mayRemovePed": "0890c80c",
+    "modelByKey": "08aec9b0",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "nameKey": "08a8c7f4",
+    "objectPool_08badef8": "08badef8",
+    "objectPool_08badf08": "08badf08",
+    "playerLabel": "08bad8e8",
+    "playerNames": "08ba3360",
+    "releaseArchiveImage": "08ad43f0",
+    "removeObject": "08891b8c",
+    "removePed": "08863dd8",
+    "requestImage": "08ad4040",
+    "retainSlot": "08aaf008",
+    "setModelName": "088df720",
+    "setModelTexture": "088df7b8",
+    "textureSlots": "08bb1260",
+    "unlinkObject": "0889358c"
+  },
+  "profiles": {
+    "named.cpp": "gp"
+  },
+  "symbolic_review": [
+    "requestNamedImage"
+  ]
+}

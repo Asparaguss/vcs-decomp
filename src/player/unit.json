@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "currentPosition": "089604e0",
+    "currentVehicle": "089602c8",
+    "playerState": "08960424",
+    "playerVelocity": "08960240",
+    "positionForPlayer": "08960450",
+    "vehicleOfTypeThree": "089603d4"
+  },
+  "imports": {
+    "currentPlayerIndex": "08bb3bd8",
+    "isInVehicle": "08910b38",
+    "playerTable": "08bde4b0",
+    "sceneCamera": "08bc7e30",
+    "scriptToggle_08bb32b9": "08bb32b9"
+  },
+  "profiles": {
+    "player.cpp": "gp"
+  },
+  "symbolic_review": [
+    "playerState",
+    "currentVehicle",
+    "playerVelocity"
+  ]
+}

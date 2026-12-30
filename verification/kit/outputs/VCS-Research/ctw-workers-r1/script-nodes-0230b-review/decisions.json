@@ -1,0 +1,90 @@
+{
+  "08a933c0": {
+    "abi": "state a0, table a1, key a2, signed result in v0. The only direct caller is 08a93488. scriptIndexOf, lookupConstant and scriptError are declared as in accepted sources. No accepted declaration of this function itself exists.",
+    "aliasing": "The key is only read. The table fields are read after the calls, as in the original (length before the range test, nodes and length after the lookup).",
+    "decision": "accept",
+    "layout": "Mapping is a 32-byte view with the same offsets as the accepted Associative (list +0x0c, nodes +0x10, free +0x14, length +0x1c) and additionally names the header bytes. Size 32 agrees with the allocation in 08a93c14 and the release in 08a93cc0. Node is 20 bytes: key +0, value +8, next +0x10. The stride of 20 is visible in the instructions. The position is (value address - nodes - 8) divided by 20 with divu, which follows from sizeof being unsigned.",
+    "ownership": "Nothing is stored. The lookup result points into the table or is the shared scriptNilValue at 08babdd0.",
+    "readability": "Clear. The name describes the result: -1 for a nil key, list position, or list length plus node position. The else after a return is style only.",
+    "reason": "Read against all 50 instructions. Nil test, signed range 0 to length, lookup, sentinel comparison, error text and both results agree. The four relocated calls and data references plus the gp reference to the sentinel match unit.json. After the error call the original also continues, so the source is right not to assume that scriptError never returns. Rechecked for 0230b: my reading of the original was done for 0230a. The compiled body and every relocation are unchanged, and I read the source difference in full, so those findings carry over.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "Value is type plus one data word. The error text at 08b824d0 is 23 bytes with the zero, as declared."
+  },
+  "08a93488": {
+    "abi": "state a0, table a1, key a2, result 0 or 1 in v0. Identical to the accepted declaration in script_slots.cpp. Its caller 088078b0 passes top-1 and raises top on success.",
+    "aliasing": "key and key+1 are written after the table was read. The accepted caller passes stack slots, which lie outside the table. The list and node pointers are read again for the copies, as in the original.",
+    "decision": "accept",
+    "layout": "Mapping is a 32-byte view with the same offsets as the accepted Associative (list +0x0c, nodes +0x10, free +0x14, length +0x1c) and additionally names the header bytes. Size 32 agrees with the allocation in 08a93c14 and the release in 08a93cc0. Node is 20 bytes: key +0, value +8, next +0x10. The stride of 20 is visible in the instructions. The caller must provide two adjacent Values at key. exponent is the byte at +7.",
+    "ownership": "The table is only read. Key and value are copied into caller storage.",
+    "readability": "Clear two-part loop. The nested copy blocks have no language effect and mirror the setobj macro of Lua 5.0. A copyValue helper as in script-api-0230c would be easier to read. Remark only.",
+    "reason": "Read against all 87 instructions. Start index, both signed loop bounds, nil tests, the one-based float key, order of the copies and results agree. The single relocation is the call to 08a933c0. Rechecked for 0230b: my reading of the original was done for 0230a. The compiled body and every relocation are unchanged, and I read the source difference in full, so those findings carry over.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "The numeric key is binary32 made from a signed int. The data word is copied through an FPU register in the original, which does not change bits."
+  },
+  "08a9389c": {
+    "abi": "state a0, table a1, exponent a2 (signed), no result. Checked against both callers 08a93998 and 08a93c14. No accepted declaration exists.",
+    "aliasing": "table->nodes is loaded again for each store because a node store could alias the table. The emitted reloads agree with the original.",
+    "decision": "accept",
+    "layout": "Mapping is a 32-byte view with the same offsets as the accepted Associative (list +0x0c, nodes +0x10, free +0x14, length +0x1c) and additionally names the header bytes. Size 32 agrees with the allocation in 08a93c14 and the release in 08a93cc0. Node is 20 bytes: key +0, value +8, next +0x10. The stride of 20 is visible in the instructions. state->memory +0x10. The shared empty node is at Global+0x40, where the accepted header has Value values[3]. The node uses its first 20 bytes. Global+0x54 is already the first event name (read in 088c32ec), so values[3] in the accepted header is 4 bytes too long as a description. This unit does not touch those 4 bytes.",
+    "ownership": "With exponent 0 the table borrows the shared node of the state. Otherwise it owns count nodes from reallocateVector. The previous nodes pointer is not released here, the caller does that.",
+    "readability": "Clear. The parameter is Mapping* while the sibling functions take Table*. The draft history shows that Table* with the inline mapping() did not match. Passing the layout type to an internal helper is ordinary C++ and I do not count it as a matching construct, but it should be known. The new name allocateScriptNodes separates it from createScriptNode, and the new comment about the shared empty node is correct.",
+    "reason": "Read against all 63 instructions. 1<<exponent before the check, limit 24 (slti 25), error call, zero case, allocation of count*20, initialization order next, key type, value type, then exponent byte and last-node pointer all agree. Bindings of the error text, scriptError and reallocateVector are right. Rechecked for 0230b: my reading of the original was done for 0230a. The compiled body and every relocation are unchanged, and I read the source difference in full, so those findings carry over.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "The error text at 08bb0960 is 15 bytes in .sdata, reached through gp as declared. The byte cast of exponent is a plain narrowing of a value up to 24."
+  },
+  "08a93998": {
+    "abi": "state a0, table a1, new list length a2, new node exponent a3, no result. Identical to the accepted declaration in script_tables.cpp and to its use in growScriptTable. insertScriptIndex and reallocateVector agree with accepted declarations, insertConstant with emitter/constants.cpp. resizeScriptList (08a9382c, on hold) is now declared in nodes.hpp. Its signature is inferred from its code and agrees with it.",
+    "aliasing": "The old nodes are detached or copied to the frame before the table changes, so &node->key stays valid during insertion. The source pointer into the list is formed before insertScriptIndex and used after it, exactly as in the original. This is safe only while that insertion does not move the list. I did not prove that for every nested growth.",
+    "decision": "accept",
+    "layout": "Mapping is a 32-byte view with the same offsets as the accepted Associative (list +0x0c, nodes +0x10, free +0x14, length +0x1c) and additionally names the header bytes. Size 32 agrees with the allocation in 08a93c14 and the release in 08a93cc0. Node is 20 bytes: key +0, value +8, next +0x10. The stride of 20 is visible in the instructions. Frame of 64 bytes with the saved node at sp+0 to sp+0x13. The shared node is at Global+0x40, its key type at +0x40 and value type at +0x48 are cleared.",
+    "ownership": "Owned old nodes are released with their byte size (1<<oldExponent)*20. The shared node is never released. The list is shrunk by reallocateVector and its result stored.",
+    "readability": "Follows the logical steps. The new comment says why the shared node is saved and cleared. It is correct: 08a93d44 writes a new key to it before it calls the growth routine.",
+    "reason": "Read against all 134 instructions. Save of the shared node, growth before node creation, length stored before the reinsertion, one-based index, shrink call with old and new byte sizes, downward node loop, nil test and final release agree in order and signedness. All six relocations have the right targets. Rechecked for 0230b: my reading of the original was done for 0230a. The compiled body and every relocation are unchanged, and I read the source difference in full, so those findings carry over.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "Lengths and exponents are signed, byte sizes unsigned. addEntry only changes pointer types between Value and the accepted Constant."
+  },
+  "08a93c14": {
+    "abi": "state a0, list length a1, node exponent a2, table in v0. Identical to the accepted script_state.hpp. Callers pass (0,0), (0,4) and in 08871e80 (count,1). linkScriptObject(State*,void*,int) at 08a16d90 is inferred. Its code uses exactly a0, a1 and the low byte of a2, and all six callers pass three arguments.",
+    "aliasing": "The object is new. link is written through Table and the other fields through Mapping, at separate offsets.",
+    "decision": "accept",
+    "layout": "Mapping is a 32-byte view with the same offsets as the accepted Associative (list +0x0c, nodes +0x10, free +0x14, length +0x1c) and additionally names the header bytes. Size 32 agrees with the allocation in 08a93c14 and the release in 08a93cc0. link +8 comes from Global+0x38, which is types.data.table. The byte +6 is a cache of absent event handlers: 08b245dc sets a bit when a handler is missing and 088c32ec tests bit 0, so the name absent is right.",
+    "ownership": "The table is linked into the object list of the state before the remaining fields are set. The collector owns it from then on. nodes stays 0 until 08a9389c runs, which matters if an allocation fails.",
+    "readability": "Clear. One comment could say that the zero fields make the table safe for the collector if the next allocation fails.",
+    "reason": "Read against all 43 instructions. Allocation of 32 bytes, link with type 5, shared type table, store order, list and node setup and the returned pointer agree. All four relocations have the right targets. Rechecked for 0230b: my reading of the original was done for 0230a. The compiled body and every relocation are unchanged, and I read the source difference in full, so those findings carry over.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "Byte(~0) is the original 0xff. Table type tag 5 agrees with accepted uses."
+  },
+  "08a93d44": {
+    "abi": "state a0, table a1, key a2, value slot in v0. This agrees with the accepted declaration in script_tables.cpp and with both callers. The imports now agree too: growScriptTable takes State* and clean_script_tables::Associative*, scriptMainBucket returns clean_script_tables::Node*. lookupConstant is the accepted declaration from emitter/constants.cpp.",
+    "aliasing": "The colliding node is copied completely before it is cleared. key must not point into nodes that a growth releases. Both callers satisfy this in the code I read: stack keys, or keys in nodes already detached by 08a93998.",
+    "decision": "accept",
+    "layout": "Mapping is a 32-byte view with the same offsets as the accepted Associative (list +0x0c, nodes +0x10, free +0x14, length +0x1c) and additionally names the header bytes. Size 32 agrees with the allocation in 08a93c14 and the release in 08a93cc0. Node is 20 bytes: key +0, value +8, next +0x10. The stride of 20 is visible in the instructions. Copy of all five words of a node, then next and value type of the old place cleared.",
+    "ownership": "The returned slot belongs to the table and is valid until the next growth. The key is copied into the node.",
+    "readability": "The three cases and the comment are right. static_cast<Associative*>(table) at the growth call is the conversion that the accepted slots() helper uses. mapping(table)->free=mapping(table)->free-1 is longer than a decrement. The draft history shows that this form was chosen by the match. It is ordinary C++ with the same meaning and no extra code, so it is a remark only.",
+    "reason": "The declaration conflict that held this function in 0230a is resolved. Node, Associative and KeyHeader in nodes.hpp are token for token equal to script_tables.cpp and in the same namespaces. The compiled body and all four relocations are unchanged from 0230a, where I read all 87 instructions: main position, move of a colliding node, chain update, search for a free node, temporary Boolean 0, growth, second lookup and the final nil agree with the original.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "Associative derives from Table at offset 0, so the conversion changes no address. The temporary value is Boolean 0, tag 1."
+  },
+  "08a9402c": {
+    "abi": "table a0, key a1, slot in v0. Identical to the accepted emitter/constants.cpp and to script-api-0230c. findScriptName, findScriptIndex and findScriptObject agree with the accepted definitions, Name is the accepted KeyHeader type in the same namespace.",
+    "aliasing": "Read only. The key is not changed, although the accepted declaration has no const.",
+    "decision": "accept",
+    "layout": "Key type at +0 and data at +4. Constant from the unchanged accepted emitter.hpp and Value have the same two words. The header asserts equal size and I compared the fields.",
+    "ownership": "The result belongs to the table or is the shared scriptNilValue. Callers that write must compare with the sentinel first.",
+    "readability": "Clear switch. The fall through from a number without an integer value to the general search is intended and now has a correct comment. The accepted name says constant, but the function is the general table lookup. The header explains Constant.",
+    "reason": "Read against all 42 instructions. Dispatch on tags 4 and 3, truncation, comparison after conversion back, the three calls with their argument order and the shared exit agree. For NaN and values outside int the C++ conversion is undefined, the generated trunc.w.s is the original instruction. Rechecked for 0230b: my reading of the original was done for 0230a. The compiled body and every relocation are unchanged, and I read the source difference in full, so those findings carry over.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "TextType 4 passes the data word as a Name pointer. NumberType 3 is binary32."
+  },
+  "08a940d4": {
+    "abi": "state a0, table a1, key a2, slot in v0. Identical to the accepted emitter/constants.cpp and to script-api-0230c. Callers 08807414, 08871e80, 08abce64 and 08a93998 pass these three arguments and write through the result.",
+    "aliasing": "absent is cleared after the lookup and before the comparison, as in the original. The key is read again after the lookup.",
+    "decision": "accept",
+    "layout": "absent is the byte at +6, see 08a93c14. Key type at +0 and data at +4.",
+    "ownership": "The result belongs to the table and is writable. The sentinel itself is never returned because a missing key gets a new node.",
+    "readability": "Clear. The conversions between Constant and Value follow from the accepted declaration and stay in one line.",
+    "reason": "Read against all 47 instructions. Lookup, cleared byte, sentinel test, nil error, NaN test by self comparison, error text and insertion agree. Both error calls can return in the source and in the original. All relocations match unit.json. createScriptNode is called with its accepted signature, as in script_tables.cpp. Rechecked for 0230b: my reading of the original was done for 0230a. The compiled body and every relocation are unchanged, and I read the source difference in full, so those findings carry over.",
+    "source_sha256": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+    "types": "Both error texts are 19 bytes with the zero, as declared. NaN is found with c.eq.s on the binary32 key."
+  }
+}

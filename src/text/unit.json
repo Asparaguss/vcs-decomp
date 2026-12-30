@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "appendChars": "08b670d0",
+    "appendText": "08b680f4",
+    "initText": "08b653c0"
+  },
+  "imports": {
+    "allocateImage": "08abe57c",
+    "allocationSize": "08abef54",
+    "copyImage": "089645dc",
+    "emptyText": "08bb3420",
+    "mainHeap": "08bc6500",
+    "stringBytes": "08b58974",
+    "trimImage": "08abe6bc"
+  },
+  "profiles": {
+    "append.cpp": "gp_nog",
+    "initial_text.cpp": "gp"
+  },
+  "symbolic_review": [
+    "appendChars",
+    "appendText",
+    "initText"
+  ]
+}

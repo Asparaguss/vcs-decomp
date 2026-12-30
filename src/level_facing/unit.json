@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "partFacing": "08946354"
+  },
+  "imports": {
+    "eyePoint": "08bad6b4"
+  },
+  "profiles": {
+    "facing.cpp": "gp"
+  },
+  "symbolic_review": [
+    "partFacing"
+  ]
+}

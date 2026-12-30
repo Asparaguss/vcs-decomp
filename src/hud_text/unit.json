@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "drawScrollingLabel": "0897f0a0",
+    "drawSixthLabel": "089bc1d4"
+  },
+  "imports": {
+    "D_08bb3b5c": "08bb3b5c",
+    "bigLabelIntensity": "08e74670",
+    "bigLabelPosition": "08e74650",
+    "bigLabelProgress": "08e74630",
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38",
+    "printHudLabel": "08b0c138",
+    "resetFont": "08b0c05c",
+    "setFontScale": "08b0c520",
+    "setFontTint": "08b0c4a8",
+    "setJustification": "08b0c604",
+    "writeWord_08b0c498": "08b0c498"
+  },
+  "profiles": {
+    "text.cpp": "gp"
+  },
+  "symbolic_review": []
+}

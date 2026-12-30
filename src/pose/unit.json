@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "clearRotation": "08aaf8ac",
+    "initFade": "08aafa54",
+    "initMatrix": "08aaf864"
+  },
+  "imports": {
+    "identityMatrix": "0885fa00",
+    "setScale": "0885ffb4",
+    "setTranslation": "08860094"
+  },
+  "profiles": {
+    "pose.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initMatrix",
+    "clearRotation",
+    "initFade"
+  ]
+}

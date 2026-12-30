@@ -1,0 +1,26 @@
+{
+  "functions": {
+    "initializeRenderDefaults": "08860c08"
+  },
+  "imports": {
+    "baseListenerMethods": "08ba92c4",
+    "beginViewBuffer": "08a06d3c",
+    "clearBuffers": "088dfe80",
+    "displayListenerMethods": "08ba92e4",
+    "freeObject": "08abe2c0",
+    "geDisplay": "08bc7370",
+    "geStateFlag": "08baab5c",
+    "growDisplayListeners": "0886097c",
+    "onDisplayEvent": "08b21284",
+    "reserveObject": "08abe278",
+    "resetDisplayState": "088e02c8",
+    "sceneHeap": "08bc7230",
+    "swapViewBuffer": "08a06fe0",
+    "syncImages": "08a07508",
+    "useViewMode": "08a069dc"
+  },
+  "profiles": {
+    "defaults.cpp": "gp"
+  },
+  "symbolic_review": []
+}

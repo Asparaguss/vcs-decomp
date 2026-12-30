@@ -1,0 +1,36 @@
+{
+  "functions": {
+    "frameById": "0886cef8",
+    "frameByKey": "0886ce70",
+    "getMotionFrameName": "08a39b54",
+    "initClumpTracks": "08b19834",
+    "matchFrameName": "0886ce28",
+    "matchJointName": "0886cdc4",
+    "resizeClumpTracks": "08b198dc",
+    "visitMotionFrames": "08b19938"
+  },
+  "imports": {
+    "emptyMotionName": "08bb03d0",
+    "hasAnimation": "0889e994",
+    "jointLabel": "08ab0f30",
+    "mainHeap": "08bc6500",
+    "matchJointId": "0886cee0",
+    "matchedMotionFrame": "08baaca8",
+    "nameKey": "08a8c7f4",
+    "releaseImage": "08abe8f4",
+    "reserveArray": "08abe29c"
+  },
+  "profiles": {
+    "frames.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initClumpTracks",
+    "resizeClumpTracks",
+    "visitMotionFrames",
+    "getMotionFrameName",
+    "matchJointName",
+    "matchFrameName",
+    "frameByKey",
+    "frameById"
+  ]
+}

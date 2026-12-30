@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "attachModelLevels": "08aae1c4",
+    "updateCameraQuad": "08aaea14",
+    "withinQuad": "08aae2cc"
+  },
+  "imports": {
+    "insideCameraQuad": "08bb1254",
+    "prepareModel": "08a53688",
+    "retainField": "0887f5e4",
+    "retainGeometry": "0887f414",
+    "sceneCamera": "08bc7e30"
+  },
+  "profiles": {
+    "regions.cpp": "gp"
+  },
+  "symbolic_review": [
+    "attachModelLevels",
+    "withinQuad",
+    "updateCameraQuad"
+  ]
+}

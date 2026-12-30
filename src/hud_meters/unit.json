@@ -1,0 +1,35 @@
+{
+  "functions": {
+    "drawArmourMeter": "089bf4f0",
+    "drawHealthMeter": "089bbb18",
+    "drawSecondLabel": "089bcdb4"
+  },
+  "imports": {
+    "D_08bb3b4c": "08bb3b4c",
+    "D_08bb3b5c": "08bb3b5c",
+    "armourMeterTicks": "08baee0c",
+    "bigLabelIntensity": "08e74670",
+    "bigLabelProgress": "08e74630",
+    "clearBigDisplay": "089ba604",
+    "createService_08b65e44": "08b65e44",
+    "currentPlayerIndex": "08bb3bd8",
+    "drawUvSprite": "08af4770",
+    "frameCounter": "08bb3bb4",
+    "healthMeterTicks": "08baede8",
+    "initRect": "089d1b1c",
+    "playerTable": "08bde4b0",
+    "printHudLabel": "08b0c138",
+    "radarTint": "08a3550c",
+    "readByte_089c6dbc": "089c6dbc",
+    "resetFont": "08b0c05c",
+    "service_08bb3454": "08bb3454",
+    "setFontScale": "08b0c520",
+    "setFontTint": "08b0c4a8",
+    "setJustification": "08b0c604",
+    "writeWord_08b0c498": "08b0c498"
+  },
+  "profiles": {
+    "meters.cpp": "gp"
+  },
+  "symbolic_review": []
+}

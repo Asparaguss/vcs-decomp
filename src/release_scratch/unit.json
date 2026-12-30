@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "releaseScratchBuffer": "08984378"
+  },
+  "imports": {
+    "freeArray": "08abe2e4",
+    "freeObject": "08abe2c0"
+  },
+  "profiles": {
+    "member.cpp": "gp"
+  },
+  "symbolic_review": []
+}

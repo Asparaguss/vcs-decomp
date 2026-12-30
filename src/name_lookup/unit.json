@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "findModelByName": "08aec930",
+    "nameKey": "08a8c7f4"
+  },
+  "imports": {
+    "characterFlags": "08ba38b8",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "nameCrcTable": "08ba1f50"
+  },
+  "profiles": {
+    "name_lookup.cpp": "gp"
+  },
+  "symbolic_review": [
+    "nameKey",
+    "findModelByName"
+  ]
+}

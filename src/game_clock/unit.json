@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "ageTimers": "088f3420",
+    "setGameClock": "08941948"
+  },
+  "imports": {
+    "D_08bb3b40": "08bb3b40",
+    "D_08bb3b41": "08bb3b41",
+    "D_08bb3b4c": "08bb3b4c",
+    "clockSeconds": "08bb3b42",
+    "clockStart": "08bb4024",
+    "timerSlots": "08c67930"
+  },
+  "profiles": {
+    "clock.cpp": "gp_alias0"
+  },
+  "symbolic_review": [
+    "setGameClock",
+    "ageTimers"
+  ]
+}

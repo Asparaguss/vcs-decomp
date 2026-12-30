@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "changeMotion": "08aad3f8",
+    "finishBase_08aad844": "08aad844",
+    "hasMotion": "08aad3dc",
+    "initializeView": "08aad80c"
+  },
+  "imports": {
+    "checkMotion": "08a81da8",
+    "deleteObject_08abe2c0": "08abe2c0",
+    "finishBase_08a8223c": "08a8223c",
+    "initializeVehicleView": "08a82198",
+    "updateMotion": "08a81e04",
+    "vtable_08ba7df8": "08ba7df8"
+  },
+  "profiles": {
+    "view.cpp": "stream"
+  },
+  "symbolic_review": [
+    "hasMotion",
+    "changeMotion",
+    "initializeView"
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "directory": "src/ext/aemu_postoffice",
+    "files": 133,
+    "url": "https://github.com/Kethen/aemu_postoffice/tree/530b83579ca555b8ed8a01b787207aadb4933dba"
+  },
+  {
+    "directory": "src/ext/armips",
+    "files": 134,
+    "url": "https://github.com/Kingcom/armips/tree/62adab4ef30da765f5cf22a451eb08a59c54dc8b"
+  },
+  {
+    "directory": "src/",
+    "files": 1998,
+    "url": "https://github.com/hrydgard/ppsspp/tree/29f0a23d470b160606fe0c25f0f663baa3b8d226"
+  },
+  {
+    "directory": "src/ext/cpu_features",
+    "files": 77,
+    "url": "https://github.com/google/cpu_features/tree/fd4ffc1632db7b4e763bd28ffa6fc9d761cf3587"
+  },
+  {
+    "directory": "src/ext/armips/ext/filesystem",
+    "files": 22,
+    "url": "https://github.com/Kingcom/filesystem/tree/3f1c185ab414e764c694b8171d1c4d8c5c437517"
+  },
+  {
+    "directory": "src/ext/freetype",
+    "files": 739,
+    "url": "https://github.com/hrydgard/freetype/tree/063ed27f481f0bcd3962fd468e1546739d7d285a"
+  },
+  {
+    "directory": "src/ext/glslang",
+    "files": 229,
+    "url": "https://github.com/hrydgard/glslang/tree/50e0708ec3a5c16020c4f845c654b80b8edb80bd"
+  },
+  {
+    "directory": "src/ext/libchdr",
+    "files": 89,
+    "url": "https://github.com/rtissera/libchdr/tree/47d794151b2b64f6aba60304e6480f4f5a2bc24b"
+  },
+  {
+    "directory": "src/ext/lua",
+    "files": 64,
+    "url": "https://github.com/hrydgard/ppsspp-lua/tree/7648485f14e8e5ee45e8e39b1eb4d3206dbd405a"
+  },
+  {
+    "directory": "src/ext/miniupnp",
+    "files": 357,
+    "url": "https://github.com/miniupnp/miniupnp/tree/27d13ca9beeb5541f5fbf11959dced03dac39972"
+  },
+  {
+    "directory": "src/ext/nanosvg",
+    "files": 11,
+    "url": "https://github.com/hrydgard/nanosvg/tree/478dbb8f7ed11c3d9b20b3986a8ee2283f483ef7"
+  },
+  {
+    "directory": "src/ext/OpenXR-SDK",
+    "files": 397,
+    "url": "https://github.com/KhronosGroup/OpenXR-SDK/tree/be392bf6949adeeabad5082aa79d12aacbda781f"
+  },
+  {
+    "directory": "src/ext/rapidjson",
+    "files": 250,
+    "url": "https://github.com/Tencent/rapidjson/tree/73063f5002612c6bf64fe24f851cd5cc0d83eef9"
+  },
+  {
+    "directory": "src/ext/rcheevos",
+    "files": 108,
+    "url": "https://github.com/RetroAchievements/rcheevos/tree/eea6461f172d37d36b0d56568f13a505e0a9fd86"
+  },
+  {
+    "directory": "src/ext/SPIRV-Cross",
+    "files": 78,
+    "url": "https://github.com/KhronosGroup/SPIRV-Cross/tree/f11ba9f0b21ba8fc15153d50a2a1ae31ab1cf8f7"
+  },
+  {
+    "directory": "src/ext/zstd",
+    "files": 404,
+    "url": "https://github.com/facebook/zstd/tree/916e8e70b33317d469a41ee837e47317807815c8"
+  }
+]

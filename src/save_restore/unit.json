@@ -1,0 +1,34 @@
+{
+  "functions": {
+    "findScriptWord": "0886342c",
+    "hasSaveDirectory": "08ab6194",
+    "markSceneSave": "08ab6470",
+    "readScriptBytes": "088636c8",
+    "restoreOverlayRows": "0880dbc0",
+    "restoreSaveHeader": "08ab53e4"
+  },
+  "imports": {
+    "closeDirectory": "08b73684",
+    "closeSaveBuffer": "08ab50bc",
+    "compareLabelPrefix": "08b58b3c",
+    "copyList": "089645dc",
+    "fillBytes": "08b5814c",
+    "nextEntry": "08b7367c",
+    "openDirectory": "08b7366c",
+    "readWord_08ab4ec8": "08ab4ec8",
+    "saveHeader": "08e808f0",
+    "savePrefix": "08bb1548",
+    "saveRoot": "08b82e2c",
+    "sceneHeap": "08bc7230",
+    "sceneSavePending": "08bb3a24",
+    "scriptBuffer": "08baab84",
+    "scriptWordCount": "08bb3c7c",
+    "scriptWordOffsets": "08baab88",
+    "stringBytes": "08b58974",
+    "titlePrefix": "08bb153c"
+  },
+  "profiles": {
+    "restore.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

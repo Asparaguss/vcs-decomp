@@ -1,0 +1,42 @@
+{
+  "functions": {
+    "createOccupant": "08ab0078",
+    "deleteObject_08ab0094": "08ab0094",
+    "finishBase_08ab001c": "08ab001c",
+    "inSector": "08aafe60",
+    "initializeBase_08aaffd4": "08aaffd4",
+    "registerOccupant": "08ab03f4",
+    "removeOccupant": "08aaff00",
+    "validOccupant": "08aafea0"
+  },
+  "imports": {
+    "exampleOccupant": "08e80890",
+    "finishBase_08acf9bc": "08acf9bc",
+    "initEntity": "08ad1b88",
+    "newOccupant": "08b70978",
+    "occupantCleanup": "08bb1298",
+    "occupantIndex": "08b70a78",
+    "occupantKind": "08bb4580",
+    "occupantMethods": "08ba7f30",
+    "occupantName": "08bb12a4",
+    "occupantPool": "08badf10",
+    "registerCleanup": "08b60680",
+    "registerExample": "08a312b4",
+    "releasePoolEntry_08b70a34": "08b70a34",
+    "returnToPool_08807cb8": "08807cb8",
+    "returnToPool_0897ebf4": "0897ebf4"
+  },
+  "profiles": {
+    "dummy.cpp": "gp"
+  },
+  "symbolic_review": [
+    "inSector",
+    "validOccupant",
+    "removeOccupant",
+    "initializeBase_08aaffd4",
+    "finishBase_08ab001c",
+    "createOccupant",
+    "deleteObject_08ab0094",
+    "registerOccupant"
+  ]
+}

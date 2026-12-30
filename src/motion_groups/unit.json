@@ -1,0 +1,26 @@
+{
+  "functions": {
+    "cloneAnimation": "0888fde0",
+    "dispose_088e25c4": "088e25c4",
+    "initMotionGroup": "088e1ec0",
+    "motionByIndex": "088e2798",
+    "onAnimationDelete": "08890604"
+  },
+  "imports": {
+    "clearHooks": "08b60e20",
+    "copyMotionData": "088902bc",
+    "disposeMotion": "0888fe40",
+    "initModelManager": "08b65564",
+    "modelManager": "08bb342c"
+  },
+  "profiles": {
+    "groups.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initMotionGroup",
+    "dispose_088e25c4",
+    "cloneAnimation",
+    "onAnimationDelete",
+    "motionByIndex"
+  ]
+}

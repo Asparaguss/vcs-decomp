@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "initWorldListener": "08b6bca0",
+    "objectToHandle": "08b6bc84"
+  },
+  "imports": {
+    "vtable_08ba5c48": "08ba5c48"
+  },
+  "profiles": {
+    "callback.cpp": "stream",
+    "handle.cpp": "gp_unscheduled"
+  },
+  "symbolic_review": [
+    "initWorldListener",
+    "objectToHandle"
+  ]
+}

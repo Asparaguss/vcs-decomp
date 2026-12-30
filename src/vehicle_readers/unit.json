@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "readCoupledMotion": "089f8078",
+    "readExtendedMotion": "0881c294",
+    "readExtraMotion": "08826964",
+    "readMotionJoint": "089f8748",
+    "readOptionalHinges": "089ceb2c",
+    "readOptionalMotion": "0886c404",
+    "readSwitchedMotion": "08aa5090"
+  },
+  "imports": {
+    "readHingeMotion": "08aad1e0",
+    "readVehicleBase": "08a83758"
+  },
+  "profiles": {
+    "motion.cpp": "gp"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "readPrimary": "08956160",
+    "readSecondary": "08955dcc"
+  },
+  "imports": {
+    "areaCallback": "08953990",
+    "areaTag": "08bad800",
+    "clearBits": "08b734fc",
+    "lockCell": "0895697c",
+    "requestRead": "089390ac",
+    "sectorCallback": "089539cc",
+    "sectorTag": "08bad80c",
+    "seekImage": "08938f7c",
+    "serviceCell": "089567c0",
+    "setBits": "08b73424",
+    "tagRead": "08939328",
+    "unlockCell": "089569a0"
+  },
+  "profiles": {
+    "readers.cpp": "stream16"
+  },
+  "symbolic_review": [
+    "readSecondary",
+    "readPrimary"
+  ]
+}

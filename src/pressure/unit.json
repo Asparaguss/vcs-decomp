@@ -1,0 +1,59 @@
+{
+  "functions": {
+    "cancelUnprotected": "08ad3f88",
+    "pendingAnimation": "08ad6eb4",
+    "purgeHighModels": "08ad4784",
+    "purgeIdleImages": "08ad4850",
+    "reserveImageSpace": "08ad6070",
+    "scanAroundPlayer": "08ad6f90",
+    "scanOutsideView": "08ad70fc",
+    "stopArchive": "08ad3db0",
+    "updateArchive": "08ad3e60"
+  },
+  "imports": {
+    "D_08bb3b81": "08bb3b81",
+    "D_08bb3e08": "08bb3e08",
+    "cancelRead": "08939138",
+    "clearEntityGrid": "08ad4ffc",
+    "collectSpace": "0887f210",
+    "collisionHeap": "08bc7cf0",
+    "collisionIndex": "08ad6124",
+    "dictionaryReferences": "08aaf2ac",
+    "endAmbientUse": "08ad52ec",
+    "endMissionUse": "08ad50dc",
+    "entryAt": "08ad3f30",
+    "evictUnused": "08ad5658",
+    "evictVehicle": "08ad38a0",
+    "flushGraphics": "08a076c4",
+    "imageReady": "08ad4e34",
+    "initSceneManager": "08b65b0c",
+    "largestSpace": "08abf2f0",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "pendingTexture": "08ad6e34",
+    "playerState": "08960424",
+    "processImages": "08ad49ac",
+    "releaseArchiveImage": "08ad43f0",
+    "requestAmbient": "08ad63bc",
+    "requestPedSet": "08ad62dc",
+    "requestVehicleSet": "08ad6158",
+    "sceneManager": "08bb3448",
+    "spatialFallback": "08ad867c",
+    "specialSphere": "08ad0598",
+    "textureIndex": "08ad6130",
+    "updateWorld": "08958764"
+  },
+  "profiles": {
+    "pressure.cpp": "gp"
+  },
+  "symbolic_review": [
+    "stopArchive",
+    "cancelUnprotected",
+    "purgeHighModels",
+    "purgeIdleImages",
+    "reserveImageSpace",
+    "pendingAnimation",
+    "scanAroundPlayer",
+    "scanOutsideView"
+  ]
+}

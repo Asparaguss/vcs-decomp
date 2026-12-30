@@ -1,0 +1,32 @@
+{
+  "functions": {
+    "clearEmpireHud": "0886db9c",
+    "drawEmpireHud": "0886dadc",
+    "setItemBorder": "0886ebe4",
+    "setItemColor": "0886e864",
+    "setPanelBorder": "0886dfd0",
+    "setPanelColor": "0886df38"
+  },
+  "imports": {
+    "abortRuntime": "08b576c0",
+    "allocationMessage": "0893685c",
+    "assignText": "08b655b8",
+    "drawHudPanel": "0886f06c",
+    "emptyText": "08bb3420",
+    "findHudItem": "0886f208",
+    "object_08bc6500": "08bc6500",
+    "releaseImage": "08abe8f4",
+    "vectorError": "08baacb0"
+  },
+  "profiles": {
+    "empire_display.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": [
+    "drawEmpireHud",
+    "clearEmpireHud",
+    "setPanelColor",
+    "setPanelBorder",
+    "setItemColor",
+    "setItemBorder"
+  ]
+}

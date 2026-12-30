@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "writeVehicleBase": "08a82bcc",
+    "writeVehiclePosition": "0888edd0"
+  },
+  "imports": {
+    "writeTimedFields": "08a80e00",
+    "writeVec3": "089647d0",
+    "writeVehiclePart": "08a800fc"
+  },
+  "profiles": {
+    "writers.cpp": "gp"
+  },
+  "symbolic_review": []
+}

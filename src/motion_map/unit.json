@@ -1,0 +1,43 @@
+{
+  "functions": {
+    "allocateMotionList": "08934354",
+    "collectChildMotion": "0886d224",
+    "countChildMotion": "0886d1a0",
+    "indexMotion": "0886cff8",
+    "indexRigidMotion": "0886cf28",
+    "indexSkinnedMotion": "0886cf68",
+    "mapClumpMotion": "0886d308",
+    "mapRigidMotion": "0886d270",
+    "setMotionSpeed": "0886d370",
+    "setMotionSpeedExcept": "0886d3b8"
+  },
+  "imports": {
+    "findFrameRow": "08969194",
+    "firstLevelTree": "0889eb08",
+    "hasAnimation": "0889e994",
+    "initClumpTracks": "08b19834",
+    "jointForSlot": "08ab1020",
+    "mapSkinnedMotion": "0886d06c",
+    "prepareRigidRow": "0886d1e0",
+    "readWord_089452fc": "089452fc",
+    "reserveObject": "08abe278",
+    "resizeClumpTracks": "08b198dc",
+    "visitChildren": "08972d0c",
+    "visitMotionFrames": "08b19938"
+  },
+  "profiles": {
+    "map.cpp": "gp"
+  },
+  "symbolic_review": [
+    "collectChildMotion",
+    "countChildMotion",
+    "indexMotion",
+    "indexRigidMotion",
+    "indexSkinnedMotion",
+    "mapClumpMotion",
+    "mapRigidMotion",
+    "setMotionSpeed",
+    "setMotionSpeedExcept",
+    "allocateMotionList"
+  ]
+}

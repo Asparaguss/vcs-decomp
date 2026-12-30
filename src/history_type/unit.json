@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "acceptsHistoryType": "089e7f70"
+  },
+  "imports": {
+    "typeKey_089e7f48": "089e7f48",
+    "typeKey_08a9a6cc": "08a9a6cc"
+  },
+  "profiles": {
+    "history.cpp": "gp"
+  },
+  "symbolic_review": [
+    "acceptsHistoryType"
+  ]
+}

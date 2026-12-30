@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "appendLogLine": "08885330"
+  },
+  "imports": {
+    "appendText": "08b680f4",
+    "createService_08b67230": "08b67230",
+    "emptyText": "08bb3420",
+    "initText": "08b653c0",
+    "joinText": "08b6804c",
+    "lineEnding": "08bab738",
+    "mainHeap": "08bc6500",
+    "prefixSeparator": "08bab734",
+    "releaseImage": "08abe8f4",
+    "service_08bb3464": "08bb3464",
+    "stringBytes": "08b58974"
+  },
+  "profiles": {
+    "log_text.cpp": "gp_nog"
+  },
+  "symbolic_review": []
+}

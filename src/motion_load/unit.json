@@ -1,0 +1,50 @@
+{
+  "functions": {
+    "clearSkinPose": "08acf88c",
+    "findBankMotion": "0893ee90",
+    "findMotionBank": "0893ec8c",
+    "findMotionInfo": "088e1d58",
+    "loadMaskedGroup": "088e2118",
+    "loadMotionGroup": "088e1f28",
+    "loadMotionList": "088e23cc"
+  },
+  "imports": {
+    "bindMotionTracks": "0888ff20",
+    "compareMotionText": "08b58180",
+    "cutsceneNames": "08ba33a4",
+    "dispatchAndClear_089694d0": "089694d0",
+    "dispose_088e25c4": "088e25c4",
+    "driveByBank": "08bac23c",
+    "fightBank": "08bac22c",
+    "hasAnimation": "0889e994",
+    "initArray": "08b60c7c",
+    "initModelManager": "08b65564",
+    "initMotionAsset": "0888fd94",
+    "mapClumpMotion": "0886d308",
+    "modelCount": "08bb3b48",
+    "modelManager": "08bb342c",
+    "models": "08bb1d78",
+    "motionCutsceneLabel": "08bac220",
+    "nameKey": "08a8c7f4",
+    "pedBank": "08bac228",
+    "playerLabel": "08bad8e8",
+    "playerNames": "08ba3360",
+    "readWord_08968f88": "08968f88",
+    "readWord_0896950c": "0896950c",
+    "releaseClump": "089d868c",
+    "swimBank": "08bac234",
+    "visitModelObjects": "089d86fc"
+  },
+  "profiles": {
+    "load.cpp": "gp"
+  },
+  "symbolic_review": [
+    "findMotionInfo",
+    "findMotionBank",
+    "findBankMotion",
+    "clearSkinPose",
+    "loadMotionGroup",
+    "loadMaskedGroup",
+    "loadMotionList"
+  ]
+}

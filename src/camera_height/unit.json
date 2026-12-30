@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "activeElevation": "08a1e670",
+    "setHeight": "08a1d3dc"
+  },
+  "imports": {
+    "cameraGround": "08a1e404"
+  },
+  "profiles": {
+    "height.cpp": "stream"
+  },
+  "symbolic_review": [
+    "activeElevation",
+    "setHeight"
+  ]
+}

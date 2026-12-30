@@ -1,0 +1,23 @@
+{
+  "functions": {
+    "comparePathPrefix": "08b58100",
+    "countLinks": "08b70b9c",
+    "nameChecksum": "088b55e4",
+    "stringBytes": "08b58974"
+  },
+  "imports": {
+    "cases_nameChecksum": "08b7a878"
+  },
+  "profiles": {
+    "checksum.cpp": "gp",
+    "length.cpp": "gp_nosourcedebug1",
+    "pending.cpp": "gp",
+    "prefix.cpp": "gp_nog"
+  },
+  "symbolic_review": [
+    "nameChecksum",
+    "stringBytes",
+    "comparePathPrefix",
+    "countLinks"
+  ]
+}

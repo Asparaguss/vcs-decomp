@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "activeRegistered": "08a0343c",
+    "detachRegistered": "08a03194",
+    "groupContains": "08a021f4",
+    "groupCount": "08a01a2c",
+    "promoteRegistered": "08a03040",
+    "queryRegistered": "08a032e8"
+  },
+  "imports": {
+    "activeInList": "08a044d4",
+    "promoteInList": "08a04228",
+    "queryList": "08a0442c",
+    "registered": "08a03edc",
+    "removeFromList": "08a042c8"
+  },
+  "profiles": {
+    "groups.cpp": "gp"
+  },
+  "symbolic_review": []
+}

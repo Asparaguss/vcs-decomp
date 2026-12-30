@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "useTokenColor": "08973e44"
+  },
+  "imports": {
+    "alternateRed": "08bada60",
+    "cases_useTokenColor": "08b7e100",
+    "member_0897412c": "0897412c",
+    "setTokenColor": "08974104"
+  },
+  "profiles": {
+    "colors.cpp": "gp"
+  },
+  "symbolic_review": [
+    "useTokenColor"
+  ]
+}

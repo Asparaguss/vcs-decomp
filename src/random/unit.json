@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "advanceRandom": "089c81b8",
+    "randomFraction": "08b20998",
+    "randomWord": "08b20934"
+  },
+  "imports": {
+    "randomSeed": "08bb2ba0"
+  },
+  "profiles": {
+    "random.cpp": "gp"
+  },
+  "symbolic_review": [
+    "randomWord",
+    "randomFraction",
+    "advanceRandom"
+  ]
+}

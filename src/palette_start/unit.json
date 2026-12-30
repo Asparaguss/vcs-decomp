@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "createPaletteService": "08b656d8"
+  },
+  "imports": {
+    "attachService_08a06918": "08a06918",
+    "getRegistry_08a06930": "08a06930",
+    "reserveObject": "08abe278",
+    "service_08bb3430": "08bb3430",
+    "vtable_08ba8fdc": "08ba8fdc"
+  },
+  "profiles": {
+    "palette.cpp": "gp_nog"
+  },
+  "symbolic_review": []
+}

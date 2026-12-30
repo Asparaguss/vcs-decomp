@@ -1,0 +1,36 @@
+{
+  "functions": {
+    "changedChannels": "08a9d5b4",
+    "encodeChannels": "08a9d4c4",
+    "freeScriptBuffer": "088703a4",
+    "growVector": "08a9d300",
+    "readChannels": "08a9dbc8",
+    "reallocateVector": "08a9d3cc",
+    "resizeScriptBuffer": "0887037c",
+    "writeChannels": "08a9d6dc"
+  },
+  "imports": {
+    "hugeBlock": "08b82560",
+    "quantizeAngle": "08a9de30",
+    "releaseImage": "08abe8f4",
+    "sceneHeap": "08bc7230",
+    "scriptError": "089e77c8",
+    "throwScriptStatus": "088719b4",
+    "trimImage": "08abe6bc"
+  },
+  "profiles": {
+    "channel_io.cpp": "debug",
+    "channels.cpp": "debug",
+    "script_memory.cpp": "debug"
+  },
+  "symbolic_review": [
+    "resizeScriptBuffer",
+    "freeScriptBuffer",
+    "growVector",
+    "reallocateVector",
+    "encodeChannels",
+    "changedChannels",
+    "writeChannels",
+    "readChannels"
+  ]
+}

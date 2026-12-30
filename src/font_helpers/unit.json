@@ -1,0 +1,23 @@
+{
+  "functions": {
+    "drawSecondGlyph": "08973d6c",
+    "drawTextGlyph": "08973cc8",
+    "setTokenColor": "08974104",
+    "tokenCharacter": "08973e10"
+  },
+  "imports": {
+    "emitGlyph": "0897388c",
+    "firstGlyph": "08afd788",
+    "identity_0897385c": "0897385c",
+    "secondGlyph": "08afd854"
+  },
+  "profiles": {
+    "text.cpp": "gp"
+  },
+  "symbolic_review": [
+    "drawTextGlyph",
+    "drawSecondGlyph",
+    "tokenCharacter",
+    "setTokenColor"
+  ]
+}

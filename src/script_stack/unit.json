@@ -1,0 +1,41 @@
+{
+  "functions": {
+    "assignScriptPair": "088073cc",
+    "pushScriptKey": "08806de0",
+    "pushScriptName": "08806e68",
+    "pushScriptTable": "08807220",
+    "scriptCheckText": "0889d50c",
+    "scriptCheckType": "0889d46c",
+    "scriptEqualRaw": "088069b4",
+    "scriptIsNative": "088068e0",
+    "scriptIsString": "08806984",
+    "scriptLess": "08806a1c",
+    "scriptOptionalNumber": "0889d684",
+    "scriptOptionalText": "0889d588",
+    "scriptTextLength": "08806bd8",
+    "scriptToBoolean": "08806ae0",
+    "scriptToState": "08806cc8",
+    "scriptToText": "08806b2c",
+    "scriptTypeAt": "08806888",
+    "scriptUserData": "08806c5c"
+  },
+  "imports": {
+    "applyScriptField": "088c3520",
+    "convertScriptText": "088c2f20",
+    "internScriptKey": "089d1d64",
+    "lessScriptValue": "088c3a8c",
+    "newScriptTable": "08a93c14",
+    "pushScriptNil": "08806da8",
+    "sameScriptValue": "088b96e8",
+    "scriptCheckNumber": "0889d610",
+    "scriptSlot": "0880639c",
+    "scriptTypeError": "0889d140",
+    "scriptValueAt": "088063ec",
+    "stepScriptCollector": "08a16d40",
+    "stringBytes": "08b58974"
+  },
+  "profiles": {
+    "script_stack.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

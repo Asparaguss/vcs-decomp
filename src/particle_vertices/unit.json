@@ -1,0 +1,29 @@
+{
+  "functions": {
+    "beginParticles": "08aa8b90",
+    "clearParticleDepth": "08aa8bc0",
+    "fillParticleBox": "08aa8524",
+    "fillParticleQuad": "08aa8704",
+    "flushParticles": "08aa8bdc",
+    "projectParticleDepth": "08aa8278"
+  },
+  "imports": {
+    "D_08bb3bd0": "08bb3bd0",
+    "D_08bb3bd4": "08bb3bd4",
+    "drawIndexedSprites": "08aee294",
+    "particleCount": "08bb11b0",
+    "particleDepth": "08bb4544",
+    "particleDepthZero": "08bb4548",
+    "particleReciprocalNear": "08bb454c",
+    "particleStateOverride": "08bb11b8",
+    "readFloat_08890830": "08890830",
+    "setRadarState": "08861668",
+    "spriteCamera": "08bb4020",
+    "spriteIndices": "08be2ef0",
+    "spriteVertices": "08bdfef0"
+  },
+  "profiles": {
+    "vertices.cpp": "gp"
+  },
+  "symbolic_review": []
+}

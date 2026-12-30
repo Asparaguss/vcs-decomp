@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "bindSpriteTexture": "08af50f0",
+    "drawBox": "08af5130",
+    "drawColorBox": "08af5328",
+    "drawColorQuad": "08af53a0",
+    "drawScaledQuad": "08af5238",
+    "emitBox": "08af51fc"
+  },
+  "imports": {
+    "drawRadarPrimitive": "08aee120",
+    "radarVertexBuffer": "08bddfb0",
+    "screenScaleX": "08bb1f20",
+    "screenScaleY": "08bb1f24",
+    "setBoxVertices": "08af47c0",
+    "setQuadVertices": "08af49b4",
+    "setRadarState": "08861668"
+  },
+  "profiles": {
+    "draw_fields.cpp": "gp"
+  },
+  "symbolic_review": [
+    "bindSpriteTexture",
+    "drawBox",
+    "emitBox",
+    "drawScaledQuad",
+    "drawColorBox",
+    "drawColorQuad"
+  ]
+}

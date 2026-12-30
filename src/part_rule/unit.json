@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "enabledPartRule": "08aa0f6c"
+  },
+  "imports": {
+    "partConditionA": "08bb3df8",
+    "partConditionB": "08bb3e00"
+  },
+  "profiles": {
+    "parts.cpp": "gp"
+  },
+  "symbolic_review": []
+}

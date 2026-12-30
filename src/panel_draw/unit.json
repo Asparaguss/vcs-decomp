@@ -1,0 +1,29 @@
+{
+  "functions": {
+    "drawPanel": "08b3fcb0"
+  },
+  "imports": {
+    "allocateMenuText": "08b6cc70",
+    "applyRowFont": "08ac62a0",
+    "copyLabel": "08887b80",
+    "drawLabel": "08b0c1b0",
+    "emitBox": "08af51fc",
+    "expandControls": "08ab9a5c",
+    "getFontTint": "08b0c4cc",
+    "initLabelService": "089f620c",
+    "initRect": "089d1b1c",
+    "labelLength": "08b0c660",
+    "labelService": "08baf748",
+    "makeRect": "08873400",
+    "radarTint": "08a3550c",
+    "releaseBytes": "08abe398",
+    "reserveObject_08abe278": "08abe278",
+    "resolveLabel": "089f6390",
+    "setJustification": "08b0c604",
+    "setRadarState": "08861668"
+  },
+  "profiles": {
+    "panel.cpp": "gp"
+  },
+  "symbolic_review": []
+}

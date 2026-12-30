@@ -1,0 +1,37 @@
+{
+  "functions": {
+    "ferrisCabin": "0886a69c",
+    "isFerrisStateThree": "0886a68c",
+    "locateFerrisWheel": "0886a6ec",
+    "markFerrisFlag": "0886a680",
+    "releaseFerrisCabins": "0886a964",
+    "resetFerrisFlags": "0886a658"
+  },
+  "imports": {
+    "cabinAngle": "08bf9c60",
+    "cabinRequested": "08baac43",
+    "cabinVelocity": "08bf9c90",
+    "cabinsActive": "08baac42",
+    "deletingCabin": "08bad893",
+    "ferrisCabins": "08bf9c30",
+    "ferrisFlag": "08baac41",
+    "ferrisModels": "08bb1dc8",
+    "ferrisState": "08baac40",
+    "ferrisWheel": "08baac30",
+    "objectPool": "08badf00",
+    "releaseStreamId": "08ad3780",
+    "removeObject": "08891b8c"
+  },
+  "profiles": {
+    "ferris.cpp": "gp",
+    "state.cpp": "gp_copyp1"
+  },
+  "symbolic_review": [
+    "locateFerrisWheel",
+    "releaseFerrisCabins",
+    "resetFerrisFlags",
+    "markFerrisFlag",
+    "isFerrisStateThree",
+    "ferrisCabin"
+  ]
+}

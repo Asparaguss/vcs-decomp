@@ -1,0 +1,39 @@
+{
+  "functions": {
+    "clearPreview": "0886fcac",
+    "closePreview": "0886f9a0",
+    "pollPreview": "0886fd40",
+    "queuePreview": "0886fb34",
+    "selectPreview": "0886fbb4"
+  },
+  "imports": {
+    "D_08bb3b60": "08bb3b60",
+    "archiveContains": "08ad3538",
+    "cancelIdleReads": "08ad323c",
+    "evictPed": "08ad38dc",
+    "findModelByName": "08aec930",
+    "freeObject": "08abe2c0",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "pollStreaming": "08ad35ec",
+    "previewChoices": "08b8ae20",
+    "previewSelection": "08bb01bc",
+    "removeArchiveEntry": "08ad340c",
+    "requestById": "08ad3258",
+    "requestNamedModel": "08ad32d8",
+    "sceKernelGetSystemTimeWide": "08b73514",
+    "sceKernelSysClock2USecWide": "08b7343c",
+    "streamFlags": "08ad3708",
+    "streamReady": "08ad3698"
+  },
+  "profiles": {
+    "preview_stream.cpp": "gp"
+  },
+  "symbolic_review": [
+    "closePreview",
+    "queuePreview",
+    "selectPreview",
+    "clearPreview",
+    "pollPreview"
+  ]
+}

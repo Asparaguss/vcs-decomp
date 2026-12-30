@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "insertWords": "08b67c1c",
+    "reserveVector_08b664e8": "08b664e8",
+    "reserveVector_08b67ab4": "08b67ab4",
+    "reserveVector_08b685a0": "08b685a0"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "moveStorage": "08af54a4",
+    "releaseBytes": "08abe398",
+    "retryAllocation": "08b65438",
+    "zeroByte_08821bd8": "08821bd8",
+    "zeroByte_0887f7f0": "0887f7f0",
+    "zeroByte_088b7308": "088b7308"
+  },
+  "profiles": {
+    "word_insert.cpp": "gp_nosourcedebug1",
+    "word_vectors.cpp": "mo_nosourcedebug1"
+  },
+  "symbolic_review": [
+    "insertWords"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "swapReference_08887a0c": "08887a0c",
+    "swapReference_08907db8": "08907db8",
+    "swapReference_08910440": "08910440",
+    "swapReference_08910498": "08910498",
+    "swapReference_08910ad4": "08910ad4",
+    "swapReference_089dd244": "089dd244",
+    "swapReference_08afef90": "08afef90",
+    "swapReference_08b00520": "08b00520"
+  },
+  "imports": {
+    "registerReference": "08a92f78",
+    "restoreReference": "08a93004"
+  },
+  "profiles": {
+    "references.cpp": "gp"
+  },
+  "symbolic_review": []
+}

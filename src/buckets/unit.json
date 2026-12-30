@@ -1,0 +1,48 @@
+{
+  "functions": {
+    "clearBuckets": "08b67974",
+    "clearList": "08b659f4",
+    "destroyBucketOwner": "08b674d4",
+    "destroyDataService": "08b67028",
+    "destroyLists": "08b658c4",
+    "eraseNode": "08b676c4",
+    "initBuffer": "08b66a74",
+    "invalidBuffer": "08b658a0",
+    "retryAllocation": "08b65438"
+  },
+  "imports": {
+    "abortRuntime": "08b576c0",
+    "allocateBytes": "08abe308",
+    "allocationMessage": "0893685c",
+    "bufferError": "08ba9dc8",
+    "clearBuckets": "08b67974",
+    "clearList": "08b659f4",
+    "exitRuntime": "08b57808",
+    "freeObject": "08abe2c0",
+    "outOfMemory": "08ba9d70",
+    "releaseBytes": "08abe398",
+    "retryHandler": "08bb3428",
+    "service_08bb3440": "08bb3440",
+    "service_08bb3460": "08bb3460",
+    "vtable_08ba8f9c": "08ba8f9c",
+    "vtable_08ba8fec": "08ba8fec",
+    "vtable_08ba8ffc": "08ba8ffc",
+    "vtable_08ba93c4": "08ba93c4",
+    "vtable_08ba93d4": "08ba93d4"
+  },
+  "profiles": {
+    "buckets.cpp": "gp16",
+    "containers.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": [
+    "retryAllocation",
+    "invalidBuffer",
+    "clearList",
+    "initBuffer",
+    "eraseNode",
+    "clearBuckets",
+    "destroyDataService",
+    "destroyLists",
+    "destroyBucketOwner"
+  ]
+}

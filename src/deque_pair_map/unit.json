@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "growPairDequeMap": "08b70280"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "moveStorage": "08af54a4",
+    "pairMapCategory": "08a9a6b8",
+    "releaseBytes": "08abe398",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "maps.cpp": "gp"
+  },
+  "symbolic_review": []
+}

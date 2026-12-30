@@ -1,0 +1,63 @@
+{
+  "abi": "Verified submitted argument contracts via fixture validation and offline replay including call sites, service arguments, saved GPRs, preserved floating registers, SP, GP and return links. Observer calls use scripted results and edits.",
+  "cases": "93 per base. Traversal with a two-element array, sparse shrink to one and exponent four. Replacing the returned type by length, the nil comparison by the new size or lowering the size cutoff all fail.",
+  "credit": 0,
+  "decision": "accept",
+  "dependencies": {
+    "outputs/VCS-Research/headless-r1/runtime/PPSSPPHeadless": "607c909e19130801fa42ba3445ea3c7b16cd553ddf33f10749809ed4081a6711",
+    "outputs/VCS-Research/headless-r1/runtime/assets.zip": "4b8af5f4ece7d3598192e7495bac18f624527cbc8c99a27d9f99b2b6de054866",
+    "outputs/VCS-Research/snc-stack-vcs-r1/retained-guest/guest.py": "b815d1964ee311744b3bb121483c4f7ff1bcaab53639d678d40948ef7a70d5ac",
+    "outputs/VCS-Research/whole-engine-r1/lifted/blocks.py": "d3232eff4b2205c503aeeea1ace601c7aced2d66540129e3fc755e2f0b8b2d04",
+    "outputs/VCS-Research/whole-engine-r1/lifted/offsets.json": "70c6a5f3016d4401b55130f6d1a124716574cf155db747e7810af7b4f8116702",
+    "work/vcs/engine/clean/tools/linux_session.py": "2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53",
+    "work/vcs/engine/clean/tools/objects.py": "34ac5f600ebf7b29fcf3e170aa07437af46e08e9988bfb5d1df5bbdf95c262bd",
+    "work/vcs/engine/clean/tools/reference.py": "f49b55e64b903a8d7aaca45402fb423081a4ca5600e2c61e6fc594ff86e0dcd4",
+    "work/vcs/engine/clean/tools/regression_batch.py": "8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84",
+    "work/vcs/engine/reconstructed/stock_vm.py": "d15b4f445120a73ae5bd971075bd1d5d80691f94e52c197a81ee4c9d36a6b535",
+    "work/vcs/headless/bench.py": "b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb",
+    "work/vcs/headless/make_cases.py": "c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd"
+  },
+  "effects": "The model constructs expectations before replay. Both bases agreed for stock and both submitted trials. Independent faults detected at both bases include array length for tag, new length for nil, reject exponent four.",
+  "effects_pin": "8cb62fd26dd8e2a476b6fecb01336d9384ed8ca890495f7472bd277e811ed1bc",
+  "files": {
+    "run_cached.py": "d75981746982b2da387bb7b87efaddaa31e559f9091c4a09683901627b39e65b",
+    "sn_inputs.py": "3827ee9542a1053b7dd4d0202902c6548ef3065849367447502e617dc0b10628",
+    "sn_packets.py": "741047fc983c07bbfcb97be7af58fa4f484204c2b0b3a808ddebc8eae9067889",
+    "sn_rows.py": "98101ed4f83fd8138219592ec7afb5459a93bda67e5007b54e03205a19751639",
+    "verify.py": "39c291d614d37e2c62209f815d30673b9f79054ea1eceef254d92fe6501fe5b4"
+  },
+  "generator": "a89502b2e3909302c23c60983081d90fcbbc000fda378405643518c159468846",
+  "helper": "Raw ELF checks of root and helper hashes, JALs and GP offsets, proof sites and relocations. Per base reached 109 of 109 root blocks and 0 of 0 helper blocks.",
+  "images": 102,
+  "inputs": "b2df202017edbf680842186d99f17391700aca00c4c3b6085eab584e35979a32",
+  "limits": "Isolated routine checks at the listed boundaries. Imported service internals are not tested. Replays compare ordinary reads as a set and stack writes as a multiset. The offline replay poisons more volatile registers than the guest. The release gates still require live pilots and complete regressions.",
+  "manifests": {
+    "stock": "9faf71685aad2c7e6d33c436c8d646e7d2e9848998d51420d8b04ead1460e9ae",
+    "trial1": "24aed7f43c0f83b8d0e8aa37b2ebed794bb8d224d7ded1447c5523ceb2c04add",
+    "trial2": "714ef5181a94dd25ebc4870670dbfffd4feb484661147ae7881a3149430b23a7"
+  },
+  "negative": "Sixteen distinct single-bit expected-image differences for each case. Positive inputs preserved. Checked 1488 faults per base per origin with the packet validator. See independent-replay.json for separate in-memory changes.",
+  "order": "Compared ordered service records including watched words, ordinary stores and nested calls, byte effects and final state. 198 service observations per base.",
+  "origins": [
+    "relocated stock",
+    "gp16 trial 1",
+    "gp16 trial 2"
+  ],
+  "proof": "012363cdf3ee9e60c299fc3838864cb5819b9a9cfcdedc3d4f66029e43d1068e",
+  "prx": "85c5e172fa0207086b72a37649e9a10d47845f0866b0dee179c48d930e43d17f",
+  "reviewer": "Codex independent offline guest review, separate from candidate and case authors",
+  "scope": "script-nodes-0230b, frozen pinned offline guest only. 8 roots. No release credit.",
+  "source": "49bb666fcf3dc53355473ef3936df332bd97cf843fe3480ecd7534febef9860b",
+  "stock": {
+    "08a933c0": "6b54406b405aebdd884b2bcc3ae7ea618e8dc0b7cf0181f513b114bdea1d9ab0",
+    "08a93488": "d9a827d29b316a8df529759ad5de84cd8158db93f14c6c3bf4cc704a229c4d62",
+    "08a9389c": "e1ce10ff7e38fb6d5e52b00f411aa58beebb541bff9c2227b15baa14b064f045",
+    "08a93998": "c4d6c7eca93229c97e34a72261c047540d2a1c391977a8d356f96d60ae2aa9b4",
+    "08a93c14": "ffb71640610d5d5ffaab2c69b51d929eb13ddd661e74d5d9467dd7e2e234a06f",
+    "08a93d44": "36a32b58d7ccb2a347541738798736022dc73496df13aeb72c82f709a5377970",
+    "08a9402c": "a5ebd264ebf48b06ada8d8f49f6396ae8f7371611dbd7a94be86cde091eace27",
+    "08a940d4": "cbf53f6d476f35827455daa7d944a1b8464b0e1ae9ee366863937bd961b37865"
+  },
+  "summary": "17b09a72f728edd7b5c767c6b7952dc42b1e278200640540db518f0d70e7f973",
+  "utc": "2026-12-29T22:51:44.162701+00:00"
+}

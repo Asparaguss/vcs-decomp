@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "dependenciesReady": "08ad4d20",
+    "endAmbientUse": "08ad52ec",
+    "endMissionUse": "08ad50dc",
+    "requestDependencies": "08ad4c38"
+  },
+  "imports": {
+    "ambientFormat": "08b83fcc",
+    "archiveLog": "08ad3c1c",
+    "entryAt": "08ad3f30",
+    "imageReady": "08ad4e34",
+    "missionFormat": "08b83fa0",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "releaseArchiveImage": "08ad43f0",
+    "requestAnimation": "08ad3328",
+    "requestTexture": "08ad3374",
+    "textureId": "08ad610c"
+  },
+  "profiles": {
+    "dependencies.cpp": "gp"
+  },
+  "symbolic_review": [
+    "requestDependencies",
+    "dependenciesReady",
+    "endMissionUse",
+    "endAmbientUse"
+  ]
+}

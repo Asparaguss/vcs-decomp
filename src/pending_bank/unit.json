@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "setPendingCollision": "08809870"
+  },
+  "imports": {
+    "collisionPending": "08bb3480",
+    "pendingPosition": "08bb3490"
+  },
+  "profiles": {
+    "point.cpp": "gp16_sched0"
+  },
+  "symbolic_review": [
+    "setPendingCollision"
+  ]
+}

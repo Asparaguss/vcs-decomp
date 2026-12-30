@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "activateSceneHeap": "089b9abc",
+    "deactivateSceneHeap": "089b9ba0"
+  },
+  "imports": {
+    "clearRegion": "08abe564",
+    "getSceneMemory": "08b735a4",
+    "initPartition": "08abe3e4",
+    "releaseSceneMemory": "08b735ac",
+    "syncImages": "08a07508"
+  },
+  "profiles": {
+    "scene_heap.cpp": "gp"
+  },
+  "symbolic_review": [
+    "activateSceneHeap",
+    "deactivateSceneHeap"
+  ]
+}

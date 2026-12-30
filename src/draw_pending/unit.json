@@ -1,0 +1,37 @@
+{
+  "functions": {
+    "drawPendingLevels": "08944f98",
+    "drawQueuedEntities": "08945070",
+    "drawSavedLevels": "08944fe4",
+    "enqueueEntity": "089451d8",
+    "enqueueLevel": "08945158",
+    "getLevelModel": "08945288"
+  },
+  "imports": {
+    "drawDefaultLevel": "0895bba4",
+    "drawQueuedObject": "08a7a664",
+    "insertDraw": "08b6b79c",
+    "insertSaved": "08b6b9c0",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "object_08be4420": "08be4420",
+    "object_08c72220": "08c72220",
+    "object_08c72268": "08c72268",
+    "object_08c722c0": "08c722c0",
+    "readFirstAlpha": "08944d80",
+    "setAllAlpha": "08944d90",
+    "setRadarState": "08861668",
+    "visitLevelMaterials": "0881dccc"
+  },
+  "profiles": {
+    "pending.cpp": "gp"
+  },
+  "symbolic_review": [
+    "drawPendingLevels",
+    "drawSavedLevels",
+    "enqueueLevel",
+    "enqueueEntity",
+    "drawQueuedEntities",
+    "getLevelModel"
+  ]
+}

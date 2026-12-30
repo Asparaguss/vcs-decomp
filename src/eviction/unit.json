@@ -1,0 +1,40 @@
+{
+  "functions": {
+    "evictPending": "08ad5498",
+    "evictUnused": "08ad5658",
+    "processImages": "08ad49ac"
+  },
+  "imports": {
+    "D_08bb194c": "08bb194c",
+    "__0o5Dvcs5HarchiveHPendingdtv": "08ad3cc4",
+    "animationIndex": "08ad613c",
+    "animationReferences": "0893ee64",
+    "collisionHeap": "08bc7cf0",
+    "dependenciesReady": "08ad4d20",
+    "dictionaryReferences": "08aaf2ac",
+    "entryAt": "08ad3f30",
+    "imageReady": "08ad4e34",
+    "initModelManager": "08b65564",
+    "installImage": "08ad66d8",
+    "modelCount": "08bb3b48",
+    "modelManager": "08bb342c",
+    "models": "08bb1d78",
+    "pendingAnimation": "08ad6eb4",
+    "pendingTexture": "08ad6e34",
+    "readResult": "08939174",
+    "releaseArchiveImage": "08ad43f0",
+    "requestImage": "08ad4040",
+    "rotateVehicle": "08ad5de8",
+    "setMovable": "08abe988",
+    "textureIndex": "08ad6130",
+    "waitArchiveRead": "089391c0"
+  },
+  "profiles": {
+    "eviction.cpp": "gp"
+  },
+  "symbolic_review": [
+    "processImages",
+    "evictPending",
+    "evictUnused"
+  ]
+}

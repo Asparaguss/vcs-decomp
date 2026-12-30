@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "drawClump": "089d8788"
+  },
+  "imports": {
+    "drawDefaultLevel": "0895bba4",
+    "syncFrame": "08973704"
+  },
+  "profiles": {
+    "draw.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": [
+    "drawClump"
+  ]
+}

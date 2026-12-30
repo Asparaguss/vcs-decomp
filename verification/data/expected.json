@@ -1,0 +1,104 @@
+{
+  "outputs": {
+    "functions": "b57e564efc59dee0504567e597e0e50eb0678cecacb64481f4d818482105ba85",
+    "summary": "159974571bdf78d53c10689da2e4c9abf920edd988bdfab3ac4aa738aa3badf7",
+    "symbols": "b30ca80185a1bf8cf1d582b0c1706bf8776c496e994dad75ff594935d21ae91c",
+    "tables": "b4f83ab0bb88cc7c32280078f13bac019d4cfdaf864a6499e7019eb7e47a21ac"
+  },
+  "report": {
+    "attempts": 3232,
+    "bound": 431512,
+    "bytes": 479276,
+    "columns": [
+      "name",
+      "stock",
+      "compiled",
+      "exact",
+      "object_identical"
+    ],
+    "coverage": {
+      "all": {
+        "distinct_mapped_bytes": 3550820,
+        "exact_entries": 3228,
+        "m1_bytes": 470932,
+        "m2_bytes": 202132,
+        "mapped_entries": 10278,
+        "matched_bytes": 479276,
+        "physical_bytes": 3602092,
+        "raw_object_bytes": 47764,
+        "requires_binding_bytes": 431512,
+        "symbolic_entries": 1157,
+        "unmatched_bytes": 3122816
+      },
+      "game": {
+        "distinct_mapped_bytes": 110932,
+        "exact_entries": 148,
+        "m1_bytes": 32092,
+        "m2_bytes": 31152,
+        "mapped_entries": 284,
+        "matched_bytes": 32092,
+        "physical_bytes": 110992,
+        "raw_object_bytes": 1324,
+        "requires_binding_bytes": 30768,
+        "symbolic_entries": 139,
+        "unmatched_bytes": 78900
+      },
+      "library": {
+        "distinct_mapped_bytes": 1936,
+        "exact_entries": 0,
+        "m1_bytes": 0,
+        "m2_bytes": 0,
+        "mapped_entries": 242,
+        "matched_bytes": 0,
+        "physical_bytes": 1936,
+        "raw_object_bytes": 0,
+        "requires_binding_bytes": 0,
+        "symbolic_entries": 0,
+        "unmatched_bytes": 1936
+      },
+      "support": {
+        "distinct_mapped_bytes": 21936,
+        "exact_entries": 88,
+        "m1_bytes": 10276,
+        "m2_bytes": 10168,
+        "mapped_entries": 117,
+        "matched_bytes": 10300,
+        "physical_bytes": 21960,
+        "raw_object_bytes": 1728,
+        "requires_binding_bytes": 8572,
+        "symbolic_entries": 82,
+        "unmatched_bytes": 11660
+      },
+      "unknown": {
+        "distinct_mapped_bytes": 3416016,
+        "exact_entries": 2992,
+        "m1_bytes": 428564,
+        "m2_bytes": 160812,
+        "mapped_entries": 9635,
+        "matched_bytes": 436884,
+        "physical_bytes": 3451368,
+        "raw_object_bytes": 44712,
+        "requires_binding_bytes": 392172,
+        "symbolic_entries": 936,
+        "unmatched_bytes": 3014484
+      }
+    },
+    "exact": 3228,
+    "exact_fixups": {
+      "4": 8496,
+      "5": 1590,
+      "6": 2225,
+      "7": 3305
+    },
+    "index_sha256": "50f539894fd496b3ff8868021303f0a8cc256301ce32786b686a861370e246f0",
+    "linked": [
+      "08804000",
+      "0880c000"
+    ],
+    "objects": 590,
+    "physical_symbolic": 202952,
+    "raw": 47764
+  },
+  "rows": "ff3b8773643f32e470d575ff1464f56d5114c81f872d5e3c16bf1050f6363ae1",
+  "trials": "17c9ff4be2f116646cca77110a136f0197231a97e8d1dce0bbbcad58254e8a5d"
+}

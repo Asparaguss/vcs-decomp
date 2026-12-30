@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "prepareHistoryOwner": "0888e5a0"
+  },
+  "imports": {
+    "initHistoryBase": "08a9a720",
+    "vtable_08ba5418": "08ba5418"
+  },
+  "profiles": {
+    "history.cpp": "gp"
+  },
+  "symbolic_review": []
+}

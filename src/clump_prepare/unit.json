@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "identity_08a534f8": "08a534f8",
+    "prepareClump": "08a536b8",
+    "prepareClumpMaterials": "08a53634",
+    "prepareModel": "08a53688"
+  },
+  "imports": {
+    "prepareLevelMaterials": "08a53500",
+    "visitModelObjects": "089d86fc"
+  },
+  "profiles": {
+    "clump_prepare.cpp": "gp"
+  },
+  "symbolic_review": [
+    "prepareClumpMaterials",
+    "prepareModel",
+    "prepareClump",
+    "identity_08a534f8"
+  ]
+}

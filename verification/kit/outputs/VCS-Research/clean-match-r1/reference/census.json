@@ -1,0 +1,285 @@
+{
+  "catalogue_sha256": "a8b1e597bd230eefb0358db221bef1467406947920f1dbf1804f07e8679d16c1",
+  "classification": {
+    "game": {
+      "entries": 284,
+      "mapped_bytes": 110992,
+      "unique_bytes": 110932,
+      "unique_entries": 281,
+      "unresolved_layout": 0
+    },
+    "library": {
+      "entries": 242,
+      "mapped_bytes": 1936,
+      "unique_bytes": 1936,
+      "unique_entries": 242,
+      "unresolved_layout": 0
+    },
+    "support": {
+      "entries": 117,
+      "mapped_bytes": 21960,
+      "unique_bytes": 21936,
+      "unique_entries": 114,
+      "unresolved_layout": 444
+    },
+    "unknown": {
+      "entries": 9635,
+      "mapped_bytes": 3451368,
+      "unique_bytes": 3416016,
+      "unique_entries": 8832,
+      "unresolved_layout": 133160
+    }
+  },
+  "executable_bytes": 3602092,
+  "grade": "Static denominator before source comparison",
+  "owners_sha256": "68400d1a1b86ff5f55c9dcba13d99fb8ad95308898abbf74a5e07425fedd38ad",
+  "sections": {
+    ".sceStub.text.InterruptManager": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.IoFileMgrForUser": {
+      "bytes": 152,
+      "catalogued": 128,
+      "entries": 19,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 24,
+      "unmatched": 152
+    },
+    ".sceStub.text.Kernel_Library": {
+      "bytes": 16,
+      "catalogued": 16,
+      "entries": 2,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 16
+    },
+    ".sceStub.text.LoadExecForUser": {
+      "bytes": 16,
+      "catalogued": 16,
+      "entries": 2,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 16
+    },
+    ".sceStub.text.ModuleMgrForUser": {
+      "bytes": 56,
+      "catalogued": 56,
+      "entries": 7,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 56
+    },
+    ".sceStub.text.StdioForUser": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.SysMemUserForUser": {
+      "bytes": 56,
+      "catalogued": 56,
+      "entries": 7,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 56
+    },
+    ".sceStub.text.ThreadManForUser": {
+      "bytes": 312,
+      "catalogued": 304,
+      "entries": 39,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 8,
+      "unmatched": 312
+    },
+    ".sceStub.text.UtilsForUser": {
+      "bytes": 48,
+      "catalogued": 24,
+      "entries": 6,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 24,
+      "unmatched": 48
+    },
+    ".sceStub.text.sceAtrac3plus": {
+      "bytes": 104,
+      "catalogued": 96,
+      "entries": 13,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 8,
+      "unmatched": 104
+    },
+    ".sceStub.text.sceAudio": {
+      "bytes": 88,
+      "catalogued": 56,
+      "entries": 11,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 32,
+      "unmatched": 88
+    },
+    ".sceStub.text.sceCtrl": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.sceDisplay": {
+      "bytes": 48,
+      "catalogued": 32,
+      "entries": 6,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 16,
+      "unmatched": 48
+    },
+    ".sceStub.text.sceGe_user": {
+      "bytes": 48,
+      "catalogued": 48,
+      "entries": 6,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 48
+    },
+    ".sceStub.text.sceMpeg": {
+      "bytes": 192,
+      "catalogued": 192,
+      "entries": 24,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 192
+    },
+    ".sceStub.text.sceNet": {
+      "bytes": 32,
+      "catalogued": 32,
+      "entries": 4,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 32
+    },
+    ".sceStub.text.sceNetAdhoc": {
+      "bytes": 112,
+      "catalogued": 112,
+      "entries": 14,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 112
+    },
+    ".sceStub.text.sceNetAdhocMatching": {
+      "bytes": 72,
+      "catalogued": 72,
+      "entries": 9,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 72
+    },
+    ".sceStub.text.sceNetAdhocctl": {
+      "bytes": 80,
+      "catalogued": 80,
+      "entries": 10,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 80
+    },
+    ".sceStub.text.scePower": {
+      "bytes": 24,
+      "catalogued": 24,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 24
+    },
+    ".sceStub.text.sceRtc": {
+      "bytes": 24,
+      "catalogued": 16,
+      "entries": 3,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 8,
+      "unmatched": 24
+    },
+    ".sceStub.text.sceSasCore": {
+      "bytes": 168,
+      "catalogued": 104,
+      "entries": 21,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 64,
+      "unmatched": 168
+    },
+    ".sceStub.text.sceSuspendForUser": {
+      "bytes": 40,
+      "catalogued": 40,
+      "entries": 5,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 40
+    },
+    ".sceStub.text.sceUmdUser": {
+      "bytes": 64,
+      "catalogued": 64,
+      "entries": 8,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 64
+    },
+    ".sceStub.text.sceUtility": {
+      "bytes": 104,
+      "catalogued": 104,
+      "entries": 13,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 104
+    },
+    ".sceStub.text.sceWlanDrv": {
+      "bytes": 8,
+      "catalogued": 8,
+      "entries": 1,
+      "matched": 0,
+      "unassigned": 0,
+      "uncatalogued": 0,
+      "unmatched": 8
+    },
+    ".text": {
+      "bytes": 3600156,
+      "catalogued": 3584320,
+      "entries": 10036,
+      "matched": 0,
+      "unassigned": 15836,
+      "uncatalogued": 15836,
+      "unmatched": 3600156
+    }
+  },
+  "unassigned_bytes": 15836,
+  "unassigned_runs": 425,
+  "unresolved_entries": 82,
+  "version": 1
+}

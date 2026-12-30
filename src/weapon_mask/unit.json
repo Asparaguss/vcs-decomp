@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "weaponClassAllowed": "0881e094"
+  },
+  "imports": {
+    "__ashldi3": "08b60e84",
+    "weaponBit": "08baa5d8",
+    "weaponFilter": "08baa5e0"
+  },
+  "profiles": {
+    "weapon.cpp": "gp"
+  },
+  "symbolic_review": [
+    "weaponClassAllowed"
+  ]
+}

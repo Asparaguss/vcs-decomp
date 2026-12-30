@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "detachEntry": "08b66170",
+    "findEntry": "08b66024",
+    "initQueue": "08b65ea0",
+    "insertEntry": "08b65ed0",
+    "lastEntry": "08807cd8",
+    "releaseQueue": "08b660d4"
+  },
+  "imports": {
+    "fillBytes": "08b5814c"
+  },
+  "profiles": {
+    "detach.cpp": "gp_mopt2",
+    "queue.cpp": "gp"
+  },
+  "symbolic_review": [
+    "initQueue",
+    "insertEntry",
+    "findEntry",
+    "releaseQueue",
+    "lastEntry",
+    "detachEntry"
+  ]
+}

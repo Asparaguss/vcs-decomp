@@ -1,0 +1,32 @@
+{
+  "functions": {
+    "clearClumpAnimations": "0886d420",
+    "deferMotionRelease": "0888feb4",
+    "dropClumpAnimations": "0886d43c",
+    "findRiderAnimation": "0886d4bc",
+    "onAnimationEnd": "088905f0",
+    "releasePendingMotion": "0888feec",
+    "setMotionRates": "088905c0",
+    "startMotion": "088905cc",
+    "synchronizeMotion": "0889057c"
+  },
+  "imports": {
+    "disposeMotion": "0888fe40",
+    "escapeStreamLock": "08bb01b8",
+    "seekRiderAnimation": "08890474"
+  },
+  "profiles": {
+    "list.cpp": "gp"
+  },
+  "symbolic_review": [
+    "clearClumpAnimations",
+    "dropClumpAnimations",
+    "findRiderAnimation",
+    "deferMotionRelease",
+    "releasePendingMotion",
+    "synchronizeMotion",
+    "setMotionRates",
+    "startMotion",
+    "onAnimationEnd"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "retireSlots": "08956690"
+  },
+  "imports": {
+    "appendPending": "08955020",
+    "releaseAlternate": "08956bb8"
+  },
+  "profiles": {
+    "retire.cpp": "stream_alias"
+  },
+  "symbolic_review": [
+    "retireSlots"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "functions": {
+    "actorClear280and894": "08808f04",
+    "actorVehicleModelSet": "089deaa8",
+    "playerInPreviousVehicle": "089e0474",
+    "playerVehicleKind3": "089df71c",
+    "playerVehicleKind4": "089df60c",
+    "playerVehicleKind5": "089df82c",
+    "playerVehicleKind5or3": "089dfa00",
+    "scriptVehicleKind4": "08ae5e80",
+    "vehicleFlagEc100": "08ae6114",
+    "vehicleHas675Bits": "08ae59a8",
+    "vehicleMatch675Bits": "08ae5b50"
+  },
+  "imports": {
+    "collectParameters_0886589c": "0886589c",
+    "findPlayerActor": "089474c4",
+    "isInVehicle": "08910b38",
+    "leaf_08b01e00": "08b01e00",
+    "objectPool_08badef8": "08badef8",
+    "objectPool_08badefc": "08badefc",
+    "previousVehicle": "08bb4068",
+    "resolveHandle_08b65c68": "08b65c68",
+    "resolveHandle_08b65cc4": "08b65cc4",
+    "scriptParameters_08bc7408": "08bc7408"
+  },
+  "profiles": {
+    "script_vehicle.cpp": "gp"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "balanceInsertion": "08b6a46c",
+    "insertSignedNode": "08b6a88c"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "leaf_08b6a6d4": "08b6a6d4",
+    "leaf_08b6a730": "08b6a730",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "insert.cpp": "gp"
+  },
+  "symbolic_review": []
+}

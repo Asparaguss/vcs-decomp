@@ -1,0 +1,33 @@
+{
+  "functions": {
+    "destroyPosition_08b6cb3c": "08b6cb3c",
+    "destroyPosition_08b6d37c": "08b6d37c",
+    "destroyPosition_08b6d4b8": "08b6d4b8",
+    "destroyPosition_08b6d794": "08b6d794",
+    "destroyPosition_08b6d984": "08b6d984",
+    "destroyPosition_08b6db40": "08b6db40",
+    "destroyPosition_08b7059c": "08b7059c",
+    "destroyPosition_08b72c8c": "08b72c8c"
+  },
+  "imports": {
+    "positionHeap": "08bc8e40",
+    "releaseImage": "08abe8f4",
+    "releaseMatrix": "089d89e0",
+    "vtable_08ba902c": "08ba902c",
+    "vtable_08ba903c": "08ba903c",
+    "vtable_08ba904c": "08ba904c",
+    "vtable_08ba905c": "08ba905c",
+    "vtable_08ba957c": "08ba957c",
+    "vtable_08ba975c": "08ba975c",
+    "vtable_08ba976c": "08ba976c",
+    "vtable_08ba983c": "08ba983c",
+    "vtable_08ba99b4": "08ba99b4",
+    "vtable_08ba9acc": "08ba9acc",
+    "vtable_08ba9b0c": "08ba9b0c",
+    "vtable_08ba9c9c": "08ba9c9c"
+  },
+  "profiles": {
+    "positions.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": []
+}

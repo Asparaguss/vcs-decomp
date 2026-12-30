@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "readArea": "08956e48"
+  },
+  "imports": {
+    "openArea": "08a3137c"
+  },
+  "profiles": {
+    "area.cpp": "stream"
+  },
+  "symbolic_review": [
+    "readArea"
+  ]
+}

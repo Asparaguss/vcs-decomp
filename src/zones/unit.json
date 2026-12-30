@@ -1,0 +1,42 @@
+{
+  "functions": {
+    "currentInteriorZone": "08aae644",
+    "forgetModelLevels": "08aadf38",
+    "setLinkedVisibility": "08aae764",
+    "updateFade": "08aafa6c",
+    "updateZones": "08aae3cc",
+    "zoneFlagsAt": "08aae51c"
+  },
+  "imports": {
+    "D_08bb3b5c": "08bb3b5c",
+    "D_08bb4574": "08bb4574",
+    "activePlayerPosition": "08960154",
+    "auxiliaryPool": "08badefc",
+    "cameraZoneFlags": "08bb456c",
+    "dummyPool": "08badf04",
+    "forgetField": "0887f6b4",
+    "frameCounter": "08bb3bb4",
+    "initModelManager": "08b65564",
+    "lastCameraZone": "08bb4564",
+    "member_08a1c648": "08a1c648",
+    "modelManager": "08bb342c",
+    "objectPool": "08badf00",
+    "playerZoneFlags": "08bb4570",
+    "releaseGeometry": "0887f4dc",
+    "releaseModelIndex": "0893edd4",
+    "resetModelTexture": "088df860",
+    "sceneCamera": "08bc7e30",
+    "updateCameraQuad": "08aaea14",
+    "zoneCount": "08bb4568",
+    "zones": "08bb4578"
+  },
+  "profiles": {
+    "zones.cpp": "gp"
+  },
+  "symbolic_review": [
+    "forgetModelLevels",
+    "zoneFlagsAt",
+    "currentInteriorZone",
+    "setLinkedVisibility"
+  ]
+}

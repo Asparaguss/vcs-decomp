@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "resetDisplayState": "088e02c8"
+  },
+  "imports": {
+    "copyList": "089645dc",
+    "defaultDither": "08b7bfc0",
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38",
+    "identity4x4": "08b7c000",
+    "writeAffineMatrix": "088e0004",
+    "writeDisplayProjection": "088e00a8"
+  },
+  "profiles": {
+    "reset.cpp": "gp"
+  },
+  "symbolic_review": [
+    "resetDisplayState"
+  ]
+}

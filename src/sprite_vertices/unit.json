@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "fillUvVertices": "08af4ee4",
+    "radarVertices": "08af4d64",
+    "setBoxVertices": "08af47c0",
+    "setQuadVertices": "08af49b4",
+    "setUvVertices": "08af4b70",
+    "setWhiteVertices": "08af4e54"
+  },
+  "imports": {
+    "radarVertexBuffer": "08bddfb0",
+    "screenScaleX": "08bb1f20",
+    "screenScaleY": "08bb1f24",
+    "spriteDepth": "08bb45dc"
+  },
+  "profiles": {
+    "sprite_vertices.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setBoxVertices",
+    "setQuadVertices",
+    "setUvVertices",
+    "radarVertices",
+    "fillUvVertices",
+    "setWhiteVertices"
+  ]
+}

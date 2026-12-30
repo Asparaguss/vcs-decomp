@@ -1,0 +1,35 @@
+{
+  "functions": {
+    "cameraZoneBit512": "08aae9a0",
+    "cameraZoneBit8": "08aae9c4",
+    "playerZoneBit1": "08aae8ec",
+    "playerZoneBit16": "08aae958",
+    "playerZoneBit2": "08aae910",
+    "playerZoneBit256": "08aae97c",
+    "playerZoneBit4": "08aae934",
+    "playerZoneBit8": "08aae9e8",
+    "setZones": "08aae3b0"
+  },
+  "imports": {
+    "D_08bb4574": "08bb4574",
+    "cameraZoneFlags": "08bb456c",
+    "lastCameraZone": "08bb4564",
+    "playerZoneFlags": "08bb4570",
+    "zoneCount": "08bb4568",
+    "zones": "08bb4578"
+  },
+  "profiles": {
+    "zone_queries.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setZones",
+    "playerZoneBit1",
+    "playerZoneBit2",
+    "playerZoneBit4",
+    "playerZoneBit16",
+    "playerZoneBit256",
+    "cameraZoneBit512",
+    "cameraZoneBit8",
+    "playerZoneBit8"
+  ]
+}

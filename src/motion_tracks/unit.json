@@ -1,0 +1,36 @@
+{
+  "functions": {
+    "allocateMotionTracks": "08890374",
+    "copyMotionData": "088902bc",
+    "copyMotionTrack": "08987e60",
+    "dropMotionTrack": "08987efc",
+    "releaseMotionTracks": "088903f4",
+    "resetMotionTrack": "08987ed8",
+    "residentTrack": "08988080",
+    "setAlternateTrack": "08988000",
+    "setPrimaryTrack": "08987f80"
+  },
+  "imports": {
+    "allocateAligned": "08abe63c",
+    "collisionHeap": "08bc7cf0",
+    "empty_0887f7e8": "0887f7e8",
+    "forgetField": "0887f6b4",
+    "mainHeap": "08bc6500",
+    "releaseImage": "08abe8f4",
+    "retainField": "0887f5e4"
+  },
+  "profiles": {
+    "tracks.cpp": "gp"
+  },
+  "symbolic_review": [
+    "copyMotionData",
+    "allocateMotionTracks",
+    "releaseMotionTracks",
+    "copyMotionTrack",
+    "resetMotionTrack",
+    "dropMotionTrack",
+    "setPrimaryTrack",
+    "residentTrack",
+    "setAlternateTrack"
+  ]
+}

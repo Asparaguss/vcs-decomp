@@ -1,0 +1,32 @@
+{
+  "functions": {
+    "delayedX": "0898c4ec",
+    "delayedY": "0898c578",
+    "heldLeft": "0898bc8c",
+    "heldRight": "0898bcac",
+    "heldUp": "0898bc4c",
+    "jumpHeld": "0898bc6c",
+    "previousStickX": "0898bbcc",
+    "previousStickY": "0898bc0c",
+    "stickX": "0898bb4c",
+    "stickY": "0898bb8c"
+  },
+  "imports": {
+    "D_08bade60": "08bade60"
+  },
+  "profiles": {
+    "stick.cpp": "gp"
+  },
+  "symbolic_review": [
+    "stickX",
+    "stickY",
+    "previousStickX",
+    "previousStickY",
+    "heldUp",
+    "jumpHeld",
+    "heldLeft",
+    "heldRight",
+    "delayedX",
+    "delayedY"
+  ]
+}

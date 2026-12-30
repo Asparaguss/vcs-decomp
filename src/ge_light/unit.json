@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "setDisplayLight": "088dfb74",
+    "setDisplayLightColor": "088dfdd4"
+  },
+  "imports": {},
+  "profiles": {
+    "lights.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setDisplayLight",
+    "setDisplayLightColor"
+  ]
+}

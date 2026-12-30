@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "installImage": "08ad66d8"
+  },
+  "imports": {
+    "adjustImageCharge": "08ad6f80",
+    "admitVehicle": "08ad64a0",
+    "entryAt": "08ad3f30",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "receiveAnimation": "08ad6cac",
+    "receiveCollision": "08ad6b74",
+    "receiveModel": "08ad691c",
+    "receiveTexture": "08ad6ae8"
+  },
+  "profiles": {
+    "image_install.cpp": "gp_constp0"
+  },
+  "symbolic_review": [
+    "installImage"
+  ]
+}

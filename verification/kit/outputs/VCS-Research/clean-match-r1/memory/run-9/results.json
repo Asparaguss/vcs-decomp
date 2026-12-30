@@ -1,0 +1,2501 @@
+{
+  "stock": "85c5e172fa0207086b72a37649e9a10d47845f0866b0dee179c48d930e43d17f",
+  "compiler": "0d10a4b387e45b62369eea21b6693fc5517335033bf65e65aa7b543a916f4d6d",
+  "objdiff": "dd12dfb5e9e94a7f6c949a37e1815963cf2cffe4c87b4999b7ebc8c15b398a1f",
+  "profiles": {
+    "O2": {
+      "flags": [
+        "-O2"
+      ],
+      "objects": {
+        "tree.o": "6800f4a5e42004724a77e1c7d4106b7ab7a2d9f698f522c98ef34e66fa41dbb1",
+        "requests.o": "52bf0554810da5e8d50e0231276560fe0802a7e71676209f77697dce95093b48",
+        "pages.o": "65b4b618dbba4b4e1c6c1ee28d99d11124b0f815d73a11d2f7e8a9ce28848c27",
+        "blocks.o": "9ef5df0e50fac3f9feb092e493a9ce6006896456909c9c82330bde3c4a511f1c"
+      },
+      "symbols": {
+        "reservePages": {
+          "address": "08abf110",
+          "bytes": 232,
+          "compiled": 240,
+          "profile": "O2",
+          "object": "pages.o",
+          "objdiff": 29.568966,
+          "body_sha": "0fe4f29f1e57bbddc7b10337ec1babf8c69b9be3f8046fc0042c29b10cf7db3b",
+          "prx_sha": "9cb25fe914748cd4c637cad5cecefddde99bb70581a43d6ed6c9f8275509317f",
+          "live_sha": "0f1a984f0e9ed31e27e6b37cce02aaf634993d8c69d239278c146c0f2ccfede0",
+          "relocations": [
+            [
+              100,
+              4,
+              "trimTail"
+            ]
+          ],
+          "required": [
+            [
+              108,
+              4,
+              "trimTail"
+            ]
+          ],
+          "changed_words": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "trimTail": {
+          "address": "08abf1f8",
+          "bytes": 112,
+          "compiled": 112,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 81.42857,
+          "body_sha": "0f6f87888375f082b9f3233fac3679eb345ba2c8d9ceff7e489bf4cd08c87f19",
+          "prx_sha": "26541cc48c1eef46998e535646c9ad84ea0726b886710c2ccf8db88b4e07373c",
+          "live_sha": "26541cc48c1eef46998e535646c9ad84ea0726b886710c2ccf8db88b4e07373c",
+          "relocations": [],
+          "required": [],
+          "changed_words": [
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            108
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "primePool": {
+          "address": "08abf268",
+          "bytes": 112,
+          "compiled": 112,
+          "profile": "O2",
+          "object": "pages.o",
+          "objdiff": 70.71429,
+          "body_sha": "53a00937d787301abe71e7c470bafddaaa54328b2f6fcd1c4f99bfcf6fb73f3e",
+          "prx_sha": "c2a9619b512e796ce9d485002b6d40827aaf7b31cdacb14727cf8fa99fc79782",
+          "live_sha": "1f19ae3a04a83a1bd1e1688f9414ac77d9e5b129e96b7ba9d39913426e86a746",
+          "relocations": [
+            [
+              68,
+              4,
+              "reservePages"
+            ],
+            [
+              84,
+              4,
+              "chainPages"
+            ]
+          ],
+          "required": [
+            [
+              76,
+              4,
+              "reservePages"
+            ],
+            [
+              92,
+              4,
+              "chainPages"
+            ]
+          ],
+          "changed_words": [
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "unchargedSpace": {
+          "address": "08abf2d8",
+          "bytes": 24,
+          "compiled": 24,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "dfdbe7a3b2c8a5dcc338dd995bd19b9267378caabccd5f6334b647078b30d534",
+          "prx_sha": "dfdbe7a3b2c8a5dcc338dd995bd19b9267378caabccd5f6334b647078b30d534",
+          "live_sha": "dfdbe7a3b2c8a5dcc338dd995bd19b9267378caabccd5f6334b647078b30d534",
+          "relocations": [],
+          "required": [],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": true,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "largestSpace": {
+          "address": "08abf2f0",
+          "bytes": 52,
+          "compiled": 52,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "3c2291ef3f1f3c1adc7fdf66c74671eb24eff1438206ab7fd642325fdcd43d7e",
+          "prx_sha": "2ee05bf683e1112e62d044c69cb6f1b7007f4cf8071745b2fa5649eec3699901",
+          "live_sha": "bfce44be197b2eef682893a1a169ca04e578fb57a53d6462b348ed0583464ba9",
+          "relocations": [
+            [
+              20,
+              4,
+              "rightmostBlock"
+            ]
+          ],
+          "required": [
+            [
+              20,
+              4,
+              "rightmostBlock"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "setFallback": {
+          "address": "08abf324",
+          "bytes": 36,
+          "compiled": 32,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 37.77778,
+          "body_sha": "61beca5d862e04cca034331fc1e9585872096de44ebf569c872003ead6d32403",
+          "prx_sha": "f12b44aa639417be1fbd04c58251df174ca7170e222e337468e6bc98612f9648",
+          "live_sha": "3dc2aec772f6c4f7c01c2cb5c74c2606d6687c2b0bfc5a750ef4450aeb77322e",
+          "relocations": [
+            [
+              4,
+              5,
+              "defaultReclaim"
+            ],
+            [
+              16,
+              6,
+              "defaultReclaim"
+            ]
+          ],
+          "required": [
+            [
+              16,
+              5,
+              "defaultReclaim"
+            ],
+            [
+              20,
+              6,
+              "defaultReclaim"
+            ]
+          ],
+          "changed_words": [
+            0,
+            4,
+            8,
+            16,
+            20,
+            24,
+            28
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "reserveBlock": {
+          "address": "08abf3bc",
+          "bytes": 176,
+          "compiled": 192,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 69.22727,
+          "body_sha": "595e2f0a224acd19ed896311509f460c69882f7b862208bb3f41e12969adc32b",
+          "prx_sha": "3b27a233fa454fc0b8131d6397cd212af0ed38f398710178c03f42139da53398",
+          "live_sha": "3b2ff8a36b8b618e6a9db7912b0c53a0bd9a4ecabe3781be3e7273fe501d71a4",
+          "relocations": [
+            [
+              40,
+              4,
+              "searchSpan"
+            ],
+            [
+              64,
+              4,
+              "claimSpan"
+            ],
+            [
+              100,
+              4,
+              "fillBytes"
+            ]
+          ],
+          "required": [
+            [
+              40,
+              4,
+              "searchSpan"
+            ],
+            [
+              68,
+              4,
+              "claimSpan"
+            ],
+            [
+              104,
+              4,
+              "fillBytes"
+            ]
+          ],
+          "changed_words": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            28,
+            36,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "reserveAligned": {
+          "address": "08abf46c",
+          "bytes": 268,
+          "compiled": 284,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 55.46269,
+          "body_sha": "5f9fe66cabe3996d31f46268665f5e1ee051dc1596d50d686e5d33a45464e7c3",
+          "prx_sha": "5306dd2239843c1b89fa9840fa37ead75fe1afcde20307fa139db2e910bab4ff",
+          "live_sha": "642ae7fcac094d3a06690055256cf8063d486cb3a0b166411ba3ded277593f06",
+          "relocations": [
+            [
+              52,
+              4,
+              "searchSpan"
+            ],
+            [
+              140,
+              4,
+              "claimAligned"
+            ]
+          ],
+          "required": [
+            [
+              48,
+              4,
+              "searchSpan"
+            ],
+            [
+              144,
+              4,
+              "claimAligned"
+            ]
+          ],
+          "changed_words": [
+            4,
+            8,
+            12,
+            16,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244,
+            248,
+            252,
+            256,
+            260,
+            264
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "startRegion": {
+          "address": "08abf578",
+          "bytes": 144,
+          "compiled": 140,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 95.55556,
+          "body_sha": "24e24d8e0e30602d58ad0beb72ec2bccf9a07241b509f3b4e0210c4b9a17e994",
+          "prx_sha": "d429d726cb6c518a5c4b9f9bf8656200dc155fcff7eca79c30aec5887de03b2e",
+          "live_sha": "d429d726cb6c518a5c4b9f9bf8656200dc155fcff7eca79c30aec5887de03b2e",
+          "relocations": [],
+          "required": [],
+          "changed_words": [
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "searchSpan": {
+          "address": "08abf608",
+          "bytes": 180,
+          "compiled": 152,
+          "profile": "O2",
+          "object": "tree.o",
+          "objdiff": 70.22222,
+          "body_sha": "0ef3016326c1df205c1cc95d8079285bbd6b0c9e677ce807e25f1e475fb1baec",
+          "prx_sha": "f3de805f94c381008133788305b9142533c63b1ee0b3e59b703f89128afd5fdd",
+          "live_sha": "f3de805f94c381008133788305b9142533c63b1ee0b3e59b703f89128afd5fdd",
+          "relocations": [],
+          "required": [],
+          "changed_words": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "rightmostBlock": {
+          "address": "08abf6bc",
+          "bytes": 40,
+          "compiled": 40,
+          "profile": "O2",
+          "object": "tree.o",
+          "objdiff": 88.0,
+          "body_sha": "a6176050d2f99bb48c276682ee2a7a540ddf708cdfe4fa35a755b3d2a813d9c2",
+          "prx_sha": "ac76a54c2a0f7d498966757a269b1e28348d84458ca04ccae83e3308bd31322d",
+          "live_sha": "ac76a54c2a0f7d498966757a269b1e28348d84458ca04ccae83e3308bd31322d",
+          "relocations": [],
+          "required": [],
+          "changed_words": [
+            24,
+            28
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "claimSpan": {
+          "address": "08abf6e4",
+          "bytes": 204,
+          "compiled": 204,
+          "profile": "O2",
+          "object": "pages.o",
+          "objdiff": 93.62745,
+          "body_sha": "aa120a2f501a70ab5ea595d56ce65d19168d409898f5fbb928d86f01a3bd269d",
+          "prx_sha": "6a75c832f421eb2ce2b84cfe20cfa85103045aee870c86250347c6165b4a1547",
+          "live_sha": "0c558a78deecbc58ef349634b3d426d836d9786227e4706834c21b19817b21a0",
+          "relocations": [
+            [
+              28,
+              4,
+              "detachSpan"
+            ],
+            [
+              156,
+              4,
+              "splitSpan"
+            ],
+            [
+              168,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "required": [
+            [
+              28,
+              4,
+              "detachSpan"
+            ],
+            [
+              156,
+              4,
+              "splitSpan"
+            ],
+            [
+              168,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "changed_words": [
+            48,
+            52,
+            60,
+            104,
+            108
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "claimAligned": {
+          "address": "08abf7b0",
+          "bytes": 260,
+          "compiled": 308,
+          "profile": "O2",
+          "object": "blocks.o",
+          "objdiff": 29.076923,
+          "body_sha": "ae037edda04bc4ef3f57064a0bffe0feb83aba8d3d520d4210a83517dfdcf716",
+          "prx_sha": "9d46abd7e4044790316eacd2c5fc764ded5f081467fbcfbc78ff55b0f234dd98",
+          "live_sha": "8b587ef3a39d9976dc538b6f4f8327366418377f3bbf4887424e75cf562bea0e",
+          "relocations": [
+            [
+              80,
+              4,
+              "splitSpan"
+            ],
+            [
+              100,
+              4,
+              "claimSpan"
+            ],
+            [
+              148,
+              4,
+              "claimSpan"
+            ],
+            [
+              192,
+              4,
+              "spanMarker"
+            ],
+            [
+              224,
+              4,
+              "spanMarker"
+            ],
+            [
+              248,
+              4,
+              "splitSpan"
+            ],
+            [
+              268,
+              4,
+              "claimSpan"
+            ]
+          ],
+          "required": [
+            [
+              68,
+              4,
+              "splitSpan"
+            ],
+            [
+              92,
+              4,
+              "claimSpan"
+            ],
+            [
+              108,
+              4,
+              "claimSpan"
+            ],
+            [
+              140,
+              4,
+              "spanMarker"
+            ],
+            [
+              176,
+              4,
+              "spanMarker"
+            ],
+            [
+              208,
+              4,
+              "splitSpan"
+            ],
+            [
+              228,
+              4,
+              "claimSpan"
+            ]
+          ],
+          "changed_words": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244,
+            248,
+            252,
+            256
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "releaseSpan": {
+          "address": "08abf8b4",
+          "bytes": 412,
+          "compiled": 404,
+          "profile": "O2",
+          "object": "blocks.o",
+          "objdiff": 96.8932,
+          "body_sha": "7faf99d5f3e34584bfae298fdbc7533116d9f9c82c3b7591e86af6f93c131bfa",
+          "prx_sha": "1db4e4ea2cead0fcd0cf254edf75bc77a945c34999ef6075b3c1819d5d4ebb30",
+          "live_sha": "0e5accf63d27c5668d4cd323c6d8d245d8f64068224b98854ae47830bee9caa7",
+          "relocations": [
+            [
+              36,
+              4,
+              "spanMarker"
+            ],
+            [
+              112,
+              4,
+              "joinRight"
+            ],
+            [
+              276,
+              4,
+              "detachSpan"
+            ],
+            [
+              288,
+              4,
+              "insertSpan"
+            ],
+            [
+              300,
+              4,
+              "spanMarker"
+            ],
+            [
+              352,
+              4,
+              "insertSpan"
+            ],
+            [
+              364,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "required": [
+            [
+              36,
+              4,
+              "spanMarker"
+            ],
+            [
+              112,
+              4,
+              "joinRight"
+            ],
+            [
+              276,
+              4,
+              "detachSpan"
+            ],
+            [
+              288,
+              4,
+              "insertSpan"
+            ],
+            [
+              300,
+              4,
+              "spanMarker"
+            ],
+            [
+              360,
+              4,
+              "insertSpan"
+            ],
+            [
+              372,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "changed_words": [
+            180,
+            184,
+            308,
+            316,
+            320,
+            324,
+            328,
+            332,
+            336,
+            340,
+            344,
+            348,
+            352,
+            356,
+            360,
+            364,
+            368,
+            372,
+            376,
+            380,
+            384,
+            388,
+            392,
+            396,
+            400
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "splitSpan": {
+          "address": "08abfa50",
+          "bytes": 436,
+          "compiled": 412,
+          "profile": "O2",
+          "object": "blocks.o",
+          "objdiff": 81.082565,
+          "body_sha": "05d2ac336dab1184d9282e43bd903fa7ac0d9ba825e0917f8b9b44d0f6aa460c",
+          "prx_sha": "dd26c3bdac974fd91628ac5f0d33678365aae6d7b8e3834d655dd355df614c34",
+          "live_sha": "7d656f05ff033c5ebe41bf21d6e798fb2afb1bade7480e6235022e6bf6fdd807",
+          "relocations": [
+            [
+              132,
+              4,
+              "joinRight"
+            ],
+            [
+              192,
+              4,
+              "detachSpan"
+            ],
+            [
+              340,
+              4,
+              "insertSpan"
+            ],
+            [
+              372,
+              4,
+              "insertSpan"
+            ]
+          ],
+          "required": [
+            [
+              152,
+              4,
+              "joinRight"
+            ],
+            [
+              212,
+              4,
+              "detachSpan"
+            ],
+            [
+              360,
+              4,
+              "insertSpan"
+            ],
+            [
+              396,
+              4,
+              "insertSpan"
+            ]
+          ],
+          "changed_words": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            52,
+            56,
+            60,
+            64,
+            72,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244,
+            248,
+            252,
+            256,
+            260,
+            264,
+            268,
+            272,
+            276,
+            280,
+            284,
+            288,
+            292,
+            296,
+            300,
+            304,
+            308,
+            312,
+            316,
+            320,
+            324,
+            328,
+            332,
+            336,
+            340,
+            344,
+            348,
+            352,
+            356,
+            360,
+            364,
+            368,
+            372,
+            376,
+            380,
+            384,
+            388,
+            392,
+            396,
+            400,
+            404,
+            408
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "joinRight": {
+          "address": "08abfc0c",
+          "bytes": 200,
+          "compiled": 196,
+          "profile": "O2",
+          "object": "pages.o",
+          "objdiff": 85.9,
+          "body_sha": "c9fe0711b52c0ea0512086b7ced5eacd7f54fef7234dc677f3acb4b86f190e23",
+          "prx_sha": "8e2f93c0549f87c2004d01d3afb8f3fe5d00fbb10b4a1589815189a1de42a732",
+          "live_sha": "2b10c58cc06883860d526bfb4605199c6ff0454028bab593b58701adabaa72a8",
+          "relocations": [
+            [
+              176,
+              4,
+              "detachSpan"
+            ]
+          ],
+          "required": [
+            [
+              180,
+              4,
+              "detachSpan"
+            ]
+          ],
+          "changed_words": [
+            80,
+            84,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "insertSpan": {
+          "address": "08abfcd4",
+          "bytes": 152,
+          "compiled": 128,
+          "profile": "O2",
+          "object": "tree.o",
+          "objdiff": 45.973682,
+          "body_sha": "f55aa19a6f11b00e2ecd3928b4bacfa22045e788808878b3ef2b6ad15ab8f736",
+          "prx_sha": "d074206f4326622b1b39fb4e10161a776c26e4c2a7fd58c7b505b12fb4f33ce0",
+          "live_sha": "d074206f4326622b1b39fb4e10161a776c26e4c2a7fd58c7b505b12fb4f33ce0",
+          "relocations": [],
+          "required": [],
+          "changed_words": [
+            12,
+            16,
+            28,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "detachSpan": {
+          "address": "08abfd6c",
+          "bytes": 232,
+          "compiled": 224,
+          "profile": "O2",
+          "object": "tree.o",
+          "objdiff": 77.62069,
+          "body_sha": "3b0a29c5467898d6ad81347e81330c41e706363d4c1b74d56267abc3f3a1f9ce",
+          "prx_sha": "f68f73307b2a5d22b3f7546840c9d5b9ac0657896043eec57312c9b8cb0dd84c",
+          "live_sha": "f68f73307b2a5d22b3f7546840c9d5b9ac0657896043eec57312c9b8cb0dd84c",
+          "relocations": [],
+          "required": [],
+          "changed_words": [
+            16,
+            32,
+            40,
+            44,
+            60,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "initMain": {
+          "address": "08abfe54",
+          "bytes": 44,
+          "compiled": 44,
+          "profile": "O2",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "5fb57dd209028632d4dccad33fdb6c40e92632ffdc6fc868e807b7c9b1693bad",
+          "prx_sha": "5d823d72b8c74d5a766debfab177c834eb02f40ef4715e07fb34d7f845d3997d",
+          "live_sha": "657d398bfb4102391f8b185c62ef6b1e29c844598184e782c7bb87516890a838",
+          "relocations": [
+            [
+              12,
+              5,
+              "mainHeap"
+            ],
+            [
+              16,
+              6,
+              "mainHeap"
+            ],
+            [
+              24,
+              4,
+              "initPartition"
+            ]
+          ],
+          "required": [
+            [
+              12,
+              5,
+              "mainHeap"
+            ],
+            [
+              16,
+              6,
+              "mainHeap"
+            ],
+            [
+              24,
+              4,
+              "initPartition"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        }
+      }
+    },
+    "debug": {
+      "flags": [
+        "-O2",
+        "-g"
+      ],
+      "objects": {
+        "tree.o": "839c18672b83b091dfd17fd11ea6f262931d8c0e12168d10026d0d9a128fbaab",
+        "requests.o": "f0da882479b4727cbdab508f1d54d66aef0805aa7ce13ec2575b37ed9de5f572",
+        "pages.o": "7652e1d4d73db4d62bbeed3c6a75343ce96023c12d6c34716135ed9ba4da26a6",
+        "blocks.o": "2582758cd271ee3f0ba6527f48c7b460e0b84eb85d85b7e1d4c0d464fea2ec02"
+      },
+      "symbols": {
+        "reservePages": {
+          "address": "08abf110",
+          "bytes": 232,
+          "compiled": 232,
+          "profile": "debug",
+          "object": "pages.o",
+          "objdiff": 40.224136,
+          "body_sha": "0de21c6f2f3dcdca4246697e8840e71c2aa1b1284bbf5f72132f21c9a1be552e",
+          "prx_sha": "9cb25fe914748cd4c637cad5cecefddde99bb70581a43d6ed6c9f8275509317f",
+          "live_sha": "0f1a984f0e9ed31e27e6b37cce02aaf634993d8c69d239278c146c0f2ccfede0",
+          "relocations": [
+            [
+              104,
+              4,
+              "trimTail"
+            ]
+          ],
+          "required": [
+            [
+              108,
+              4,
+              "trimTail"
+            ]
+          ],
+          "changed_words": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "trimTail": {
+          "address": "08abf1f8",
+          "bytes": 112,
+          "compiled": 112,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "26541cc48c1eef46998e535646c9ad84ea0726b886710c2ccf8db88b4e07373c",
+          "prx_sha": "26541cc48c1eef46998e535646c9ad84ea0726b886710c2ccf8db88b4e07373c",
+          "live_sha": "26541cc48c1eef46998e535646c9ad84ea0726b886710c2ccf8db88b4e07373c",
+          "relocations": [],
+          "required": [],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": true,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "primePool": {
+          "address": "08abf268",
+          "bytes": 112,
+          "compiled": 116,
+          "profile": "debug",
+          "object": "pages.o",
+          "objdiff": 74.28571,
+          "body_sha": "cf39a1573c0a6e96e4ddcd89a68b427a30860ec3390a8b87ef9997a29f9e5020",
+          "prx_sha": "c2a9619b512e796ce9d485002b6d40827aaf7b31cdacb14727cf8fa99fc79782",
+          "live_sha": "1f19ae3a04a83a1bd1e1688f9414ac77d9e5b129e96b7ba9d39913426e86a746",
+          "relocations": [
+            [
+              72,
+              4,
+              "reservePages"
+            ],
+            [
+              88,
+              4,
+              "chainPages"
+            ]
+          ],
+          "required": [
+            [
+              76,
+              4,
+              "reservePages"
+            ],
+            [
+              92,
+              4,
+              "chainPages"
+            ]
+          ],
+          "changed_words": [
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "unchargedSpace": {
+          "address": "08abf2d8",
+          "bytes": 24,
+          "compiled": 24,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "dfdbe7a3b2c8a5dcc338dd995bd19b9267378caabccd5f6334b647078b30d534",
+          "prx_sha": "dfdbe7a3b2c8a5dcc338dd995bd19b9267378caabccd5f6334b647078b30d534",
+          "live_sha": "dfdbe7a3b2c8a5dcc338dd995bd19b9267378caabccd5f6334b647078b30d534",
+          "relocations": [],
+          "required": [],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": true,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "largestSpace": {
+          "address": "08abf2f0",
+          "bytes": 52,
+          "compiled": 52,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "3c2291ef3f1f3c1adc7fdf66c74671eb24eff1438206ab7fd642325fdcd43d7e",
+          "prx_sha": "2ee05bf683e1112e62d044c69cb6f1b7007f4cf8071745b2fa5649eec3699901",
+          "live_sha": "bfce44be197b2eef682893a1a169ca04e578fb57a53d6462b348ed0583464ba9",
+          "relocations": [
+            [
+              20,
+              4,
+              "rightmostBlock"
+            ]
+          ],
+          "required": [
+            [
+              20,
+              4,
+              "rightmostBlock"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "setFallback": {
+          "address": "08abf324",
+          "bytes": 36,
+          "compiled": 36,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "8d6a06e07e85bab049c116c01581a569fb8b8df4ae49212992f7faead9e11884",
+          "prx_sha": "f12b44aa639417be1fbd04c58251df174ca7170e222e337468e6bc98612f9648",
+          "live_sha": "3dc2aec772f6c4f7c01c2cb5c74c2606d6687c2b0bfc5a750ef4450aeb77322e",
+          "relocations": [
+            [
+              16,
+              5,
+              "defaultReclaim"
+            ],
+            [
+              20,
+              6,
+              "defaultReclaim"
+            ]
+          ],
+          "required": [
+            [
+              16,
+              5,
+              "defaultReclaim"
+            ],
+            [
+              20,
+              6,
+              "defaultReclaim"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "reserveBlock": {
+          "address": "08abf3bc",
+          "bytes": 176,
+          "compiled": 176,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "a40d8587414c9f9f8eb71db944c5348a87fd66497c32c6a65c3f3cac4c0deff7",
+          "prx_sha": "3b27a233fa454fc0b8131d6397cd212af0ed38f398710178c03f42139da53398",
+          "live_sha": "3b2ff8a36b8b618e6a9db7912b0c53a0bd9a4ecabe3781be3e7273fe501d71a4",
+          "relocations": [
+            [
+              40,
+              4,
+              "searchSpan"
+            ],
+            [
+              68,
+              4,
+              "claimSpan"
+            ],
+            [
+              104,
+              4,
+              "fillBytes"
+            ]
+          ],
+          "required": [
+            [
+              40,
+              4,
+              "searchSpan"
+            ],
+            [
+              68,
+              4,
+              "claimSpan"
+            ],
+            [
+              104,
+              4,
+              "fillBytes"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "reserveAligned": {
+          "address": "08abf46c",
+          "bytes": 268,
+          "compiled": 268,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 90.64179,
+          "body_sha": "33c716ff220d5763fd9f7f2c04b257406ab557ce439fc4ee87df9cba4e9f8cff",
+          "prx_sha": "5306dd2239843c1b89fa9840fa37ead75fe1afcde20307fa139db2e910bab4ff",
+          "live_sha": "642ae7fcac094d3a06690055256cf8063d486cb3a0b166411ba3ded277593f06",
+          "relocations": [
+            [
+              52,
+              4,
+              "searchSpan"
+            ],
+            [
+              144,
+              4,
+              "claimAligned"
+            ]
+          ],
+          "required": [
+            [
+              48,
+              4,
+              "searchSpan"
+            ],
+            [
+              144,
+              4,
+              "claimAligned"
+            ]
+          ],
+          "changed_words": [
+            8,
+            12,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244,
+            248,
+            252
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "startRegion": {
+          "address": "08abf578",
+          "bytes": 144,
+          "compiled": 144,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "d429d726cb6c518a5c4b9f9bf8656200dc155fcff7eca79c30aec5887de03b2e",
+          "prx_sha": "d429d726cb6c518a5c4b9f9bf8656200dc155fcff7eca79c30aec5887de03b2e",
+          "live_sha": "d429d726cb6c518a5c4b9f9bf8656200dc155fcff7eca79c30aec5887de03b2e",
+          "relocations": [],
+          "required": [],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": true,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "searchSpan": {
+          "address": "08abf608",
+          "bytes": 180,
+          "compiled": 184,
+          "profile": "debug",
+          "object": "tree.o",
+          "objdiff": 96.77778,
+          "body_sha": "c15ded7f817dd644da84753ec458e86f64093eb2c33c7da6e24a328b7d1e17ad",
+          "prx_sha": "f3de805f94c381008133788305b9142533c63b1ee0b3e59b703f89128afd5fdd",
+          "live_sha": "f3de805f94c381008133788305b9142533c63b1ee0b3e59b703f89128afd5fdd",
+          "relocations": [],
+          "required": [],
+          "changed_words": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "rightmostBlock": {
+          "address": "08abf6bc",
+          "bytes": 40,
+          "compiled": 40,
+          "profile": "debug",
+          "object": "tree.o",
+          "objdiff": 100.0,
+          "body_sha": "ac76a54c2a0f7d498966757a269b1e28348d84458ca04ccae83e3308bd31322d",
+          "prx_sha": "ac76a54c2a0f7d498966757a269b1e28348d84458ca04ccae83e3308bd31322d",
+          "live_sha": "ac76a54c2a0f7d498966757a269b1e28348d84458ca04ccae83e3308bd31322d",
+          "relocations": [],
+          "required": [],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": true,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "claimSpan": {
+          "address": "08abf6e4",
+          "bytes": 204,
+          "compiled": 204,
+          "profile": "debug",
+          "object": "pages.o",
+          "objdiff": 100.0,
+          "body_sha": "14f0550df2cd988fd97a1fe0ee5e3af2444c50d8d11a240b23ceeadcb7a8a178",
+          "prx_sha": "6a75c832f421eb2ce2b84cfe20cfa85103045aee870c86250347c6165b4a1547",
+          "live_sha": "0c558a78deecbc58ef349634b3d426d836d9786227e4706834c21b19817b21a0",
+          "relocations": [
+            [
+              28,
+              4,
+              "detachSpan"
+            ],
+            [
+              156,
+              4,
+              "splitSpan"
+            ],
+            [
+              168,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "required": [
+            [
+              28,
+              4,
+              "detachSpan"
+            ],
+            [
+              156,
+              4,
+              "splitSpan"
+            ],
+            [
+              168,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "claimAligned": {
+          "address": "08abf7b0",
+          "bytes": 260,
+          "compiled": 260,
+          "profile": "debug",
+          "object": "blocks.o",
+          "objdiff": 43.846153,
+          "body_sha": "5acf22b4dada5433508b3e62cf5ace249557bc5d98e7548827a7a0066cc9fdaf",
+          "prx_sha": "9d46abd7e4044790316eacd2c5fc764ded5f081467fbcfbc78ff55b0f234dd98",
+          "live_sha": "8b587ef3a39d9976dc538b6f4f8327366418377f3bbf4887424e75cf562bea0e",
+          "relocations": [
+            [
+              80,
+              4,
+              "splitSpan"
+            ],
+            [
+              100,
+              4,
+              "claimSpan"
+            ],
+            [
+              124,
+              4,
+              "claimSpan"
+            ],
+            [
+              144,
+              4,
+              "spanMarker"
+            ],
+            [
+              176,
+              4,
+              "spanMarker"
+            ],
+            [
+              200,
+              4,
+              "splitSpan"
+            ],
+            [
+              220,
+              4,
+              "claimSpan"
+            ]
+          ],
+          "required": [
+            [
+              68,
+              4,
+              "splitSpan"
+            ],
+            [
+              92,
+              4,
+              "claimSpan"
+            ],
+            [
+              108,
+              4,
+              "claimSpan"
+            ],
+            [
+              140,
+              4,
+              "spanMarker"
+            ],
+            [
+              176,
+              4,
+              "spanMarker"
+            ],
+            [
+              208,
+              4,
+              "splitSpan"
+            ],
+            [
+              228,
+              4,
+              "claimSpan"
+            ]
+          ],
+          "changed_words": [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            164,
+            168,
+            172,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "releaseSpan": {
+          "address": "08abf8b4",
+          "bytes": 412,
+          "compiled": 412,
+          "profile": "debug",
+          "object": "blocks.o",
+          "objdiff": 100.0,
+          "body_sha": "364dd859c458589f71bfda3856d7b0b403f96d179b1ee97db3c7c5ac47f993c5",
+          "prx_sha": "1db4e4ea2cead0fcd0cf254edf75bc77a945c34999ef6075b3c1819d5d4ebb30",
+          "live_sha": "0e5accf63d27c5668d4cd323c6d8d245d8f64068224b98854ae47830bee9caa7",
+          "relocations": [
+            [
+              36,
+              4,
+              "spanMarker"
+            ],
+            [
+              112,
+              4,
+              "joinRight"
+            ],
+            [
+              276,
+              4,
+              "detachSpan"
+            ],
+            [
+              288,
+              4,
+              "insertSpan"
+            ],
+            [
+              300,
+              4,
+              "spanMarker"
+            ],
+            [
+              360,
+              4,
+              "insertSpan"
+            ],
+            [
+              372,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "required": [
+            [
+              36,
+              4,
+              "spanMarker"
+            ],
+            [
+              112,
+              4,
+              "joinRight"
+            ],
+            [
+              276,
+              4,
+              "detachSpan"
+            ],
+            [
+              288,
+              4,
+              "insertSpan"
+            ],
+            [
+              300,
+              4,
+              "spanMarker"
+            ],
+            [
+              360,
+              4,
+              "insertSpan"
+            ],
+            [
+              372,
+              4,
+              "spanMarker"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "splitSpan": {
+          "address": "08abfa50",
+          "bytes": 436,
+          "compiled": 452,
+          "profile": "debug",
+          "object": "blocks.o",
+          "objdiff": 90.13761,
+          "body_sha": "569c4b6d7d16955f94830e215961cb8e7ee4018aa91952768fa91c9170d480d2",
+          "prx_sha": "dd26c3bdac974fd91628ac5f0d33678365aae6d7b8e3834d655dd355df614c34",
+          "live_sha": "7d656f05ff033c5ebe41bf21d6e798fb2afb1bade7480e6235022e6bf6fdd807",
+          "relocations": [
+            [
+              152,
+              4,
+              "joinRight"
+            ],
+            [
+              228,
+              4,
+              "detachSpan"
+            ],
+            [
+              376,
+              4,
+              "insertSpan"
+            ],
+            [
+              412,
+              4,
+              "insertSpan"
+            ]
+          ],
+          "required": [
+            [
+              152,
+              4,
+              "joinRight"
+            ],
+            [
+              212,
+              4,
+              "detachSpan"
+            ],
+            [
+              360,
+              4,
+              "insertSpan"
+            ],
+            [
+              396,
+              4,
+              "insertSpan"
+            ]
+          ],
+          "changed_words": [
+            72,
+            96,
+            144,
+            176,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244,
+            248,
+            252,
+            256,
+            260,
+            264,
+            268,
+            272,
+            276,
+            280,
+            284,
+            288,
+            292,
+            296,
+            300,
+            304,
+            308,
+            312,
+            316,
+            320,
+            324,
+            328,
+            332,
+            336,
+            340,
+            344,
+            348,
+            352,
+            356,
+            360,
+            364,
+            368,
+            372,
+            376,
+            380,
+            384,
+            388,
+            392,
+            396,
+            400,
+            404,
+            408,
+            412,
+            416,
+            420,
+            424,
+            428,
+            432
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "joinRight": {
+          "address": "08abfc0c",
+          "bytes": 200,
+          "compiled": 196,
+          "profile": "debug",
+          "object": "pages.o",
+          "objdiff": 88.3,
+          "body_sha": "11345c41ecd801957398304dc924ea3b4e38a924d1434177447ca7ab1118d901",
+          "prx_sha": "8e2f93c0549f87c2004d01d3afb8f3fe5d00fbb10b4a1589815189a1de42a732",
+          "live_sha": "2b10c58cc06883860d526bfb4605199c6ff0454028bab593b58701adabaa72a8",
+          "relocations": [
+            [
+              176,
+              4,
+              "detachSpan"
+            ]
+          ],
+          "required": [
+            [
+              180,
+              4,
+              "detachSpan"
+            ]
+          ],
+          "changed_words": [
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192
+          ],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": false,
+          "normalized": false,
+          "prx_layout": false,
+          "relocated": false,
+          "exact": false
+        },
+        "insertSpan": {
+          "address": "08abfcd4",
+          "bytes": 152,
+          "compiled": 152,
+          "profile": "debug",
+          "object": "tree.o",
+          "objdiff": 100.0,
+          "body_sha": "d074206f4326622b1b39fb4e10161a776c26e4c2a7fd58c7b505b12fb4f33ce0",
+          "prx_sha": "d074206f4326622b1b39fb4e10161a776c26e4c2a7fd58c7b505b12fb4f33ce0",
+          "live_sha": "d074206f4326622b1b39fb4e10161a776c26e4c2a7fd58c7b505b12fb4f33ce0",
+          "relocations": [],
+          "required": [],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": true,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "detachSpan": {
+          "address": "08abfd6c",
+          "bytes": 232,
+          "compiled": 232,
+          "profile": "debug",
+          "object": "tree.o",
+          "objdiff": 100.0,
+          "body_sha": "f68f73307b2a5d22b3f7546840c9d5b9ac0657896043eec57312c9b8cb0dd84c",
+          "prx_sha": "f68f73307b2a5d22b3f7546840c9d5b9ac0657896043eec57312c9b8cb0dd84c",
+          "live_sha": "f68f73307b2a5d22b3f7546840c9d5b9ac0657896043eec57312c9b8cb0dd84c",
+          "relocations": [],
+          "required": [],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": true,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        },
+        "initMain": {
+          "address": "08abfe54",
+          "bytes": 44,
+          "compiled": 44,
+          "profile": "debug",
+          "object": "requests.o",
+          "objdiff": 100.0,
+          "body_sha": "5fb57dd209028632d4dccad33fdb6c40e92632ffdc6fc868e807b7c9b1693bad",
+          "prx_sha": "5d823d72b8c74d5a766debfab177c834eb02f40ef4715e07fb34d7f845d3997d",
+          "live_sha": "657d398bfb4102391f8b185c62ef6b1e29c844598184e782c7bb87516890a838",
+          "relocations": [
+            [
+              12,
+              5,
+              "mainHeap"
+            ],
+            [
+              16,
+              6,
+              "mainHeap"
+            ],
+            [
+              24,
+              4,
+              "initPartition"
+            ]
+          ],
+          "required": [
+            [
+              12,
+              5,
+              "mainHeap"
+            ],
+            [
+              16,
+              6,
+              "mainHeap"
+            ],
+            [
+              24,
+              4,
+              "initPartition"
+            ]
+          ],
+          "changed_words": [],
+          "negative_tests": 2,
+          "raw_bytes": false,
+          "strict_fixups": true,
+          "normalized": true,
+          "prx_layout": true,
+          "relocated": true,
+          "exact": true
+        }
+      }
+    }
+  },
+  "input_files": {
+    "allocator.hpp": "5d83e6d051e68d3524fbc38d79409e7fde5f0bccc75a93137018a3df20746fba",
+    "tree.cpp": "8b5814b27a0cdf25f520e2230f1ca04e1b71ac38ec4b411fc6e014a7a4398b2f",
+    "requests.cpp": "7b505f262cc469414ab5df1fff3b915160b5d362e2734aef3aee23dcebb60d8d",
+    "pages.cpp": "7096d50aa7f5ed4da59ca2fe3a89c049b10146ac421f6946e4b04c7b6a21a871",
+    "blocks.cpp": "3ec99a28176f2a7a4d3dd93d3ca027a3a75ef885cd19c0d0ecb95a4d0b4932a8",
+    "match.py": "9a4c4ff826138350588b68a0fcacba035a4b9c909feb084e23d2dee7efe1949d"
+  }
+}

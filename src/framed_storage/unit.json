@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "rebuildFramedRows": "08b50800",
+    "scrollFramedRows": "08b50e9c"
+  },
+  "imports": {
+    "abortRuntime": "08b576c0",
+    "allocationMessage": "0893685c",
+    "copyLabel": "08887b80",
+    "createService_08b68290": "08b68290",
+    "currentFramedFont": "08b0c748",
+    "ensureGlyphs": "08afd8d8",
+    "formatFramedPath": "088b6698",
+    "framedVectorError": "08bb3358",
+    "growFramedVectorRecords": "08b50570",
+    "labelLength": "08b0c660",
+    "leaf_08b514a8": "08b514a8",
+    "makeRect": "08873400",
+    "service_08bb3468": "08bb3468"
+  },
+  "profiles": {
+    "framed.cpp": "gp"
+  },
+  "symbolic_review": []
+}

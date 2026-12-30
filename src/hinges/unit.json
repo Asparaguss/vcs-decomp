@@ -1,0 +1,26 @@
+{
+  "functions": {
+    "readHingeMotion": "08aad1e0",
+    "rotateHinge": "08aad6c8",
+    "setupHinges": "08aad414"
+  },
+  "imports": {
+    "applyMatrix": "0885ff14",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "readVehicleBase": "08a83758",
+    "releaseMatrix": "089d89e0",
+    "setRotation": "0885fa28",
+    "setTranslation": "08860094",
+    "updateMatrix": "0885ff48"
+  },
+  "profiles": {
+    "hinges.cpp": "gp",
+    "motion.cpp": "stream"
+  },
+  "symbolic_review": [
+    "setupHinges",
+    "rotateHinge",
+    "readHingeMotion"
+  ]
+}

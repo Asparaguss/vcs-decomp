@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "assignRadarIcons": "08817190"
+  },
+  "imports": {
+    "createRadarService": "08b65844",
+    "radarIconTable": "08b8a658",
+    "service_08bb343c": "08bb343c"
+  },
+  "profiles": {
+    "radar_icons.cpp": "gp"
+  },
+  "symbolic_review": []
+}

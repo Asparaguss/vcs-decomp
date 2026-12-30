@@ -1,0 +1,35 @@
+{
+  "functions": {
+    "readRecordA9": "0896d3e8",
+    "recordContainsVehicle": "0896d6f0",
+    "recordIsSelected": "0896d734",
+    "recordMaskSet": "0896d450",
+    "recordState0": "0896d590",
+    "recordState1or4": "0896d53c",
+    "recordState5": "0896d418",
+    "takeRecordFlag": "0896d5d8",
+    "testAndClearRecordFlag": "089d7f2c",
+    "testRecordMask": "089d82f4",
+    "testRecordSelection": "08ae4bf0",
+    "testRecordState0": "089d81dc",
+    "testRecordState1or4": "089d8108",
+    "testRecordVehicle": "089d8420"
+  },
+  "imports": {
+    "collectParameters_0886589c": "0886589c",
+    "objectPool_08badefc": "08badefc",
+    "recordContainsObject": "08b32e84",
+    "recordMask20": "08bad9cc",
+    "recordMask6": "08bad9c0",
+    "recordMask7": "08bad9c4",
+    "recordMask8": "08bad9c8",
+    "records_08c645b0": "08c645b0",
+    "resolveHandle_08b65cc4": "08b65cc4",
+    "scriptParameters_08bc7408": "08bc7408",
+    "selectedRecord": "08bad9d0"
+  },
+  "profiles": {
+    "script_records.cpp": "gp"
+  },
+  "symbolic_review": []
+}

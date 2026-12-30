@@ -1,0 +1,43 @@
+{
+  "functions": {
+    "callScript": "08807644",
+    "executeScriptCall": "088724c4",
+    "finishScriptCall": "088723dc",
+    "popScriptInteger": "0889d964",
+    "pushScriptThread": "088065d0",
+    "requireScriptSpace": "0889d420",
+    "requireScriptValue": "0889d4c0",
+    "restoreScriptLimits": "08871a78",
+    "runScriptReturnHooks": "08872348",
+    "stepScriptCollector": "08a16d40",
+    "trimScriptMemory": "08a1691c"
+  },
+  "imports": {
+    "collectScriptObjects": "08a16b5c",
+    "createScriptThread": "0886b504",
+    "interpretScript": "088c4228",
+    "markScriptObjects": "08a16c88",
+    "notifyScriptHook": "08871d88",
+    "reallocateVector": "08a9d3cc",
+    "reserveScriptStack": "088064c0",
+    "resizeScriptFrames": "08871c44",
+    "resizeScriptNames": "089d1b60",
+    "runScriptFinalizers": "08a16a94",
+    "scriptArgumentError": "0889cffc",
+    "scriptError": "089e77c8",
+    "scriptFormatError": "0889d1fc",
+    "scriptIsNumber": "0880692c",
+    "scriptNativeOverflow": "08b7a0dc",
+    "scriptNeedValue": "08baba38",
+    "scriptSetTop": "08806654",
+    "scriptSpaceError": "08b7a734",
+    "scriptStartCall": "08872148",
+    "scriptToNumber": "08806a88",
+    "scriptTypeAt": "08806888",
+    "throwScriptStatus": "088719b4"
+  },
+  "profiles": {
+    "script_runtime.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

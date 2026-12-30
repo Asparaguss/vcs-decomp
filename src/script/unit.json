@@ -1,0 +1,23 @@
+{
+  "functions": {
+    "destinationArgument": "088623d0",
+    "detachThread": "088626c0",
+    "prependThread": "088626f8",
+    "scriptOffset": "08862920",
+    "writeScriptArguments": "08862890"
+  },
+  "imports": {
+    "resolveArgument": "08861a7c",
+    "scriptBuffer": "08baab84",
+    "scriptParameters_08bc7408": "08bc7408"
+  },
+  "profiles": {
+    "script.cpp": "gp"
+  },
+  "symbolic_review": [
+    "destinationArgument",
+    "detachThread",
+    "prependThread",
+    "scriptOffset"
+  ]
+}

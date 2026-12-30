@@ -1,0 +1,48 @@
+{
+  "functions": {
+    "allocateScriptStack": "0886b148",
+    "allocateScriptState": "0886b0f4",
+    "bootstrapScript": "0886b280",
+    "clearScriptState": "0886b414",
+    "closeScriptState": "0886b66c",
+    "finishScriptCleanup": "0886b650",
+    "freeScriptStack": "0886b21c",
+    "freeScriptState": "0886b128",
+    "openScriptState": "0886b5d4",
+    "releaseScriptState": "0886b45c",
+    "releaseScriptThread": "0886b584"
+  },
+  "imports": {
+    "closeScriptValues": "08ab05dc",
+    "collectScriptObjects": "08a16b5c",
+    "freeScriptNames": "089d1b34",
+    "initializeScriptLexer": "089fb62c",
+    "initializeScriptMeta": "08b24538",
+    "internScriptKey": "089d1d64",
+    "newScriptTable": "08a93c14",
+    "noScriptMemory": "08b79c88",
+    "prepareFinalizers": "08a15e5c",
+    "protectScript": "08871a18",
+    "reallocateVector": "08a9d3cc",
+    "resizeScriptNames": "089d1b60",
+    "runScriptFinalizers": "08a16a94",
+    "scriptPanic": "0886b0ec",
+    "throwScriptStatus": "088719b4"
+  },
+  "profiles": {
+    "script_state.cpp": "gp"
+  },
+  "symbolic_review": [
+    "allocateScriptState",
+    "freeScriptState",
+    "allocateScriptStack",
+    "freeScriptStack",
+    "bootstrapScript",
+    "clearScriptState",
+    "releaseScriptState",
+    "releaseScriptThread",
+    "openScriptState",
+    "closeScriptState",
+    "finishScriptCleanup"
+  ]
+}

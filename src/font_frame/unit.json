@@ -1,0 +1,27 @@
+{
+  "functions": {
+    "clearTextClip": "08ac269c",
+    "drawTextFrame": "08ac29f8",
+    "fillTextBackground": "08ac2974",
+    "setTextBackground": "08974914",
+    "setTextFrame": "089748d8"
+  },
+  "imports": {
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38",
+    "drawBox": "08af5130",
+    "initRect": "089d1b1c",
+    "radarTint": "08a3550c",
+    "setHudClip": "08861824"
+  },
+  "profiles": {
+    "font_frame.cpp": "gp"
+  },
+  "symbolic_review": [
+    "fillTextBackground",
+    "drawTextFrame",
+    "clearTextClip",
+    "setTextFrame",
+    "setTextBackground"
+  ]
+}

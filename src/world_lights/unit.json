@@ -1,0 +1,41 @@
+{
+  "functions": {
+    "applyModelAmbient": "088b7b84",
+    "brightenLighting": "088b797c",
+    "disableDirectional": "088b7ad8",
+    "enableDirectional": "088b7ae4",
+    "packAmbient": "088b731c",
+    "restoreAmbient": "088b7b30",
+    "restoreLighting": "088b7a4c",
+    "scaleLighting": "088b78cc",
+    "setDefaultAmbient": "088b7af4",
+    "uniformLighting": "088b73ec"
+  },
+  "imports": {
+    "ambientLight": "08babd2c",
+    "ambientScale": "08babd54",
+    "defaultAmbient": "08babd44",
+    "directionalLight": "08babd30",
+    "modelAmbient": "08bb3e80",
+    "packedAmbient": "08bb3ec0",
+    "scaledAmbient": "08bb3ea0",
+    "scaledDirectional": "08bb3eb0",
+    "worldAmbient": "08bb3e70",
+    "worldDirectional": "08bb3e90"
+  },
+  "profiles": {
+    "lights.cpp": "gp16"
+  },
+  "symbolic_review": [
+    "packAmbient",
+    "restoreLighting",
+    "disableDirectional",
+    "enableDirectional",
+    "setDefaultAmbient",
+    "restoreAmbient",
+    "applyModelAmbient",
+    "uniformLighting",
+    "scaleLighting",
+    "brightenLighting"
+  ]
+}

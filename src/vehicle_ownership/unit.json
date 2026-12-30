@@ -1,0 +1,63 @@
+{
+  "functions": {
+    "applyPartMask": "08aa2448",
+    "bindClumpAnimation": "0885f5b8",
+    "bindVehicleAnimation": "08aa17c8",
+    "findClumpFrame": "0885f634",
+    "makeVehicleClump": "08aa1584",
+    "partPosition": "08aa1b48",
+    "releaseClumpModel": "0885f484",
+    "releaseVehicleModel": "08aa14a4",
+    "setClumpAnimation": "0885f550",
+    "setVehicleAnimation": "08aa175c"
+  },
+  "imports": {
+    "attachAnimationTree": "0885f354",
+    "attachClumpLevel": "089d8830",
+    "attachFrame": "08972f40",
+    "chooseFirstPart": "08aa18a8",
+    "chooseSecondPart": "08aa19e8",
+    "cloneLevel": "0895b708",
+    "compareLabelKey": "08b582cc",
+    "compareMotionText": "08b58180",
+    "copyTextureName": "08b5831c",
+    "detachVehicleParts": "08aa24c4",
+    "findAnimation": "0893ed4c",
+    "findPartFrame": "0885f6e8",
+    "forgetField": "0887f6b4",
+    "freeArray": "08abe2e4",
+    "initModelManager": "08b65564",
+    "initialize_0895b9c8": "0895b9c8",
+    "modelColors": "08bb10d8",
+    "modelManager": "08bb342c",
+    "newFrame": "08972da4",
+    "noAnimation": "08baa9e8",
+    "noVehicleAnimation": "08bb10f8",
+    "policeLabel": "08bb10f0",
+    "readShort_089452f4": "089452f4",
+    "releaseClumpGeometry": "0887f5c0",
+    "releaseGeometry": "0887f4dc",
+    "releaseModelIndex": "0893edd4",
+    "reserveArray": "08abe29c",
+    "resetModelTexture": "088df860",
+    "retainClumpInstances": "0887f39c",
+    "stringBytes": "08b58974",
+    "transformFrame": "08972fa0",
+    "visitChildren": "08972d0c"
+  },
+  "profiles": {
+    "vehicle_ownership.cpp": "gp"
+  },
+  "symbolic_review": [
+    "releaseClumpModel",
+    "setClumpAnimation",
+    "bindClumpAnimation",
+    "findClumpFrame",
+    "releaseVehicleModel",
+    "makeVehicleClump",
+    "setVehicleAnimation",
+    "bindVehicleAnimation",
+    "partPosition",
+    "applyPartMask"
+  ]
+}

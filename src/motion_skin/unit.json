@@ -1,0 +1,26 @@
+{
+  "functions": {
+    "copySkinMatrix": "0889ebe0",
+    "inverseSkinMatrix": "0889ec9c",
+    "invertTransform": "089d8c3c",
+    "skinOffsets": "0889ecd0"
+  },
+  "imports": {
+    "firstLevelTree": "0889eb08",
+    "firstModelLevel": "0889e8f8",
+    "inverseRigid": "0885fe8c",
+    "readWord_08968f88": "08968f88",
+    "readWord_08968f9c": "08968f9c",
+    "readWord_089694f0": "089694f0",
+    "transformPositions": "088618a8"
+  },
+  "profiles": {
+    "skin.cpp": "gp"
+  },
+  "symbolic_review": [
+    "invertTransform",
+    "copySkinMatrix",
+    "inverseSkinMatrix",
+    "skinOffsets"
+  ]
+}

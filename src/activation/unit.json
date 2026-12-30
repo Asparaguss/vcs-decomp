@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "activateObjects": "08956e7c"
+  },
+  "imports": {
+    "setOption": "08954310",
+    "startObject": "08a3cc2c",
+    "worldMarker": "0895742c"
+  },
+  "profiles": {
+    "activate.cpp": "stream"
+  },
+  "symbolic_review": [
+    "activateObjects"
+  ]
+}

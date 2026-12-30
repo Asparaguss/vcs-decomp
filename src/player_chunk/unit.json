@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "loadPlayerFields": "08961158",
+    "savePlayerFields": "08960df8"
+  },
+  "imports": {
+    "copyList": "089645dc",
+    "currentPlayerIndex": "08bb3bd8",
+    "playerTable": "08bde4b0"
+  },
+  "profiles": {
+    "fields.cpp": "gp"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,34 @@
+{
+  "functions": {
+    "drawRadarTile": "088167fc"
+  },
+  "imports": {
+    "appendPending": "08955020",
+    "decodeRadarSlot": "08a3137c",
+    "detachRaster": "08b21310",
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38",
+    "drawRadarPrimitive": "08aee120",
+    "firstRadarTexture": "0889e968",
+    "flatRadar": "08bb3b88",
+    "initSceneManager": "08b65b0c",
+    "inverseRadar": "0880ee6c",
+    "radarCorners": "0880caec",
+    "radarScreen": "0880eb64",
+    "radarTiles": "08bd5af0",
+    "radarTint": "08a3550c",
+    "radarVertexBuffer": "08bddfb0",
+    "radarVertices": "08af4d64",
+    "readRadarSlot": "0893681c",
+    "sceneManager": "08bb3448",
+    "setRadarState": "08861668",
+    "tileCoordinates": "0880ef34",
+    "worldRadar": "0880edb0"
+  },
+  "profiles": {
+    "radar_draw.cpp": "gp"
+  },
+  "symbolic_review": [
+    "drawRadarTile"
+  ]
+}

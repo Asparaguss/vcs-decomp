@@ -1,0 +1,47 @@
+{
+  "functions": {
+    "colourScreenLabel": "08af03d0",
+    "flagScreenLabel": "08af049c",
+    "flagScreenLabelFour": "08af060c",
+    "flagScreenLabelSixteen": "08af0688",
+    "flagScreenLabelSixtyFour": "08af0bc0",
+    "flagScreenLabelTwo": "08af0518",
+    "scaleScreenLabel": "08af035c",
+    "setScreenLabelMode": "08af0da8",
+    "wrapScreenLabel": "08af0594",
+    "writeScreenLabel": "08af0168",
+    "writeScreenNumber": "08af0dfc",
+    "writeScreenNumbers": "08af0f98"
+  },
+  "imports": {
+    "collectParameters_0886589c": "0886589c",
+    "initLabelService": "089f620c",
+    "insertNumbers": "08abad24",
+    "labelService": "08baf748",
+    "radarTint": "08a3550c",
+    "reserveObject_08abe278": "08abe278",
+    "resolveLabel": "089f6390",
+    "screenLabelCount": "08bb3c92",
+    "screenLabelMode": "08bb3c94",
+    "screenLabels": "08bf7d40",
+    "scriptBuffer": "08baab84",
+    "scriptParameters_08bc7408": "08bc7408"
+  },
+  "profiles": {
+    "screen_labels.cpp": "gp"
+  },
+  "symbolic_review": [
+    "writeScreenLabel",
+    "scaleScreenLabel",
+    "colourScreenLabel",
+    "wrapScreenLabel",
+    "setScreenLabelMode",
+    "flagScreenLabel",
+    "flagScreenLabelTwo",
+    "flagScreenLabelFour",
+    "flagScreenLabelSixteen",
+    "flagScreenLabelSixtyFour",
+    "writeScreenNumber",
+    "writeScreenNumbers"
+  ]
+}

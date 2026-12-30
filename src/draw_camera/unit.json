@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "setDrawCamera": "08946158"
+  },
+  "imports": {
+    "alphaFadeSq": "08bb404c",
+    "alphaRangeSq": "08bb4048",
+    "closePartSq": "08bb4040",
+    "drawCamera": "08bad6b0",
+    "eyePoint": "08bad6b4",
+    "farPartSq": "08bb4044",
+    "midPartSq": "08bb4038",
+    "nearPartSq": "08bb4034",
+    "readSecond": "08890828",
+    "sceneCamera": "08bc7e30",
+    "testPartSq": "08bb4050",
+    "widePartSq": "08bb403c"
+  },
+  "profiles": {
+    "scales.cpp": "gp"
+  },
+  "symbolic_review": [
+    "setDrawCamera"
+  ]
+}

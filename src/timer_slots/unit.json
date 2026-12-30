@@ -1,0 +1,52 @@
+{
+  "functions": {
+    "addCounter": "08aa3e10",
+    "addTimer": "08aa3be4",
+    "displayTimer": "08aa375c",
+    "displayTimers": "08aa3a9c",
+    "removeCounter": "08aa3d70",
+    "removeTimer": "08aa3d1c",
+    "scriptPauseTimer": "08af3d68",
+    "setCounterMoney": "08aa3dd0",
+    "updateClient_08aa3b90": "08aa3b90"
+  },
+  "imports": {
+    "advanceTimer": "08aa37c4",
+    "client_08bf9ae0": "08bf9ae0",
+    "collectParameters_0886589c": "0886589c",
+    "copyPath": "08b58ba0",
+    "createService_08b657e8": "08b657e8",
+    "displayCounter": "08aa3628",
+    "escapeStreamLock": "08bb01b8",
+    "formatPath": "08b562d8",
+    "radarTint": "08a3550c",
+    "readByte_089babac": "089babac",
+    "scriptBuffer": "08baab84",
+    "scriptParameters_08bc7408": "08bc7408",
+    "service_08bb3438": "08bb3438",
+    "shadeAlpha": "08bb4543",
+    "shadeBlue": "08bb4542",
+    "shadeGreen": "08bb4541",
+    "shadeRed": "08bb4540",
+    "timerAlpha": "08bb453f",
+    "timerBlue": "08bb453e",
+    "timerFormat": "08bb1160",
+    "timerGreen": "08bb453d",
+    "timerRed": "08bb453c"
+  },
+  "profiles": {
+    "timer_pause.cpp": "gp",
+    "timer_slots.cpp": "gp"
+  },
+  "symbolic_review": [
+    "displayTimer",
+    "displayTimers",
+    "updateClient_08aa3b90",
+    "addTimer",
+    "removeTimer",
+    "removeCounter",
+    "setCounterMoney",
+    "addCounter",
+    "scriptPauseTimer"
+  ]
+}

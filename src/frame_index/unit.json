@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "applyVehicleModel": "08aff4b4",
+    "collectFrameParts": "0885f668",
+    "indexChild": "0885f764"
+  },
+  "imports": {
+    "applyModel": "08acfa70",
+    "modelColors": "08bb10d8",
+    "readWord_089452fc": "089452fc",
+    "selectKind": "08aa22dc",
+    "visitChildren": "08972d0c"
+  },
+  "profiles": {
+    "parts.cpp": "gp"
+  },
+  "symbolic_review": [
+    "applyVehicleModel",
+    "indexChild",
+    "collectFrameParts"
+  ]
+}

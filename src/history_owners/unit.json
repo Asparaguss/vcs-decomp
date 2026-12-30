@@ -1,0 +1,23 @@
+{
+  "functions": {
+    "initActorHistoryOwner": "089d2b68"
+  },
+  "imports": {
+    "allocateImage": "08abe57c",
+    "connectHistoryOwner": "08adef00",
+    "initActorSnapshot": "089d20a0",
+    "initHistoryChild": "089d4258",
+    "ownerCount": "08baefc8",
+    "ownerMethods": "08ba63f8",
+    "positionHeap": "08bc8e40",
+    "prepareHistoryOwner": "0888e5a0",
+    "pushOwnerSnapshot": "08a9b9f4",
+    "reserveObject_08abe278": "08abe278",
+    "storage_08bc8fc0": "08bc8fc0",
+    "writeHalf_089d3450": "089d3450"
+  },
+  "profiles": {
+    "owners.cpp": "gp_nog"
+  },
+  "symbolic_review": []
+}

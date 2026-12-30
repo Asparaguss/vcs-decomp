@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "beginOverlayGeometry": "08a957d4",
+    "resetViewMode": "08a0787c"
+  },
+  "imports": {
+    "beginViewBuffer": "08a06d3c",
+    "clearBuffers": "088dfe80",
+    "displayHeight": "08bafb3c",
+    "displayWidth": "08bafb38",
+    "geDisplay": "08bc7370",
+    "readByte_08935094": "08935094",
+    "resetPending": "08bafb5e",
+    "setRadarState": "08861668",
+    "setSpriteScale": "08af43a0",
+    "stopDisplayCallback": "08a06cbc",
+    "swapViewBuffer": "08a06fe0",
+    "useViewMode": "08a069dc"
+  },
+  "profiles": {
+    "state.cpp": "gp_alias1"
+  },
+  "symbolic_review": []
+}

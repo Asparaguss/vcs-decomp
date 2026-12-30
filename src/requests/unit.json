@@ -1,0 +1,57 @@
+{
+  "functions": {
+    "decodeAnimation": "08ad6cf0",
+    "releaseArchiveImage": "08ad43f0",
+    "requestImage": "08ad4040"
+  },
+  "imports": {
+    "__0o5Dvcs5HarchiveHPendingdtv": "08ad3cc4",
+    "adjustImageCharge": "08ad6f80",
+    "animationIndex": "08ad613c",
+    "animationLabel": "08bb1b0c",
+    "archiveLog": "08ad3c1c",
+    "cancelRead": "08939138",
+    "collisionHeap": "08bc7cf0",
+    "collisionIndex": "08ad6124",
+    "collisionLabel": "08bb1b00",
+    "countLinks": "08b70b9c",
+    "detachDictionary": "08aaeea8",
+    "entryAt": "08ad3f30",
+    "evictPending": "08ad5498",
+    "initModelManager": "08b65564",
+    "initSceneManager": "08b65b0c",
+    "installAnimations": "0893e214",
+    "lookupSubcell": "08954b84",
+    "makePending": "08ad3c44",
+    "modelCount": "08bb3b48",
+    "modelLabel": "08bb1af0",
+    "modelManager": "08bb342c",
+    "models": "08bb1d78",
+    "openArea": "08a3137c",
+    "pendingAnimation": "08ad6eb4",
+    "readDeferred": "08a071f0",
+    "releaseAnimations": "0893e35c",
+    "releaseCollisionBank": "088093ac",
+    "releaseFormat": "08b83f84",
+    "releaseVehicleVariant": "08b41eb4",
+    "requestDependencies": "08ad4c38",
+    "requestRead": "089390ac",
+    "reserveImageSpace": "08ad6070",
+    "reserveObject": "08abe278",
+    "sceneManager": "08bb3448",
+    "seekImage": "08938f7c",
+    "setMovable": "08abe988",
+    "tagRead": "08939328",
+    "textureIndex": "08ad6130",
+    "textureLabel": "08bb1af8",
+    "trimImage": "08abe6bc"
+  },
+  "profiles": {
+    "requests.cpp": "gp"
+  },
+  "symbolic_review": [
+    "requestImage",
+    "releaseArchiveImage",
+    "decodeAnimation"
+  ]
+}

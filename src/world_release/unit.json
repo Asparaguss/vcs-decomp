@@ -1,0 +1,22 @@
+{
+  "functions": {
+    "destroyHook": "08b6bb4c",
+    "destroyWorld": "08b6bbec"
+  },
+  "imports": {
+    "clearHooks": "08b60e20",
+    "freeObject": "08abe2c0",
+    "releaseMatrix": "089d89e0",
+    "sceneManager": "08bb3448",
+    "vtable_08ba8f9c": "08ba8f9c",
+    "vtable_08ba955c": "08ba955c",
+    "vtable_08ba956c": "08ba956c"
+  },
+  "profiles": {
+    "world_release.cpp": "ns_sched1"
+  },
+  "symbolic_review": [
+    "destroyHook",
+    "destroyWorld"
+  ]
+}

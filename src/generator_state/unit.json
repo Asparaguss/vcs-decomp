@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "disableGenerator": "08aed2f4",
+    "enableGenerator": "08aed308",
+    "generatorDelay": "08aecdd0",
+    "initGenerator": "08aed2a0",
+    "modelByKey": "08aec9b0",
+    "resetGenerators": "08aed434"
+  },
+  "imports": {
+    "D_08bb3b4c": "08bb3b4c",
+    "enabledGenerators": "08bb45d0",
+    "forcedGeneratorFrames": "08bb45d5",
+    "generatorCount": "08bb45cc",
+    "generatorPhase": "08bb45d4",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78"
+  },
+  "profiles": {
+    "generator_state.cpp": "stream_alias"
+  },
+  "symbolic_review": [
+    "modelByKey",
+    "generatorDelay",
+    "initGenerator",
+    "disableGenerator",
+    "enableGenerator",
+    "resetGenerators"
+  ]
+}

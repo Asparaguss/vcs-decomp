@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "acceptsType_08a09fa0": "08a09fa0"
+  },
+  "imports": {
+    "identityAddress_08a09f78": "08a09f78",
+    "identityAddress_08a9a6cc": "08a9a6cc"
+  },
+  "profiles": {
+    "pair.cpp": "stream"
+  },
+  "symbolic_review": []
+}

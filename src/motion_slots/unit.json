@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "jointForSlot": "08ab1020"
+  },
+  "imports": {
+    "cases_jointForSlot": "08b828d0"
+  },
+  "profiles": {
+    "slots.cpp": "gp"
+  },
+  "symbolic_review": [
+    "jointForSlot"
+  ]
+}

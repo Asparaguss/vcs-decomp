@@ -1,0 +1,61 @@
+{
+  "functions": {
+    "drawClosePart": "08945c94",
+    "drawDistantPart": "08945b60",
+    "drawFarPart": "089456b0",
+    "drawFarWhole": "0894604c",
+    "drawMidPart": "08945b9c",
+    "drawNearPart": "08945424",
+    "drawNearWhole": "08945fc8",
+    "fadeDistantPart": "089453dc",
+    "fadeFarWhole": "08946088",
+    "fadeNearWhole": "08946004",
+    "fadeRoot": "089460d0",
+    "pointDistanceSquared": "0894624c",
+    "queueClosePart": "08945e94",
+    "queueFarPart": "089457c8",
+    "queueMidPart": "08945d78",
+    "queueNearPart": "0894553c",
+    "setPartRender": "08946130"
+  },
+  "imports": {
+    "alphaRangeSq": "08bb4048",
+    "closePartSq": "08bb4040",
+    "clumpPitch": "08bb3710",
+    "drawAlphaLevel": "0894628c",
+    "drawDefaultLevel": "0895bba4",
+    "enqueueLevel": "08945158",
+    "eyePoint": "08bad6b4",
+    "farPartSq": "08bb4044",
+    "frameDistanceSquared": "089462f0",
+    "nearPartSq": "08bb4034",
+    "partFacing": "08946354",
+    "readShort_089452f4": "089452f4",
+    "readWord_0894530c": "0894530c",
+    "syncFrame": "08973704",
+    "testPartSq": "08bb4050",
+    "vehicleRangeSq": "08bb370c"
+  },
+  "profiles": {
+    "parts.cpp": "gp"
+  },
+  "symbolic_review": [
+    "drawNearPart",
+    "queueNearPart",
+    "queueMidPart",
+    "queueClosePart",
+    "drawFarPart",
+    "queueFarPart",
+    "drawMidPart",
+    "drawClosePart",
+    "drawDistantPart",
+    "drawNearWhole",
+    "drawFarWhole",
+    "fadeDistantPart",
+    "fadeFarWhole",
+    "fadeRoot",
+    "pointDistanceSquared",
+    "setPartRender",
+    "fadeNearWhole"
+  ]
+}

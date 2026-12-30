@@ -1,0 +1,40 @@
+{
+  "functions": {
+    "attachFrame": "08972f40",
+    "frameIndex": "08969194",
+    "initializeBase_0897317c": "0897317c",
+    "markFrame": "08972d80",
+    "releaseFrameTree": "08969150",
+    "rotateFrame": "08972fd4",
+    "scaleFrame": "08973008",
+    "setFrameRoot": "08972ef4",
+    "transformFrame": "08972fa0",
+    "unlinkFrame": "0897303c",
+    "visitChildren": "08972d0c",
+    "visitLevels": "08972e68"
+  },
+  "imports": {
+    "combineMatrix": "089d8b0c",
+    "freeArray": "08abe2e4",
+    "rotateMatrix": "089d8a00",
+    "scaleMatrix": "089d8c6c"
+  },
+  "profiles": {
+    "frame.cpp": "gp",
+    "index.cpp": "gp",
+    "tree.cpp": "gp_alias1"
+  },
+  "symbolic_review": [
+    "markFrame",
+    "visitChildren",
+    "visitLevels",
+    "setFrameRoot",
+    "attachFrame",
+    "transformFrame",
+    "rotateFrame",
+    "scaleFrame",
+    "unlinkFrame",
+    "releaseFrameTree",
+    "frameIndex"
+  ]
+}

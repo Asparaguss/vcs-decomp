@@ -1,0 +1,45 @@
+{
+  "functions": {
+    "decodeCollision": "08ad6b98",
+    "decodeTexture": "08ad6b0c",
+    "receiveAnimation": "08ad6cac",
+    "receiveCollision": "08ad6b74",
+    "receiveModel": "08ad691c",
+    "receiveTexture": "08ad6ae8"
+  },
+  "imports": {
+    "bindModelImage": "08ad8384",
+    "collisionHeap": "08bc7cf0",
+    "collisionIndex": "08ad6124",
+    "decodeAnimation": "08ad6cf0",
+    "decodeDictionary": "08aaf460",
+    "decrementSlot": "08aaf24c",
+    "dropAnimation": "0893ee30",
+    "entryAt": "08ad3f30",
+    "initModelManager": "08b65564",
+    "installCollisionBank": "08809288",
+    "modelCount": "08bb3b48",
+    "modelManager": "08bb342c",
+    "models": "08bb1d78",
+    "openArea": "08a3137c",
+    "retainAnimation": "0893eda0",
+    "retainSlot": "08aaf008",
+    "selectSlot": "08aaef5c",
+    "setMovable": "08abe988",
+    "textureIndex": "08ad6130",
+    "textureSlots": "08bb1260",
+    "trimImage": "08abe6bc",
+    "updateAnimations": "0893e618"
+  },
+  "profiles": {
+    "images.cpp": "gp"
+  },
+  "symbolic_review": [
+    "receiveModel",
+    "receiveTexture",
+    "decodeTexture",
+    "receiveCollision",
+    "decodeCollision",
+    "receiveAnimation"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "growTextPairs": "088b6020"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "emptyText": "08bb3420",
+    "initText": "08b653c0",
+    "object_08bc6500": "08bc6500",
+    "releaseBytes": "08abe398",
+    "releaseImage": "08abe8f4",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "grow.cpp": "gp"
+  },
+  "symbolic_review": []
+}

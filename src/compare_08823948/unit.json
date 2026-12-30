@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "leaf_08823948": "08823948"
+  },
+  "imports": {
+    "sameCoordinates": "08a93144"
+  },
+  "profiles": {
+    "compare.cpp": "gp"
+  },
+  "symbolic_review": []
+}

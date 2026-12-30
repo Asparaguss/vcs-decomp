@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "startViewLists": "088916a8"
+  },
+  "imports": {
+    "openCursor": "088df9d0",
+    "projectionCursor": "08c60718",
+    "registerCleanup": "08b60680",
+    "viewCleanup": "08bab9b4",
+    "viewCommands": "08c60680",
+    "viewCursor": "08c60700",
+    "viewSetupCommands": "08c60600",
+    "viewState": "08c60580"
+  },
+  "profiles": {
+    "view_lists.cpp": "gp"
+  },
+  "symbolic_review": [
+    "startViewLists"
+  ]
+}

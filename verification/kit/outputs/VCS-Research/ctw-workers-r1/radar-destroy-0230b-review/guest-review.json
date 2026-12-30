@@ -1,0 +1,56 @@
+{
+  "abi": "Verified submitted argument contracts via fixture validation and offline replay including call sites, service arguments, saved GPRs, preserved floating registers, SP, GP and return links. Observer calls use scripted results and edits.",
+  "cases": "10 per base. Null and live objects, replacement sentinel after clearing, all 54 reverse icon calls with flag 2, the three method stores, service clear and bit-zero deletion. Null and exchanged sentinel replies stress the reload at the observer boundary. They are not a claim that the real clearing routine accepts a null sentinel.",
+  "credit": 0,
+  "decision": "accept",
+  "dependencies": {
+    "outputs/VCS-Research/headless-r1/runtime/PPSSPPHeadless": "607c909e19130801fa42ba3445ea3c7b16cd553ddf33f10749809ed4081a6711",
+    "outputs/VCS-Research/headless-r1/runtime/assets.zip": "4b8af5f4ece7d3598192e7495bac18f624527cbc8c99a27d9f99b2b6de054866",
+    "outputs/VCS-Research/snc-stack-vcs-r1/retained-guest/guest.py": "b815d1964ee311744b3bb121483c4f7ff1bcaab53639d678d40948ef7a70d5ac",
+    "outputs/VCS-Research/whole-engine-r1/lifted/blocks.py": "d3232eff4b2205c503aeeea1ace601c7aced2d66540129e3fc755e2f0b8b2d04",
+    "outputs/VCS-Research/whole-engine-r1/lifted/offsets.json": "70c6a5f3016d4401b55130f6d1a124716574cf155db747e7810af7b4f8116702",
+    "work/vcs/engine/clean/tools/linux_session.py": "2fddc3d6cbbece359595d4c4245bad2cb8fc3e4d13b3c269b4e85dc562ef2a53",
+    "work/vcs/engine/clean/tools/objects.py": "34ac5f600ebf7b29fcf3e170aa07437af46e08e9988bfb5d1df5bbdf95c262bd",
+    "work/vcs/engine/clean/tools/reference.py": "f49b55e64b903a8d7aaca45402fb423081a4ca5600e2c61e6fc594ff86e0dcd4",
+    "work/vcs/engine/clean/tools/regression_batch.py": "8691331654656af83676448d33d65e686b4a6d05b8b2141ff7cad2d20c2afc84",
+    "work/vcs/engine/reconstructed/stock_vm.py": "d15b4f445120a73ae5bd971075bd1d5d80691f94e52c197a81ee4c9d36a6b535",
+    "work/vcs/headless/bench.py": "b05558960e6a2024eb71bae10c6207f4cb8b53c0a0322f281d4510bd76cadbcb",
+    "work/vcs/headless/make_cases.py": "c01d0b9f518fdb4dfe63495d3187f3d7cdfb7fb0f1c590c8d829c065bc8aabdd"
+  },
+  "effects": "The model constructs expectations before replay. Both bases agreed for stock and both submitted trials. Independent faults detected at both bases include destructor flags, erase intermediate vtable, inverted ownership guard, inverted sentinel test, read adjacent field, repeat icon, unbalanced stack, wrong deletion bit, wrong final vtable, wrong service.",
+  "effects_pin": "ff065c8fb357f1e0ca3f4f36b8e61c04112ac3257d42c93286d961a8c103740f",
+  "files": {
+    "rd_inputs.py": "ad8bb2fda0c5616cc45d3da68a6392688182b839b7a719c7c9d8c7060f7f198d",
+    "rd_packets.py": "b0a1c87dd63b88ae9b7747b8e5ef85da6f212ff54b3d139dcc1e5d94a0d81670",
+    "rd_rows.py": "fb7a654fa1b02564a0394a3c95181387e1fbc6a29d949af098962cbed2bc9936",
+    "run_cached.py": "598cc9f3043c1d9050873a95332beb756583645c7b138e755b9cc2290f774aa5",
+    "verify.py": "f0114028de571dc5f81cad0fe42860592acd3234b6c8eb2e4f2722454281c690"
+  },
+  "generator": "30a44452dd62b8ac4ed6a5e69f7d084e65cf434d9ca3410354a84a2f51c19961",
+  "helper": "Raw ELF checks of root and helper hashes, JALs and GP offsets, proof sites and relocations. Per base reached 68 of 68 root blocks and 0 of 0 helper blocks.",
+  "images": 102,
+  "inputs": "f176e6ef78219018fef3bb8f6596b2aa51545a596d083a8853b9593f15cb60cd",
+  "limits": "Isolated routine checks at the listed boundaries. Imported service internals are not tested. Replays compare ordinary reads as a set and stack writes as a multiset. The offline replay poisons more volatile registers than the guest. The release gates still require live pilots and complete regressions.",
+  "manifests": {
+    "stock": "8af5b516faec09e8211e94a390184ce1e06e5cb87ccc9b269e2558d74a97590a",
+    "trial1": "018c0be0b7f997c7d3a6949fa1152ab060bdb028c3ca413067e7faa73aa0d1a9",
+    "trial2": "5a1a2d4b950031084f52ead65d5d75e616153de3512b07aa40abdf8295f05b25"
+  },
+  "negative": "Sixteen distinct single-bit expected-image differences for each case. Positive inputs preserved. Checked 160 faults per base per origin with the packet validator. See independent-replay.json for separate in-memory changes.",
+  "order": "Compared ordered service records including watched words, ordinary stores and nested calls, byte effects and final state. 449 service observations per base.",
+  "origins": [
+    "relocated stock",
+    "gp_nosourcedebug1 trial 1",
+    "gp_nosourcedebug1 trial 2"
+  ],
+  "proof": "1c7d795680c3543308235f03ab689bb42a15c2b0a30c0db4b9467871ed14c59b",
+  "prx": "85c5e172fa0207086b72a37649e9a10d47845f0866b0dee179c48d930e43d17f",
+  "reviewer": "Codex independent offline guest review, separate from candidate and case authors",
+  "scope": "radar-destroy-0230b, frozen pinned offline guest only. 1 roots. No release credit.",
+  "source": "7154c090c3bfa506c082d11e619a88f6599a47af139d3513b7684de89dda6ac4",
+  "stock": {
+    "0880cc40": "b59d1ecae2f7fc2036eee0172edc9888959aadf0a9671d98d9292f8b375edecf"
+  },
+  "summary": "ea72765dab77cfca7aa7db50d50e72f65b1b16a6a98bb990f649189db1c5d697",
+  "utc": "2026-12-29T22:51:43.344329+00:00"
+}

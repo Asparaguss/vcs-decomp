@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "scanScriptNumber": "089fbb74"
+  },
+  "imports": {
+    "ambiguousScriptNumber": "08b7faa0",
+    "characterFlags": "08ba38b8",
+    "fillScriptStream": "08a952d4",
+    "malformedScriptNumber": "08b7fad8",
+    "parseScriptNumber": "088b97a0",
+    "reportScriptLexeme": "089fb874",
+    "reserveScriptBuffer": "08a954a0"
+  },
+  "profiles": {
+    "stream.cpp": "gp"
+  },
+  "symbolic_review": []
+}

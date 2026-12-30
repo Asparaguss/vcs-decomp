@@ -1,0 +1,24 @@
+{
+  "functions": {
+    "clearResidentWord": "08888058",
+    "hasOwner": "089bace4",
+    "insertBefore": "0895ca60",
+    "ownAddress": "0888e51c",
+    "pairStore": "08a87e54",
+    "readFlag": "08a39b74",
+    "readScalar": "088907e0",
+    "readSecond": "08890828",
+    "readSigned": "089baa70",
+    "readUnsigned": "089baa60",
+    "slot32": "088905b0",
+    "unlinkRecord": "0895ca7c"
+  },
+  "imports": {},
+  "profiles": {
+    "access.cpp": "debug"
+  },
+  "symbolic_review": [
+    "insertBefore",
+    "unlinkRecord"
+  ]
+}

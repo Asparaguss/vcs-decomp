@@ -1,0 +1,60 @@
+{
+  "functions": {
+    "addLevelGeometryRef": "0881dd70",
+    "cloneLevel": "0895b708",
+    "copyLevelAttachment": "0895b56c",
+    "createLevel": "0895b3c8",
+    "createLevelGeometry": "0895b4ec",
+    "destroyGeometry": "0881dc84",
+    "detachLevelFrame": "089731e4",
+    "dropInstance": "0887f3c0",
+    "levelData": "0895b9f0",
+    "releaseLevel": "0895b97c",
+    "retainInstance": "0887f368",
+    "setLevelGeometry": "0895b470",
+    "setLevelModel": "08945234",
+    "setLevelSkin": "08968f90",
+    "startPalette": "0895b5f0"
+  },
+  "imports": {
+    "appendRetained": "08b3e150",
+    "clearTable": "08b3e0a4",
+    "copyList": "089645dc",
+    "createEntry": "08b3df9c",
+    "createPalette": "0895b68c",
+    "drawDefaultLevel": "0895bba4",
+    "fillBytes": "08b5814c",
+    "forgetField": "0887f6b4",
+    "freeArray": "08abe2e4",
+    "freeObject": "08abe2c0",
+    "initialize_0895b9c8": "0895b9c8",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "readWord_08968f88": "08968f88",
+    "reserveArray": "08abe29c",
+    "reserveObject": "08abe278",
+    "retainField": "0887f5e4",
+    "startTable": "08b3e13c"
+  },
+  "profiles": {
+    "geometry.cpp": "gp",
+    "level.cpp": "gp"
+  },
+  "symbolic_review": [
+    "createLevel",
+    "setLevelGeometry",
+    "createLevelGeometry",
+    "copyLevelAttachment",
+    "startPalette",
+    "cloneLevel",
+    "releaseLevel",
+    "levelData",
+    "setLevelSkin",
+    "addLevelGeometryRef",
+    "destroyGeometry",
+    "detachLevelFrame",
+    "setLevelModel",
+    "retainInstance",
+    "dropInstance"
+  ]
+}

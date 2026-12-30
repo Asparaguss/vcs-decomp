@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "selectCode_0898a4a8": "0898a4a8",
+    "toggleCode_089895c4": "089895c4"
+  },
+  "imports": {
+    "codeApplied": "08bade5e",
+    "codeCount": "08bb41a8",
+    "codeKey1": "08bade78",
+    "codeKey7": "08badeb0",
+    "createService_08b657e8": "08b657e8",
+    "displayLabel": "089bb028",
+    "feature_08bad856": "08bad856",
+    "initLabelService": "089f620c",
+    "labelService": "08baf748",
+    "opcodeShort_08afb4e8": "08afb4e8",
+    "reserveObject": "08abe278",
+    "resolveLabel": "089f6390",
+    "service_08bb3438": "08bb3438"
+  },
+  "profiles": {
+    "display_gp_nosourcedebug1.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": []
+}

@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "writeAxisRecord": "08824d28",
+    "writePointRecord": "08a3f6b8"
+  },
+  "imports": {
+    "writeVec3": "089647d0"
+  },
+  "profiles": {
+    "vectors.cpp": "gp"
+  },
+  "symbolic_review": []
+}

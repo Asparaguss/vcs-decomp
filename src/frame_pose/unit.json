@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "restoreHingeMaximum_08832fa8": "08832fa8",
+    "restoreHingeMinimum_088330bc": "088330bc"
+  },
+  "imports": {
+    "applyMatrix": "0885ff14",
+    "releaseMatrix": "089d89e0",
+    "setRotation": "0885fa28",
+    "setTranslation": "08860094",
+    "updateMatrix": "0885ff48"
+  },
+  "profiles": {
+    "pose.cpp": "gp"
+  },
+  "symbolic_review": []
+}

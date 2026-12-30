@@ -1,0 +1,36 @@
+{
+  "functions": {
+    "placeRow": "0884efc8",
+    "rowCount": "0884ef30",
+    "rowLabel": "0884edf4",
+    "rowOffset": "0884f250",
+    "rowWidth": "0884f1e8",
+    "scrollRows": "0884f4b8"
+  },
+  "imports": {
+    "controllerForPlayer": "0898b428",
+    "expandControls": "08ab9a5c",
+    "expandMessage": "08ab96bc",
+    "insertNumbers": "08abad24",
+    "labelLength": "08b0c660",
+    "lineLeft": "08bde030",
+    "lineRight": "08be4468",
+    "makeRect": "08873400",
+    "menuX": "0898c420",
+    "menuY": "0898c604",
+    "messages": "08be4668",
+    "selectStatistic": "08993964"
+  },
+  "profiles": {
+    "rows.cpp": "gp",
+    "scroll.cpp": "gp"
+  },
+  "symbolic_review": [
+    "rowWidth",
+    "rowOffset",
+    "placeRow",
+    "rowLabel",
+    "rowCount",
+    "scrollRows"
+  ]
+}

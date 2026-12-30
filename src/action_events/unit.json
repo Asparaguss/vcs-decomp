@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "followAction": "0881fb44"
+  },
+  "imports": {
+    "__muldi3": "08b60e5c",
+    "actionSound": "08a05f80",
+    "actionTable": "08baa5b0",
+    "escapeStreamLock": "08bb01b8",
+    "randomFraction": "08b20998",
+    "randomWord": "08b20934",
+    "service_08bb3bb8": "08bb3bb8",
+    "setForWeapon": "0881e290"
+  },
+  "profiles": {
+    "events.cpp": "gp_mopt1"
+  },
+  "symbolic_review": [
+    "followAction"
+  ]
+}

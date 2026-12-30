@@ -1,0 +1,62 @@
+{
+  "functions": {
+    "clearEntityGrid": "08ad4ffc",
+    "clearEntityList": "08ad726c",
+    "enterArchiveArea": "08ad4e5c",
+    "requestAmbient": "08ad63bc",
+    "requestPedSet": "08ad62dc",
+    "requestZoneVehicle": "08ad5d88"
+  },
+  "imports": {
+    "D_08bb194c": "08bb194c",
+    "activePlayerPosition": "08960154",
+    "applyCollisionArea": "08805340",
+    "areaCleanup": "08bb1acc",
+    "areaService": "08bc9100",
+    "areaServiceReady": "08bb3b68",
+    "cancelUnprotected": "08ad3f88",
+    "cellIdle": "08954778",
+    "chooseGroup": "08b41d30",
+    "chooseVehicle": "08b41db8",
+    "collisionArea": "08bb3b44",
+    "collisionZones": "08bb0888",
+    "countLinks": "08b70b9c",
+    "createService_08b65a54": "08b65a54",
+    "createService_08b66dbc": "08b66dbc",
+    "detectArea": "08a8df08",
+    "entityGrid": "08bab9c8",
+    "escapeStreamLock": "08bb01b8",
+    "focusCollisionBanks": "08809600",
+    "initAreaService": "0882d794",
+    "initSceneManager": "08b65b0c",
+    "pedDelay": "08bb1b64",
+    "playerTable": "08bde4b0",
+    "prepareVehicles": "0896e338",
+    "processImages": "08ad49ac",
+    "readZone": "08a8eb48",
+    "refreshAreaModels": "08a7c6a8",
+    "registerCleanup": "08b60680",
+    "requestImage": "08ad4040",
+    "sceneManager": "08bb3448",
+    "schedulePeds": "08ad78dc",
+    "scheduleVehicles": "08ad7e94",
+    "service_08bb3440": "08bb3440",
+    "service_08bb345c": "08bb345c",
+    "streamBlock": "08bb3b38",
+    "updatePlayerBanks": "08809870",
+    "updateSceneArea": "08953f94",
+    "writeByte_0882e9ac": "0882e9ac",
+    "zoneVehicleLabel": "08bb1b2c"
+  },
+  "profiles": {
+    "district.cpp": "gp"
+  },
+  "symbolic_review": [
+    "enterArchiveArea",
+    "clearEntityGrid",
+    "requestZoneVehicle",
+    "clearEntityList",
+    "requestPedSet",
+    "requestAmbient"
+  ]
+}

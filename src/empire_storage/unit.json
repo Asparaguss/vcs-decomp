@@ -1,0 +1,35 @@
+{
+  "functions": {
+    "growHudItems": "0886d580",
+    "loadEmpireHud": "0886ec4c"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "allocateImage": "08abe57c",
+    "appendChars": "08b670d0",
+    "closeChannel": "08938f40",
+    "collisionHeap": "08bc7cf0",
+    "decodeDictionary": "08aaf460",
+    "empireName": "08baacb8",
+    "empirePath": "08b79cb0",
+    "emptyText": "08bb3420",
+    "findTextureSlot": "08aaeca4",
+    "initText": "08b653c0",
+    "object_08bc6500": "08bc6500",
+    "openReadChannel": "08938f04",
+    "readChannel": "08939050",
+    "readChannelSize": "08938fd8",
+    "releaseBytes": "08abe398",
+    "releaseImage": "08abe8f4",
+    "reserveStreaming": "08ad3bd0",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "empire_load.cpp": "gp_nosourcedebug1",
+    "empire_storage.cpp": "gp"
+  },
+  "symbolic_review": [
+    "growHudItems",
+    "loadEmpireHud"
+  ]
+}

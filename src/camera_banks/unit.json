@@ -1,0 +1,23 @@
+{
+  "functions": {
+    "clearPendingCollision": "088091ec",
+    "resetCameraCollision": "089737f8",
+    "streamCameraCollision": "0897381c"
+  },
+  "imports": {
+    "D_08bb3c10": "08bb3c10",
+    "D_08bb4164": "08bb4164",
+    "D_08bb4168": "08bb4168",
+    "collisionPending": "08bb3480",
+    "drainStreaming": "08ad3610",
+    "focusCollisionBanks": "08809600",
+    "sceneCamera": "08bc7e30"
+  },
+  "profiles": {
+    "collision.cpp": "gp"
+  },
+  "symbolic_review": [
+    "clearPendingCollision",
+    "streamCameraCollision"
+  ]
+}

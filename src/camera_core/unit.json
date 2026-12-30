@@ -1,0 +1,51 @@
+{
+  "functions": {
+    "activeLook": "08a1c658",
+    "adjustFade": "08a1cf7c",
+    "endSmoothing": "08a1db18",
+    "fadeState": "08a1c770",
+    "finishScript": "08a1c504",
+    "isNeutralLook": "08a1c6c0",
+    "isSideLook": "08a1c714",
+    "positionActionView": "08a1cf5c",
+    "setCameraAim": "08a1d614",
+    "setCameraOffset": "08a1ce68",
+    "setFixedView": "08a1d580",
+    "setScriptPercent": "08a1d8a0",
+    "setZoom": "08a1d008",
+    "slotScript": "08a1c544",
+    "specialRequest": "08a1d7c4",
+    "startScriptView": "08a1d5f0",
+    "viewIndex": "08a1d810"
+  },
+  "imports": {
+    "fadeAlpha": "08badb1b",
+    "fadeBlue": "08badb1a",
+    "fadeGreen": "08badb19",
+    "fadeRed": "08badb18"
+  },
+  "profiles": {
+    "fixed.cpp": "stream",
+    "offsets.cpp": "gp_unscheduled",
+    "slots.cpp": "gp"
+  },
+  "symbolic_review": [
+    "slotScript",
+    "activeLook",
+    "isNeutralLook",
+    "isSideLook",
+    "fadeState",
+    "positionActionView",
+    "setZoom",
+    "startScriptView",
+    "setScriptPercent",
+    "finishScript",
+    "specialRequest",
+    "endSmoothing",
+    "setFixedView",
+    "viewIndex",
+    "setCameraOffset",
+    "adjustFade",
+    "setCameraAim"
+  ]
+}

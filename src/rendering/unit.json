@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "chooseDistant": "08aae140",
+    "chooseModel": "08aae058",
+    "drawLimit": "08aae0ec"
+  },
+  "imports": {
+    "sceneCamera": "08bc7e30"
+  },
+  "profiles": {
+    "model.cpp": "debug"
+  },
+  "symbolic_review": [
+    "chooseModel",
+    "drawLimit",
+    "chooseDistant"
+  ]
+}

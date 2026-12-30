@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "appendWidget": "08ae265c"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "moveStorage": "08af54a4",
+    "releaseBytes": "08abe398",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "widget.cpp": "gp"
+  },
+  "symbolic_review": []
+}

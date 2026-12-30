@@ -1,0 +1,29 @@
+{
+  "functions": {
+    "findObjectByHandle": "08990354",
+    "findPedByHandle": "089902d4",
+    "findVehicleByHandle": "08990314",
+    "handleOfObject": "08990334",
+    "handleOfPed": "089902b4",
+    "handleOfVehicle": "089902f4",
+    "makeObjectHandle": "08b66a10",
+    "makePedHandle": "08b67368",
+    "makeVehicleHandle": "08b6cc28",
+    "resolveHandle_08b65c68": "08b65c68",
+    "resolveHandle_08b65cc4": "08b65cc4",
+    "resolveHandle_08b65d28": "08b65d28"
+  },
+  "imports": {
+    "objectPool_08badef8": "08badef8",
+    "objectPool_08badefc": "08badefc",
+    "objectPool_08badf08": "08badf08"
+  },
+  "profiles": {
+    "handles.cpp": "gp"
+  },
+  "symbolic_review": [
+    "makePedHandle",
+    "makeVehicleHandle",
+    "makeObjectHandle"
+  ]
+}

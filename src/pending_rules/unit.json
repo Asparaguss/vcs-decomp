@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "queueGroups": "0895629c"
+  },
+  "imports": {
+    "testRule": "08941b38",
+    "worldMarker": "0895742c"
+  },
+  "profiles": {
+    "pending_rules.cpp": "stream_constp1"
+  },
+  "symbolic_review": [
+    "queueGroups"
+  ]
+}

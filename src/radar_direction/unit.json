@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "drawDirection": "0881651c"
+  },
+  "imports": {
+    "cases_drawDirection": "08b745d8",
+    "drawIcon": "08af4650",
+    "initRect": "089d1b1c",
+    "radarIconTable": "08b8a658",
+    "radarTime": "08bafd90",
+    "radarTint": "08a3550c",
+    "wrapAngle": "08a8f0b4"
+  },
+  "profiles": {
+    "direction.cpp": "gp"
+  },
+  "symbolic_review": [
+    "drawDirection"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "buildGridLists": "088178a0"
+  },
+  "imports": {
+    "activateSceneHeap": "089b9abc",
+    "allocateImage": "08abe57c",
+    "copyList": "089645dc",
+    "geDisplay": "08bc7370",
+    "openCursor": "088df9d0",
+    "sceneHeap": "08bc7230"
+  },
+  "profiles": {
+    "lists.cpp": "gp"
+  },
+  "symbolic_review": [
+    "buildGridLists"
+  ]
+}

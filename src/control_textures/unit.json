@@ -1,0 +1,34 @@
+{
+  "functions": {
+    "loadBoardTextures": "088b9570",
+    "loadHudTextures": "089babc4",
+    "loadPanelTextures": "08b3f5d4"
+  },
+  "imports": {
+    "acquireSpriteTexture": "08a65c4c",
+    "findTextureSlot": "08aaeca4",
+    "hudNames": "08ba18b0",
+    "hudSlot": "08baedac",
+    "hud_dot": "08baea04",
+    "hud_finder": "08bae9fc",
+    "hud_laser": "08baea00",
+    "hud_rocket": "08bae9f8",
+    "hud_sniper": "08bae9f4",
+    "loadMaskedSprite": "08af4530",
+    "mask_dot": "08baed50",
+    "mask_finder": "08baed6c",
+    "name_dot": "08baed44",
+    "name_finder": "08baed5c",
+    "name_laser": "08baed2c",
+    "name_rocket": "08baec88",
+    "name_sniper": "08baed00",
+    "resetHudAfterLoad": "089bacf0",
+    "restoreDictionary": "08aaefe8",
+    "saveDictionary": "08aaefc8",
+    "selectSlot": "08aaef5c"
+  },
+  "profiles": {
+    "load.cpp": "gp16"
+  },
+  "symbolic_review": []
+}

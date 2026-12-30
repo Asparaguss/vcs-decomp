@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "startComposites": "08a086e0"
+  },
+  "imports": {
+    "compositeA": "08e759c0",
+    "compositeB": "08e76200",
+    "firstCommands": "08e751c0",
+    "geDisplay": "08bc7370",
+    "openCursor": "088df9d0",
+    "resetCursor": "088df9b0",
+    "secondCommands": "08e75a00"
+  },
+  "profiles": {
+    "ge.cpp": "gp_nosourcedebug1"
+  },
+  "symbolic_review": []
+}

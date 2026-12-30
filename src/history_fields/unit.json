@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "readAxisRecord": "08823f08",
+    "readLabelRecord": "08b1eb08",
+    "readPointRecord": "08a3f264"
+  },
+  "imports": {
+    "readCommon": "089e825c",
+    "readTextField": "08964ee0",
+    "readVec3": "08964cc8"
+  },
+  "profiles": {
+    "vectors.cpp": "gp"
+  },
+  "symbolic_review": []
+}

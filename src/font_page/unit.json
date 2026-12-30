@@ -1,0 +1,21 @@
+{
+  "functions": {
+    "ensureGlyphs": "08afd8d8",
+    "firstGlyph": "08afd788",
+    "foldCode": "08afd950",
+    "secondGlyph": "08afd854"
+  },
+  "imports": {
+    "readHalf_08afd768": "08afd768",
+    "readHalf_08afd770": "08afd770"
+  },
+  "profiles": {
+    "glyph_page.cpp": "gp"
+  },
+  "symbolic_review": [
+    "firstGlyph",
+    "secondGlyph",
+    "ensureGlyphs",
+    "foldCode"
+  ]
+}

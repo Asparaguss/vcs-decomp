@@ -1,0 +1,29 @@
+{
+  "functions": {
+    "controllerKey": "08ab9874",
+    "expandMessage": "08ab96bc",
+    "insertNumbers": "08abad24"
+  },
+  "imports": {
+    "cases_controllerKey": "08b82f98",
+    "controllerForPlayer": "0898b428",
+    "decimalFormat": "08bb1620",
+    "fillBytes": "08b5814c",
+    "formatPath": "08b562d8",
+    "initLabelService": "089f620c",
+    "labelService": "08baf748",
+    "narrowControllerLabel": "089f5a5c",
+    "reserveObject_08abe278": "08abe278",
+    "resolveLabel": "089f6390",
+    "stringBytes": "08b58974",
+    "widenLabel": "08887b04"
+  },
+  "profiles": {
+    "message_expand.cpp": "gp"
+  },
+  "symbolic_review": [
+    "expandMessage",
+    "controllerKey",
+    "insertNumbers"
+  ]
+}

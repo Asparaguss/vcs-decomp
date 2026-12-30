@@ -1,0 +1,33 @@
+{
+  "functions": {
+    "clearFrameTree": "0897320c",
+    "cloneFrameHierarchy": "08973670",
+    "destroyFrame": "089730ac",
+    "frameIsDirty": "089736f4",
+    "refreshFrameRoot": "089736bc",
+    "releaseFrameChildren": "089732a0",
+    "releaseFrameHierarchy": "089732f4",
+    "releaseOwnedFrame": "08973274"
+  },
+  "imports": {
+    "copyFrameBranch": "08973314",
+    "freeObject": "08abe2c0",
+    "markFrame": "08972d80",
+    "releaseFrameTree": "08969150",
+    "setFrameRoot": "08972ef4",
+    "unlinkFrame": "0897303c"
+  },
+  "profiles": {
+    "hierarchy.cpp": "gp"
+  },
+  "symbolic_review": [
+    "clearFrameTree",
+    "destroyFrame",
+    "releaseOwnedFrame",
+    "releaseFrameChildren",
+    "releaseFrameHierarchy",
+    "cloneFrameHierarchy",
+    "refreshFrameRoot",
+    "frameIsDirty"
+  ]
+}

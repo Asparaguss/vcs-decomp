@@ -1,0 +1,26 @@
+{
+  "functions": {
+    "clearPoolSelection": "08a79d84",
+    "collectMarkedObjects": "08a79bd8",
+    "startPoolSelection": "08a79bac"
+  },
+  "imports": {
+    "batchCount_08bb44b0": "08bb44b0",
+    "batchCount_08bb44b4": "08bb44b4",
+    "batchCount_08bb44b8": "08bb44b8",
+    "batchCount_08bb44bc": "08bb44bc",
+    "clearDistanceDrawQueue": "08b6e5d8",
+    "createDistanceDrawQueue": "08b6e538",
+    "distanceQueue": "08ba1ea0",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "objectPool": "08badf00",
+    "reserveArray": "08abe29c",
+    "selectedObjectCount": "08bb07e8",
+    "selectedObjects": "08bb07e4"
+  },
+  "profiles": {
+    "select.cpp": "gp"
+  },
+  "symbolic_review": []
+}

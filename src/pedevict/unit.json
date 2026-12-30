@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "evictPedestrian": "08ad5914"
+  },
+  "imports": {
+    "entryAt": "08ad3f30",
+    "imageReady": "08ad4e34",
+    "modelCount": "08bb3b48",
+    "models": "08bb1d78",
+    "releaseArchiveImage": "08ad43f0",
+    "zonePeds": "08baef20"
+  },
+  "profiles": {
+    "pedevict.cpp": "gp"
+  },
+  "symbolic_review": [
+    "evictPedestrian"
+  ]
+}

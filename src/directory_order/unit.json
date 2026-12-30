@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "resetDirectoryOrder": "088b707c"
+  },
+  "imports": {
+    "allocateBytes": "08abe308",
+    "moveStorage": "08af54a4",
+    "releaseBytes": "08abe398",
+    "reserveVector_08b685a0": "08b685a0",
+    "retryAllocation": "08b65438"
+  },
+  "profiles": {
+    "order.cpp": "gp"
+  },
+  "symbolic_review": []
+}

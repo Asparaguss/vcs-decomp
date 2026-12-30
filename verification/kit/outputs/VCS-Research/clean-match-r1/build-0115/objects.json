@@ -1,0 +1,2280 @@
+{
+  "action_buttons/buttons.cpp": {
+    "canonical_sha256": "04f8fa21c527e9270880bac5083720ed5dd2fbc94491e17ecd7d5f8994e737de",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/action_buttons/buttons.o",
+    "profile": "gp"
+  },
+  "action_camera/camera.cpp": {
+    "canonical_sha256": "9769c54829b96ba8e20eec9e89a7f1b0b0e327e75399adfe1e4338e6ae912741",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/action_camera/camera.o",
+    "profile": "gp"
+  },
+  "action_events/events.cpp": {
+    "canonical_sha256": "8b7888daa3ea64ce22d0c90ee7244b158dfe27b58c3e11df0e7b44d423debeba",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xmopt=1",
+      "-Xfcm=0"
+    ],
+    "object": "objects/action_events/events.o",
+    "profile": "gp_mopt1"
+  },
+  "action_keys/keys.cpp": {
+    "canonical_sha256": "9fa2067877407f4fc1f340f988e010d912b759bdfd9652d5028f8e39a66cd8ea",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/action_keys/keys.o",
+    "profile": "gp"
+  },
+  "action_pair/match.cpp": {
+    "canonical_sha256": "6a42c618cff45ad2dca4758b1495aefb3765c2c2c02aa7902a4edcada1a70260",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/action_pair/match.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "action_select/select.cpp": {
+    "canonical_sha256": "78ae671a6c8ab709c46b85911338907912b07d52f8552b67f3541a550b6e2210",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/action_select/select.o",
+    "profile": "gp"
+  },
+  "action_slots/action_slots.cpp": {
+    "canonical_sha256": "6e6907fa65eea89e350fb93039478af03cc27b50e20c40e604cba6dde33e8f7a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/action_slots/action_slots.o",
+    "profile": "gp"
+  },
+  "action_view/mode.cpp": {
+    "canonical_sha256": "7f494917cb7623e0f2796cac1314f26915f97c2558d132dad36f2b1d1a5eaea2",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/action_view/mode.o",
+    "profile": "gp"
+  },
+  "actions_core/actions.cpp": {
+    "canonical_sha256": "dc07994389acf920ab80de60e9847e47bc0a261ca2ff8dd4795625ed1f3e2cbf",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/actions_core/actions.o",
+    "profile": "gp"
+  },
+  "activation/activate.cpp": {
+    "canonical_sha256": "3a0949e0fdb676902f66214fe89dc99c9866ffae212a9725fe338e596df8d188",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/activation/activate.o",
+    "profile": "stream"
+  },
+  "actor_list/actor_list.cpp": {
+    "canonical_sha256": "8a95405b25cef79911c8a08687f89deec0f41b404af94331891ffb3f4e65af9c",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/actor_list/actor_list.o",
+    "profile": "gp"
+  },
+  "archive/api.cpp": {
+    "canonical_sha256": "fed8b4a706ba49d4d6c2b87c6c860936800fcc62fd9f118abed927c72afc0fe1",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/archive/api.o",
+    "profile": "gp"
+  },
+  "archive/index.cpp": {
+    "canonical_sha256": "6f8850cef6434d4e2422028d3f3fea28a8bdb9241ce7bb8de829b3157ea42616",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/archive/index.o",
+    "profile": "gp"
+  },
+  "archive/queue.cpp": {
+    "canonical_sha256": "c3644ab1ac057baac90979b9855faebc888b9a274c1c20df7cd3f77feecadf4c",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/archive/queue.o",
+    "profile": "gp"
+  },
+  "area/area.cpp": {
+    "canonical_sha256": "6b6d0a419f22d733120cc7c15075209a608b95116e877f29d7427f3e76301901",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/area/area.o",
+    "profile": "stream"
+  },
+  "assign_text/assign_text.cpp": {
+    "canonical_sha256": "848219297d305608493bca8b94aa58c840762b6b03c08fa00b52db43bf343452",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/assign_text/assign_text.o",
+    "profile": "gp"
+  },
+  "atomic_level/geometry.cpp": {
+    "canonical_sha256": "c25619efbfadfc87ccecad385a088d0b0ed81e5d14cc8934ee5619907c24ac9f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/atomic_level/geometry.o",
+    "profile": "gp"
+  },
+  "atomic_level/level.cpp": {
+    "canonical_sha256": "750aa489619f7d48e007f3c657596c0c9db208027cae4869dcaa7c88a70575a9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/atomic_level/level.o",
+    "profile": "gp"
+  },
+  "buckets/buckets.cpp": {
+    "canonical_sha256": "31726033acb73822b733d329e7cf2ce33d22b0cb5f7383be85fd136ca406d3ca",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G16"
+    ],
+    "object": "objects/buckets/buckets.o",
+    "profile": "gp16"
+  },
+  "buckets/containers.cpp": {
+    "canonical_sha256": "deaf9f323309868fda54aa3bbb9fa523a703e4f90e4561039a3f72945a44a3f4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/buckets/containers.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "callback/callback.cpp": {
+    "canonical_sha256": "1333522c09cefac4aaf675af3a7bc219116e35f259b5b5b0b477d6d67a87047c",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/callback/callback.o",
+    "profile": "stream"
+  },
+  "callback/handle.cpp": {
+    "canonical_sha256": "e5069cbf78e9c1d2b505de0122d14482e7ae58fbb6ac2cedae94306a5db0f1b6",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=0"
+    ],
+    "object": "objects/callback/handle.o",
+    "profile": "gp_unscheduled"
+  },
+  "camera_banks/collision.cpp": {
+    "canonical_sha256": "f250ed0909d09e76e03644bc3cb11e55a98e331d6804a890baef7e2152558ef4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/camera_banks/collision.o",
+    "profile": "gp"
+  },
+  "camera_core/fixed.cpp": {
+    "canonical_sha256": "eae2e2945141f2b0ae9799771664a61cea44b8821d85a374cd1b4f936203ba54",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/camera_core/fixed.o",
+    "profile": "stream"
+  },
+  "camera_core/offsets.cpp": {
+    "canonical_sha256": "e47b6afaae1190f80fde373b8563f37978105b0a15c36d9a143b5e366bb02d94",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=0"
+    ],
+    "object": "objects/camera_core/offsets.o",
+    "profile": "gp_unscheduled"
+  },
+  "camera_core/slots.cpp": {
+    "canonical_sha256": "ce4d9d88b6ee1267f73dc25c3ee3847a81dc8746c3f149f5ef0a22e74f9667d7",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/camera_core/slots.o",
+    "profile": "gp"
+  },
+  "camera_height/height.cpp": {
+    "canonical_sha256": "f34a8a7e1cf87a025a31bc59a7a8130c5815fadb42617d5d40f0f8fdff166e9f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/camera_height/height.o",
+    "profile": "stream"
+  },
+  "channel/api.cpp": {
+    "canonical_sha256": "38ff8eb1567874c5b9a8aa36fdffa79495ed793a6cc9249e777a5fb0bf3038f0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/channel/api.o",
+    "profile": "gp"
+  },
+  "channel/ops.cpp": {
+    "canonical_sha256": "6c0a389f140d1c71635ba40509396ef88eae261cef6e261940af0c55f382cc63",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/channel/ops.o",
+    "profile": "gp"
+  },
+  "channel/pause.cpp": {
+    "canonical_sha256": "64bddc6f7768c2ef5d76cce52980cc4fd6fd08dd716352854460ef00409be011",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/channel/pause.o",
+    "profile": "stream"
+  },
+  "channel/queue.cpp": {
+    "canonical_sha256": "63dbfaefa160e0f3c46169d1c4be272d823d091a1adebf77b7cd792922a7257a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/channel/queue.o",
+    "profile": "gp"
+  },
+  "clear_heap/heapstart.cpp": {
+    "canonical_sha256": "cb9a364d51f5d2a29fda946b6142e9467ec056cdcf5fcd80934e6565fc070e0f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clear_heap/heapstart.o",
+    "profile": "gp"
+  },
+  "clients/clients.cpp": {
+    "canonical_sha256": "90084cd7c747d20cd37cb331bb1512db2f1cd866308e2377c0760376458a1afa",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G16"
+    ],
+    "object": "objects/clients/clients.o",
+    "profile": "gp16"
+  },
+  "clones01/constructors_gp.cpp": {
+    "canonical_sha256": "780cd332f2207a1fb12debee43ef43649e0e18f3f8c8d54aa578609240dff482",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones01/constructors_gp.o",
+    "profile": "gp"
+  },
+  "clones01/delegates_gp.cpp": {
+    "canonical_sha256": "dcd9d0ec2ffae26b1360d7ac6fd8784a7eeb0c06df6cd4aeb244b656af44d7fe",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones01/delegates_gp.o",
+    "profile": "gp"
+  },
+  "clones01/destructors_gp.cpp": {
+    "canonical_sha256": "cbb4edc4ce972111e4bda1ea4876cc2686c2d36d25b04238f18bcc8584830f45",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones01/destructors_gp.o",
+    "profile": "gp"
+  },
+  "clones01/destructors_stream.cpp": {
+    "canonical_sha256": "d65026fdae5a4f3f90bd46aafd21542f53bfbb81150792ae6a4b9a0a0f75bc9d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/clones01/destructors_stream.o",
+    "profile": "stream"
+  },
+  "clones01/events_gp.cpp": {
+    "canonical_sha256": "334869c4dd777528ddbda86761821cb294d3f0d2d852ff58a839945ea0d3b423",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones01/events_gp.o",
+    "profile": "gp"
+  },
+  "clones01/pools_gp.cpp": {
+    "canonical_sha256": "e0f0f62fc10bd25cc75cd07bc5ef6db16c229ae827131058cf5a9331209ad21a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones01/pools_gp.o",
+    "profile": "gp"
+  },
+  "clones01/types_gp.cpp": {
+    "canonical_sha256": "6d62f814a0d64b9e7ceb18fcf7474246f3fec8f854dadffe5639f69e5e689302",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones01/types_gp.o",
+    "profile": "gp"
+  },
+  "clones02/selectors.cpp": {
+    "canonical_sha256": "f738529f6b721f0c58513355c7b39a4a9c1c1576569c35bae6df6d68cebf1787",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones02/selectors.o",
+    "profile": "gp"
+  },
+  "clones03/script_gp.cpp": {
+    "canonical_sha256": "7f7a00b2dedf57e3de4568cda8094fd302ac9d3b86d57e8c48e9f9b4caa5955c",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones03/script_gp.o",
+    "profile": "gp"
+  },
+  "clones03/script_stream.cpp": {
+    "canonical_sha256": "4fa0a2102897872109b56e5382a0854aa405344c60a10947792e33b011247179",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/clones03/script_stream.o",
+    "profile": "stream"
+  },
+  "clones04/constructors_gp.cpp": {
+    "canonical_sha256": "c9bc0ff46ff87820062cd1f0bbb626c7cdbb9d69b0bd88d685f32a6fa03268a1",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones04/constructors_gp.o",
+    "profile": "gp"
+  },
+  "clones05/tags_gp.cpp": {
+    "canonical_sha256": "80a927097ac3afafba3acc15b829d031c60e6b4bf80d03c0b8ef64d5f39d76d9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones05/tags_gp.o",
+    "profile": "gp"
+  },
+  "clones05/virtuals_gp.cpp": {
+    "canonical_sha256": "8bff72799588f25fe5f7d83c6eedc919f7199e813281b90a1f69d44deb765ae7",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones05/virtuals_gp.o",
+    "profile": "gp"
+  },
+  "clones06/selectors.cpp": {
+    "canonical_sha256": "254653ba9943a2027f25d170c7d036ea9be3b82f9463c0367fe93e461f1c6c6e",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones06/selectors.o",
+    "profile": "gp"
+  },
+  "clones07/cleanup_gp.cpp": {
+    "canonical_sha256": "66970cffbc721beaafa10361f62547e9df2b5095705dae87c2a439f59b4e1152",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones07/cleanup_gp.o",
+    "profile": "gp"
+  },
+  "clones07/cleanup_gp_nosourcedebug1.cpp": {
+    "canonical_sha256": "2149e7f35510b66592c70faab575d901537be940de3d6cca4a5aae805bcf9563",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/clones07/cleanup_gp_nosourcedebug1.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "clones07/float_gp.cpp": {
+    "canonical_sha256": "7ca56edd161a48cc935402c26f02e21b9b16fb0b389cc5d3ab2a86a6e901c81f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones07/float_gp.o",
+    "profile": "gp"
+  },
+  "clones07/members_gp.cpp": {
+    "canonical_sha256": "7cc92afce4ecd21afc9a89c84185e134b02869bff4916057da6af000a639ff76",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones07/members_gp.o",
+    "profile": "gp"
+  },
+  "clones07/pools_gp.cpp": {
+    "canonical_sha256": "92115bc94c4c84413313037d1ba510af4add85728be241706b2173d0f1078f4f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones07/pools_gp.o",
+    "profile": "gp"
+  },
+  "clones07/records_gp.cpp": {
+    "canonical_sha256": "1ddfc9d318206de193e4f01b35c4f1318be3f7c833baf13402be03a64f8790c6",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones07/records_gp.o",
+    "profile": "gp"
+  },
+  "clones07/services_gp.cpp": {
+    "canonical_sha256": "426245df4591b3bbed64702bef3eb56ee217601ad7e025a4ac20aecc28db5ef5",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/clones07/services_gp.o",
+    "profile": "gp"
+  },
+  "clones08/display_gp_nosourcedebug1.cpp": {
+    "canonical_sha256": "605fe8149858adf7b8a82929cf36a0b3ae868e5d4d68eee75338d23eac6e570d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/clones08/display_gp_nosourcedebug1.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "collision/collision_exact.cpp": {
+    "canonical_sha256": "dd282cca3fa91e4fd3af5826c629660ebca68da859d252b0e7d17107458d0bd3",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xfcm=2"
+    ],
+    "object": "objects/collision/collision_exact.o",
+    "profile": "gp_fcm"
+  },
+  "collision/contact.cpp": {
+    "canonical_sha256": "76bdda3e0dc4e2896b4e08097f291f8bce42b7fe7aacf76a6e62968f985a7162",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/collision/contact.o",
+    "profile": "stream"
+  },
+  "collision/paths.cpp": {
+    "canonical_sha256": "162a99351d0970ad03a35fcc652594fc79b13000ea7a2fdf362fa7b10f3cae12",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/collision/paths.o",
+    "profile": "gp"
+  },
+  "completion/complete.cpp": {
+    "canonical_sha256": "7c7317d48afa22b7777591a73a3a89f98433175670d8b0068ba061a1e607c8f4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1",
+      "-Xalias=0"
+    ],
+    "object": "objects/completion/complete.o",
+    "profile": "stream_alias"
+  },
+  "core/access.cpp": {
+    "canonical_sha256": "c51090ae1add69aaa5ee32392cc035d5dcc9bcc9b3257079f7d3324924832f66",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/core/access.o",
+    "profile": "debug"
+  },
+  "cost_queue/detach.cpp": {
+    "canonical_sha256": "956295eac6a968e17af775d5090479139c254c118ba4ae238de0410048f6bb5d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xmopt=2"
+    ],
+    "object": "objects/cost_queue/detach.o",
+    "profile": "gp_mopt2"
+  },
+  "cost_queue/queue.cpp": {
+    "canonical_sha256": "ac43ad788b4344db91730f9cfd09d926c5e94fa9a7b066298f0de26c4f64b9c0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/cost_queue/queue.o",
+    "profile": "gp"
+  },
+  "cycle_jump/jump.cpp": {
+    "canonical_sha256": "c9bd474e47764e0fbc49baf4f2db0aa611aa96ad01fb50e425dd0aee2e399aa1",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/cycle_jump/jump.o",
+    "profile": "gp"
+  },
+  "cycle_measure/wheel.cpp": {
+    "canonical_sha256": "e5a74f234335fea4bfcd01b9ed14756b538dbe22149c6569aee57d8ab8f2d901",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/cycle_measure/wheel.o",
+    "profile": "gp"
+  },
+  "dependencies/dependencies.cpp": {
+    "canonical_sha256": "2d51107616acfb8e2be82e425d9282a2598ad65352a12fae13dedbc97ce022e4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/dependencies/dependencies.o",
+    "profile": "gp"
+  },
+  "district/district.cpp": {
+    "canonical_sha256": "b939ff27e35cc9e6e52761692ed2ae09630039066639562acf5b8209016bbb69",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/district/district.o",
+    "profile": "gp"
+  },
+  "draw_camera/scales.cpp": {
+    "canonical_sha256": "064405683a6801ddb8e81ed9e0cb9256792df4be7ab1a61ae0a1e2454587e9a7",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/draw_camera/scales.o",
+    "profile": "gp"
+  },
+  "draw_fields/draw_fields.cpp": {
+    "canonical_sha256": "2b372224fbaba58a20d5a8329650eb923fdc385581afebd36cf3abb8e650d789",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/draw_fields/draw_fields.o",
+    "profile": "gp"
+  },
+  "draw_model/model.cpp": {
+    "canonical_sha256": "8774b9a6a542ab41e9acc45a93b221160ca78fccff9e44e9629e2a429b2fd5b0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/draw_model/model.o",
+    "profile": "gp"
+  },
+  "draw_pending/pending.cpp": {
+    "canonical_sha256": "9c43ec4b95f0c2b3eb5efedafe7226f0b0d1ec9f008ff68ddb88729b25e26464",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/draw_pending/pending.o",
+    "profile": "gp"
+  },
+  "draw_queue/dispatch.cpp": {
+    "canonical_sha256": "8c912419076f2e6108227a42948b12771344969a5ab6bc16ef76ec3fa75641ae",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/draw_queue/dispatch.o",
+    "profile": "gp"
+  },
+  "draw_queue/queues.cpp": {
+    "canonical_sha256": "099ddff799c4f763549f14fcbc276d0e8905a8e5380a1f3a3437bf47af795597",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/draw_queue/queues.o",
+    "profile": "gp"
+  },
+  "draw_start/register.cpp": {
+    "canonical_sha256": "d8e293ef4784b87987e3d3c251ece669bd756a07359d57c11360b6a14a787545",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/draw_start/register.o",
+    "profile": "gp"
+  },
+  "dummy/dummy.cpp": {
+    "canonical_sha256": "685cdd72260fa0451207c12e2207fb232d042b9c1f349df335e76cc4753ff971",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/dummy/dummy.o",
+    "profile": "gp"
+  },
+  "emitter/constants.cpp": {
+    "canonical_sha256": "7ce0b125eb8cf3ba8f9a102f36f3d83e34c12da0ccfd8155c72b2325e227a71d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/emitter/constants.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "emitter/dispatch.cpp": {
+    "canonical_sha256": "8fef89c280637a466473cd632176a6186d311879eeb8b9cd1a9bdae18cb0d14c",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/emitter/dispatch.o",
+    "profile": "debug"
+  },
+  "emitter/emit.cpp": {
+    "canonical_sha256": "a3b9f5f9482bc42d183c7b98784c8238e7a855b65c1480226313aca7d10d2f84",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/emitter/emit.o",
+    "profile": "debug"
+  },
+  "emitter/expression.cpp": {
+    "canonical_sha256": "9a70338a071a9da00b6e9a56e3bec12ac8da98b19755bd013ebeeafefc821275",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/emitter/expression.o",
+    "profile": "debug"
+  },
+  "emitter/jumps.cpp": {
+    "canonical_sha256": "140446d01865b776dfcddfc42e07fae655ed93b10e3b494129b224131c9d4838",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/emitter/jumps.o",
+    "profile": "debug"
+  },
+  "emitter/numbers.cpp": {
+    "canonical_sha256": "ae91b91b78298f6a124c8a6e0e4ab50b6d795a6aba431d9efa7c498c7e35473e",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/emitter/numbers.o",
+    "profile": "stream"
+  },
+  "events/service.cpp": {
+    "canonical_sha256": "0a56f06ff85f75bf5fafaa795f9c383399298733d22b82777842191f556907e9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/events/service.o",
+    "profile": "stream"
+  },
+  "eviction/eviction.cpp": {
+    "canonical_sha256": "884e83cac9c054b61a418b9e260ec37574c07045ef19299a82c13ff09c6820bc",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/eviction/eviction.o",
+    "profile": "gp"
+  },
+  "ferris/ferris.cpp": {
+    "canonical_sha256": "004490584223a44a54a977fbd3ab146b65229c8f5c3f7a7c169cbf440ff59b59",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/ferris/ferris.o",
+    "profile": "gp"
+  },
+  "ferris/state.cpp": {
+    "canonical_sha256": "961d151313d2da1f56fd3dd8b122da783b90beee70e87f8fd885c6a2aaef3770",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xcopyp=1"
+    ],
+    "object": "objects/ferris/state.o",
+    "profile": "gp_copyp1"
+  },
+  "frame/frame.cpp": {
+    "canonical_sha256": "e92166db3983414098a8c9622bca140704e298bb17bb5d506ddb868e462d0c7d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/frame/frame.o",
+    "profile": "gp"
+  },
+  "frame/tree.cpp": {
+    "canonical_sha256": "862dc2b736b99d3956a3104d1a5219c989bb996bae849f1712443472aa188fac",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xalias=1"
+    ],
+    "object": "objects/frame/tree.o",
+    "profile": "gp_alias1"
+  },
+  "frame_binding/bindings.cpp": {
+    "canonical_sha256": "6417a38ca609b1f461519c3ae86486d430c014813ade66a467e44d999b5b2a94",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/frame_binding/bindings.o",
+    "profile": "gp"
+  },
+  "frame_clone/clone.cpp": {
+    "canonical_sha256": "474a6c7cbfa2d8b34fe0cffafdaee113836b29944228fe0a460adbd39022f646",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/frame_clone/clone.o",
+    "profile": "gp"
+  },
+  "frame_index/parts.cpp": {
+    "canonical_sha256": "a432d8ddcbc7f0f95f0fc40231b43fe306ae807f3999a0c3b9ca7a73c29e0a37",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/frame_index/parts.o",
+    "profile": "gp"
+  },
+  "frame_poses/poses.cpp": {
+    "canonical_sha256": "093ce83fb9a8cbbd88b11dfeafe39d23d1aeae259ee64735b2635a0537af226a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/frame_poses/poses.o",
+    "profile": "gp"
+  },
+  "frame_release/hierarchy.cpp": {
+    "canonical_sha256": "262ac11c6946e00f34450c2e538cea7a05588000bb5f94b364350bcdf82a6ad2",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/frame_release/hierarchy.o",
+    "profile": "gp"
+  },
+  "geometry/vertical.cpp": {
+    "canonical_sha256": "81011d4e3b5569a763648c4428a3eb560c577b2c0992a08c671ec571433e7db5",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/geometry/vertical.o",
+    "profile": "stream"
+  },
+  "grow_buckets/grow_buckets.cpp": {
+    "canonical_sha256": "bf4456d24962a74efd13b59cb0b21821ccb2c949a71375f2a8b80b12bc5c7e08",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xalias=0"
+    ],
+    "object": "objects/grow_buckets/grow_buckets.o",
+    "profile": "gp_alias0"
+  },
+  "handles/handles.cpp": {
+    "canonical_sha256": "fb685a7ef4da37541635f5013b862317fabea74058661b27aaaec9e34239b12b",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/handles/handles.o",
+    "profile": "gp"
+  },
+  "hinges/hinges.cpp": {
+    "canonical_sha256": "1059e4eb08c5afc7b1bbc749f79ca400533fae329a91da88999cffe79e9c0809",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/hinges/hinges.o",
+    "profile": "gp"
+  },
+  "hinges/motion.cpp": {
+    "canonical_sha256": "a50ed0eaec67e6ef0682ec08a85c8a874509598ff460a7b72c38ec1e8962ab61",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/hinges/motion.o",
+    "profile": "stream"
+  },
+  "history_type/history.cpp": {
+    "canonical_sha256": "b0c52995790f66d6c4f76cddf73527d7de541d51eda425fa1b3e5fd7014ec7f0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/history_type/history.o",
+    "profile": "gp"
+  },
+  "image_install/image_install.cpp": {
+    "canonical_sha256": "76dc18c4774aecf1ad5ecf416d0a342e001925042ec84e1a1c1a1b736d380e8b",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xconstp=0"
+    ],
+    "object": "objects/image_install/image_install.o",
+    "profile": "gp_constp0"
+  },
+  "images/images.cpp": {
+    "canonical_sha256": "c5272c76c8a0865042d9331f69bc2add68d35d8e5e0fc485d0123cc69e0009be",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/images/images.o",
+    "profile": "gp"
+  },
+  "insert_key/insert_key.cpp": {
+    "canonical_sha256": "5ed9de23256ff5a0a7f71fc0dae22d7f1fdcf621ecc6f1d6ec212eb83684a41a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xalias=0"
+    ],
+    "object": "objects/insert_key/insert_key.o",
+    "profile": "gp_alias0"
+  },
+  "keys/keys.cpp": {
+    "canonical_sha256": "181c5b58b9f3024606ce25f17dd102726f4541a168c78f08308af620594cfb03",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/keys/keys.o",
+    "profile": "gp"
+  },
+  "leaves/bits.cpp": {
+    "canonical_sha256": "21201fd295781d923d6f8ec5afb84eeaa066ed8438983bf94e111aa1ff8149c2",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/leaves/bits.o",
+    "profile": "debug"
+  },
+  "leaves/bytes.cpp": {
+    "canonical_sha256": "4e49663f465af062198a07b0a973c2b59a23c733214d72d2a8ca7687581d9565",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/leaves/bytes.o",
+    "profile": "debug"
+  },
+  "leaves/floats.cpp": {
+    "canonical_sha256": "c4a3ef84509a1b4ca4abda4cd38727b3ec1dc433bd8968dc7f97e539f90c98cf",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/leaves/floats.o",
+    "profile": "debug"
+  },
+  "leaves/globals.cpp": {
+    "canonical_sha256": "6aa8e9759c98e82ae06e6e52a5116e54279866b8e106a1b874b42b63e237c1b1",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/leaves/globals.o",
+    "profile": "gp"
+  },
+  "leaves/halves.cpp": {
+    "canonical_sha256": "4186b820e64fdd9df3ef1532f3b648c1a02f480e35ee3b3444123060856884bc",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/leaves/halves.o",
+    "profile": "debug"
+  },
+  "leaves/pointers.cpp": {
+    "canonical_sha256": "870041b229a9fad109ad6a53dfb394db757409459df15ea921fdb278f30d54a7",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/leaves/pointers.o",
+    "profile": "debug"
+  },
+  "leaves/values.cpp": {
+    "canonical_sha256": "d8965dec2726b7fbbe60723af135b8ab6094bff602045cbda0bb99717cba794c",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/leaves/values.o",
+    "profile": "debug"
+  },
+  "leaves/words.cpp": {
+    "canonical_sha256": "ec3a0ce548282d01566bdb8aa820df08a8f319117880f41e3452dc6e5b6be670",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/leaves/words.o",
+    "profile": "debug"
+  },
+  "level_alpha/alpha.cpp": {
+    "canonical_sha256": "17631e67a1e12fc73c09772370bce5756ddd5ff5d3df3b35fd3e67a76ccd2fd4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/level_alpha/alpha.o",
+    "profile": "gp"
+  },
+  "level_draw/parts.cpp": {
+    "canonical_sha256": "546d3442dbf4340d71c4ba356dd556879c443b8cb1cffa7d04d1b9bdfdac54df",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/level_draw/parts.o",
+    "profile": "gp"
+  },
+  "level_facing/facing.cpp": {
+    "canonical_sha256": "61998f364bfddfbf7600e57f59eaba08de8d287e68d4b9461f4535dcd229646b",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/level_facing/facing.o",
+    "profile": "gp"
+  },
+  "level_flags/flags.cpp": {
+    "canonical_sha256": "0d4e8ef58b10f6efbfeb4a54599251b3968152154bc0cfa081d41860a2c6dd8d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/level_flags/flags.o",
+    "profile": "gp"
+  },
+  "level_flags/masks.cpp": {
+    "canonical_sha256": "7ed17b099634ffc183c75c59ba56ea2c20161fb4841974bb2b4a1b47efad85f5",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/level_flags/masks.o",
+    "profile": "gp"
+  },
+  "material_visit/materials.cpp": {
+    "canonical_sha256": "dfd09326b0da0813447c0d2184b4611c5d48639d5fdfedf728addbfa983af36c",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/material_visit/materials.o",
+    "profile": "gp"
+  },
+  "memory/accounting.cpp": {
+    "canonical_sha256": "2c449cc78a155dbfff94042509afb046fd814be8e7f0f351897cb81fc19363b0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-Xmopt=2"
+    ],
+    "object": "objects/memory/accounting.o",
+    "profile": "mopt2"
+  },
+  "memory/blocks.cpp": {
+    "canonical_sha256": "7f27d82c3471ec48e81d2db9f44eaa36e9f808f5cdbeb624c286e57d2feb9cc6",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/memory/blocks.o",
+    "profile": "debug"
+  },
+  "memory/compaction.cpp": {
+    "canonical_sha256": "8458593418080dac6adbf68ae6f45f0a8f680d27a4f90065bd935938a424cddd",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/memory/compaction.o",
+    "profile": "gp"
+  },
+  "memory/images.cpp": {
+    "canonical_sha256": "b27573a6338665fd972ce41a0dfb97f6245f35358382f33cdb7790e961a0ba76",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/memory/images.o",
+    "profile": "debug"
+  },
+  "memory/pages.cpp": {
+    "canonical_sha256": "716a6884c1d1eec08f57b973a880c5f82377d954ea2629ae435efc8adc4fc8e3",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/memory/pages.o",
+    "profile": "debug"
+  },
+  "memory/pools.cpp": {
+    "canonical_sha256": "7037a287544ab3ed92f2c89154bb2653cccc7a70054d5d63654ea9858272a3ee",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/memory/pools.o",
+    "profile": "gp"
+  },
+  "memory/requests.cpp": {
+    "canonical_sha256": "e013e8a5c92d9748de04f321f5db392c25a4c7a9fbae933b445d6ec98ea5d662",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/memory/requests.o",
+    "profile": "debug"
+  },
+  "memory/tree.cpp": {
+    "canonical_sha256": "4e197751f4cfb38309bc5b1131bdf8ec0abd89ff150472b7886453070d05392c",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/memory/tree.o",
+    "profile": "debug"
+  },
+  "memory/wrappers.cpp": {
+    "canonical_sha256": "e0558b0bedea23dc195ef511e667742329a6ab96cdb31e35797ab877678935a9",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/memory/wrappers.o",
+    "profile": "debug"
+  },
+  "menu_match/menu_match.cpp": {
+    "canonical_sha256": "ef81fd8ae82a46212e4968442c75e03d45f5718f9b43fd9c65c3ed7e63e77b67",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G16"
+    ],
+    "object": "objects/menu_match/menu_match.o",
+    "profile": "gp16"
+  },
+  "model_bind/model_bind.cpp": {
+    "canonical_sha256": "517e92b5c72b405105cd1bad0227c812011d88c3d47638fd2a4aa42dc8b2af67",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/model_bind/model_bind.o",
+    "profile": "gp"
+  },
+  "named/named.cpp": {
+    "canonical_sha256": "62db10fb2016082a2e5e10bdeb4c9ad8511f9b216206b9fe96933f6cdc3f59c9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/named/named.o",
+    "profile": "gp"
+  },
+  "objects/objects.cpp": {
+    "canonical_sha256": "67e79e6cea380d908e459ec33265a46e4268e7320aa060be4c9721842c908db7",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/objects/objects.o",
+    "profile": "gp"
+  },
+  "packet_fields/common.cpp": {
+    "canonical_sha256": "3a3b86583980cf3c26db7caea88eacc2ac1abca4fe540213dccc346f6dca29d5",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/packet_fields/common.o",
+    "profile": "gp"
+  },
+  "packet_fields/factory.cpp": {
+    "canonical_sha256": "47cca2d10d4aed60f60d4d643789a36fab227e0931147d24c48dddd4dbf99699",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/packet_fields/factory.o",
+    "profile": "gp"
+  },
+  "packet_fields/fields.cpp": {
+    "canonical_sha256": "e03af6e4bcae9436002f8053ea4186a967f7a12c8f7338439e87f81eb415cf6a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xalias=1"
+    ],
+    "object": "objects/packet_fields/fields.o",
+    "profile": "gp_alias1"
+  },
+  "packet_fields/record.cpp": {
+    "canonical_sha256": "e3fd061daaee48408234e617d7aec3a558823effc292d78f3524784f1d04c6d0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/packet_fields/record.o",
+    "profile": "gp"
+  },
+  "packet_fields/record_create.cpp": {
+    "canonical_sha256": "1a173b9d98dc0c10d7653cfdb9faeedea2dd5410ebc0e8690749ac9e5cd19fa3",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/packet_fields/record_create.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "packets/packets.cpp": {
+    "canonical_sha256": "ee5b8aff0f65ca349ad77313d6951b0e90a2717016703c499c65866e7e65526c",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/packets/packets.o",
+    "profile": "gp"
+  },
+  "partition/heapstart.cpp": {
+    "canonical_sha256": "fd5ebf3b3badb9b871599f822aa9e25ab3f38bd523bddc338da42b2489418a9b",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/partition/heapstart.o",
+    "profile": "gp"
+  },
+  "passes/passes.cpp": {
+    "canonical_sha256": "5658d2b74e617073de80d6f84416e74bbe1a1d6f2933f3c03ac0eb78b42fed3d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=0"
+    ],
+    "object": "objects/passes/passes.o",
+    "profile": "gp_unscheduled"
+  },
+  "path/checksum.cpp": {
+    "canonical_sha256": "d1cfe6006f6c1b4baddfcea289277ff14fa092cebf91b835d30b18335cb97f5d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/path/checksum.o",
+    "profile": "gp"
+  },
+  "path/length.cpp": {
+    "canonical_sha256": "9fe30dcd6358f6c67f767f83fe351a8dbb7144b4d24beed346c72954eaefcde0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/path/length.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "path/pending.cpp": {
+    "canonical_sha256": "ce197ead11d74c7b2dbe3371017befd0da59e057651090b4a67e0f7402686b39",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/path/pending.o",
+    "profile": "gp"
+  },
+  "path/prefix.cpp": {
+    "canonical_sha256": "30ade67b62837bde5950122256756b33c593e8e813f653b1b53e3344d94e773f",
+    "flags": [
+      "-O2",
+      "-G8"
+    ],
+    "object": "objects/path/prefix.o",
+    "profile": "gp_nog"
+  },
+  "pedevict/pedevict.cpp": {
+    "canonical_sha256": "721dead775b04cc6d063d65b5ec9d22ed25eaaae84310d1729a30b5637b40159",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/pedevict/pedevict.o",
+    "profile": "gp"
+  },
+  "pending_bank/point.cpp": {
+    "canonical_sha256": "8f5a78545321f8dee6e445cf7bebb46a204485a1e98fc9087124cffdcba93c7f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G16",
+      "-Xsched=0"
+    ],
+    "object": "objects/pending_bank/point.o",
+    "profile": "gp16_sched0"
+  },
+  "pending_rules/pending_rules.cpp": {
+    "canonical_sha256": "ed5a6b5f46b202a49e56ca8c7bb009a40ffa733cd2ef0a8b1194ea02f8205b5d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1",
+      "-Xconstp=1"
+    ],
+    "object": "objects/pending_rules/pending_rules.o",
+    "profile": "stream_constp1"
+  },
+  "player/player.cpp": {
+    "canonical_sha256": "817e47d34068f28d2080c8986c3bf150917bf9b6791532e9336f0288532953cd",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/player/player.o",
+    "profile": "gp"
+  },
+  "player_events/player_events.cpp": {
+    "canonical_sha256": "371008971593a77bcc4d67ebbbc796d061a2bdf5197dc761639351a055b14bf4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/player_events/player_events.o",
+    "profile": "gp"
+  },
+  "player_span/span.cpp": {
+    "canonical_sha256": "8e336dd301795b90a15a83e5ef21fa80c92ca45de3de6f2ce1400b045dd5ebaf",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/player_span/span.o",
+    "profile": "gp"
+  },
+  "pose/pose.cpp": {
+    "canonical_sha256": "a0e7a55d627ef2b12ce0d2760dff21bea48031b3eeeda531cb7816f7bc5ccff5",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/pose/pose.o",
+    "profile": "gp"
+  },
+  "prepare/prepare.cpp": {
+    "canonical_sha256": "a5846744451758acf5a6d4fd97eaf7ebab3e50f7b7fd2a9f268c5dd8907b6021",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/prepare/prepare.o",
+    "profile": "gp"
+  },
+  "pressure/pressure.cpp": {
+    "canonical_sha256": "392fd63a1c478cc81277733bcc2c7d009882bb00bfe1261cbeb5c8ab9b99e084",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/pressure/pressure.o",
+    "profile": "gp"
+  },
+  "priority/priority.cpp": {
+    "canonical_sha256": "c8eeabe7e121d9a12de600898b4baa9eb5c1b0b4bb7da4c5f294424f6beacbb8",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/priority/priority.o",
+    "profile": "gp"
+  },
+  "radar/radar_draw.cpp": {
+    "canonical_sha256": "ff71a0dcb1df2c61d3a544fc6bdba9e58b519bbf9b5a1c0bf338e60ae546344d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/radar/radar_draw.o",
+    "profile": "gp"
+  },
+  "radar_direction/direction.cpp": {
+    "canonical_sha256": "964a65818105d87e51ce4e578a9e812edfed021e50cb9798d87f692b6ef979b9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/radar_direction/direction.o",
+    "profile": "gp"
+  },
+  "radar_lists/lists.cpp": {
+    "canonical_sha256": "3e2801a1d566780e065544d4590aa04ff2816cf4bed32d331304b886382275de",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/radar_lists/lists.o",
+    "profile": "gp"
+  },
+  "radar_mesh/mesh.cpp": {
+    "canonical_sha256": "a7b28ccf23c73f9843d1fc69ef1079d6ba492da8ac860bc6d69c4bac2b0e6fed",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/radar_mesh/mesh.o",
+    "profile": "gp"
+  },
+  "radaricons/radar_icons.cpp": {
+    "canonical_sha256": "c1cf1013d5a2757294941d5ad70f5e8ffa98ac7cbd7460d8805b18221f77e668",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/radaricons/radar_icons.o",
+    "profile": "gp"
+  },
+  "random/random.cpp": {
+    "canonical_sha256": "d5cb62c5a8012e1d2e044faada8e8c06b45204f3fb10c08ad544ec8f52553254",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/random/random.o",
+    "profile": "gp"
+  },
+  "readers/readers.cpp": {
+    "canonical_sha256": "356524649282428c653789687611a1f42c54070392e8722574467e2d09580762",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G16",
+      "-Xsched=1"
+    ],
+    "object": "objects/readers/readers.o",
+    "profile": "stream16"
+  },
+  "regions/regions.cpp": {
+    "canonical_sha256": "0aa67d509b2dc579ef03cdbb98f976b14553f53ac7304d7c2568d08c38171d96",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/regions/regions.o",
+    "profile": "gp"
+  },
+  "rendering/model.cpp": {
+    "canonical_sha256": "fdf42fc36adfa29d2500574140bff904cdbc8a0c8004d0a609a6b4308887b80b",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/rendering/model.o",
+    "profile": "debug"
+  },
+  "requests/requests.cpp": {
+    "canonical_sha256": "5f9e66fe4524a6d166bde59b6f721010d7c158ebc347caefe5af5f79328b2cfa",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/requests/requests.o",
+    "profile": "gp"
+  },
+  "retirement/retire.cpp": {
+    "canonical_sha256": "7dd8fbc4641c9cd7a354146c1816857c7788d5b944148cf9c3622a422f9a5666",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1",
+      "-Xalias=0"
+    ],
+    "object": "objects/retirement/retire.o",
+    "profile": "stream_alias"
+  },
+  "scene_heap/scene_heap.cpp": {
+    "canonical_sha256": "e5d0b120b581b472277275888f5d6660d22a1bbc757e262c5ab18f0a12decb6a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/scene_heap/scene_heap.o",
+    "profile": "gp"
+  },
+  "script/script.cpp": {
+    "canonical_sha256": "71fd1ff7e49ab4620d8b38c807480f0507312e1405e33f3d2fe2fe9af64c4e96",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/script/script.o",
+    "profile": "gp"
+  },
+  "script_memory/channel_io.cpp": {
+    "canonical_sha256": "cc6eefd98788d64825057d6f746fd04893eef6deca4eaeca2fe95160ed34340e",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/script_memory/channel_io.o",
+    "profile": "debug"
+  },
+  "script_memory/channels.cpp": {
+    "canonical_sha256": "81d07f1486a9a6ac638812b544ea3f65f8db663c44e5be7fc98a7ab4709988db",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/script_memory/channels.o",
+    "profile": "debug"
+  },
+  "script_memory/script_memory.cpp": {
+    "canonical_sha256": "6fcdc61b311b4df0df8a278bb42b4d5c6c3ffcb0e5b1482d55e8faac395ee02b",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/script_memory/script_memory.o",
+    "profile": "debug"
+  },
+  "script_state/script_state.cpp": {
+    "canonical_sha256": "684a02616a84bf2178366459ae88e235a7e0a18f63f506b1043144c88247d64f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/script_state/script_state.o",
+    "profile": "gp"
+  },
+  "seeds01/constructors_gp.cpp": {
+    "canonical_sha256": "1ce92c086743f56ac7c1c8384abb7776b665a6438571f07acc80f516a7b7212a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds01/constructors_gp.o",
+    "profile": "gp"
+  },
+  "seeds01/delegates_gp.cpp": {
+    "canonical_sha256": "21f69b9957583bab08713870f9d9958500824da9446274830ac05aba27c96868",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds01/delegates_gp.o",
+    "profile": "gp"
+  },
+  "seeds01/destructors_gp.cpp": {
+    "canonical_sha256": "0d749dd0fbcf1d52a975a070794ac4e63e8f0d3841a89ba9eaa1f6e7ee7f14b0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds01/destructors_gp.o",
+    "profile": "gp"
+  },
+  "seeds01/destructors_stream.cpp": {
+    "canonical_sha256": "acc766273312f6e4832ff3bb6b433bd053b76919e8097e525b1b0f29142facd2",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/seeds01/destructors_stream.o",
+    "profile": "stream"
+  },
+  "seeds01/events_gp.cpp": {
+    "canonical_sha256": "8a310a36b01e87fc3476f05369f50505406cc182c4def50773ddb422a6c81d57",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds01/events_gp.o",
+    "profile": "gp"
+  },
+  "seeds01/pools_gp.cpp": {
+    "canonical_sha256": "4adf544b8b337fc39e1ce05bf80052b963376b794549b6777c923bcd3ae2e959",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds01/pools_gp.o",
+    "profile": "gp"
+  },
+  "seeds01/types_gp.cpp": {
+    "canonical_sha256": "cd3ea423d7c5d69f18c4f311e5b30f0fb6ce0672a28c46aa68589bbc30e240e9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds01/types_gp.o",
+    "profile": "gp"
+  },
+  "seeds02/selectors.cpp": {
+    "canonical_sha256": "e2743e5fb5ce436bc981a3d204617f067b99064ae30e4a90b8f1d3de2c0ee7e9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds02/selectors.o",
+    "profile": "gp"
+  },
+  "seeds03/script_gp.cpp": {
+    "canonical_sha256": "fc1489bab6e5cdc6310ab5287188e7f3d634731e8b6b5e7237d3e0facb6fab70",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds03/script_gp.o",
+    "profile": "gp"
+  },
+  "seeds03/script_stream.cpp": {
+    "canonical_sha256": "90ddfb7cca0c0bf785a9614a954459e23cd87d2cb6e68bb187fb234ba8835e82",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/seeds03/script_stream.o",
+    "profile": "stream"
+  },
+  "seeds05/tags_gp.cpp": {
+    "canonical_sha256": "c797ccae9684be1e6b9ff84c47ce3685b1ae8a7baa8bbccda2ab5d11404b9d4d",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds05/tags_gp.o",
+    "profile": "gp"
+  },
+  "seeds05/virtuals_gp.cpp": {
+    "canonical_sha256": "a276d325413db05049c540ff5bb8be2cdc88f6cc29ff5cd8ac3dea59664d0e64",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds05/virtuals_gp.o",
+    "profile": "gp"
+  },
+  "seeds06/selectors.cpp": {
+    "canonical_sha256": "3869241b613664c417f0766a040ff4531f7bb26edc174300bd56927125d9e4c2",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds06/selectors.o",
+    "profile": "gp"
+  },
+  "seeds07/cleanup_gp.cpp": {
+    "canonical_sha256": "435ceaf0e773792959b46f0eeebc74ac86d66816965a54929f6c16656dddc202",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds07/cleanup_gp.o",
+    "profile": "gp"
+  },
+  "seeds07/cleanup_gp_nosourcedebug1.cpp": {
+    "canonical_sha256": "e4709748ba05bbc88b4d9f94b23f1dc362073784dd6c84c9b35c0def7a890a6f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/seeds07/cleanup_gp_nosourcedebug1.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "seeds07/float_gp.cpp": {
+    "canonical_sha256": "d0c514fa92b0edc6ea53d37fee860f35d8caaf82e0e1a2c76a03032aab180cb2",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds07/float_gp.o",
+    "profile": "gp"
+  },
+  "seeds07/members_gp.cpp": {
+    "canonical_sha256": "e101be19b5937b42bc2bc6389b59961ac27b62482a2627f2448331ca0c73a60a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds07/members_gp.o",
+    "profile": "gp"
+  },
+  "seeds07/pools_gp.cpp": {
+    "canonical_sha256": "346bfc73896d45fb36e12da0fa0dfe40021ebccb17647414152ff69548bc41b4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds07/pools_gp.o",
+    "profile": "gp"
+  },
+  "seeds07/records_gp.cpp": {
+    "canonical_sha256": "6a81648dee15c3f7027ae971d675797362e8f1041ca7aed280de297d653ab844",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds07/records_gp.o",
+    "profile": "gp"
+  },
+  "seeds07/services_gp.cpp": {
+    "canonical_sha256": "be1fc193511597964a53ee515195810c836649b4a66dbc3613adaa42e2e0b82e",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds07/services_gp.o",
+    "profile": "gp"
+  },
+  "seeds08/display_gp_nosourcedebug1.cpp": {
+    "canonical_sha256": "34d0eb3ebfc9eca258d5b05143d0e4396d9b80c82f1d342b32be80db7f86208c",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/seeds08/display_gp_nosourcedebug1.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "seeds09/fields_gp.cpp": {
+    "canonical_sha256": "a06e62614c7d726b89d0729b93a2911be12911501e7d678496d0462c1457ecea",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/seeds09/fields_gp.o",
+    "profile": "gp"
+  },
+  "session_access/session_access.cpp": {
+    "canonical_sha256": "27d0937efbaf5380c77c7d23fa2f44946c90a34a90213f8a46956fb2baaa8b4e",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1",
+      "-Xalias=0"
+    ],
+    "object": "objects/session_access/session_access.o",
+    "profile": "stream_alias"
+  },
+  "session_clock/session_clock.cpp": {
+    "canonical_sha256": "b3d858e2582644ce03710c66228743d991d6c81f23a0a5f44355f1bf16159399",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/session_clock/session_clock.o",
+    "profile": "gp"
+  },
+  "session_reset/session_reset.cpp": {
+    "canonical_sha256": "246e71a2b080753b06f84997499b03a81ca8dd22d8cb83bdf7c212f5d657f9a4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/session_reset/session_reset.o",
+    "profile": "stream"
+  },
+  "simple_levels/levels.cpp": {
+    "canonical_sha256": "ad4bf86f9c51252803ea35a7a7342d3779913726f74d4d1b317713c98e26f779",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/simple_levels/levels.o",
+    "profile": "gp"
+  },
+  "slots/bindings.cpp": {
+    "canonical_sha256": "83439ef2e27a6091ec808e3704fa177de6c53a7d3e0ea86edf5cf9f2b068c069",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1",
+      "-Xalias=0"
+    ],
+    "object": "objects/slots/bindings.o",
+    "profile": "stream_alias"
+  },
+  "slots/lifetime.cpp": {
+    "canonical_sha256": "b79f20a16578825af0e2259666b78b011a3891b15e1f9d3b5a6322d724558ae1",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/slots/lifetime.o",
+    "profile": "gp"
+  },
+  "slots/lookup.cpp": {
+    "canonical_sha256": "e02a3d95dd0d9fd8dc0e87dcee5e0bc217bd3c4673b4334b765eaa073565bbc9",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/slots/lookup.o",
+    "profile": "gp"
+  },
+  "sprite_clients/sprite_batch.cpp": {
+    "canonical_sha256": "42aea798a55376763b802ecc8dfc1f8c7eec69c9d34529b3ad2279393e5b14fc",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/sprite_clients/sprite_batch.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "sprite_clients/sprite_clients.cpp": {
+    "canonical_sha256": "6d600d8a677dad9ac96636c425c855dff374c4aac8ca4589254e1da0384c64f1",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/sprite_clients/sprite_clients.o",
+    "profile": "gp"
+  },
+  "sprite_vertices/sprite_vertices.cpp": {
+    "canonical_sha256": "49ae76254dec9cba999a4dd565bc9f3080853245f7128a5532514bf3475784d6",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/sprite_vertices/sprite_vertices.o",
+    "profile": "gp"
+  },
+  "stream_index/index.cpp": {
+    "canonical_sha256": "358d4df522bfa0a19674a20484d52153220f560970c8a239c3aa88a34e69ef19",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xcopyp=1"
+    ],
+    "object": "objects/stream_index/index.o",
+    "profile": "gp_copyp1"
+  },
+  "streaming/countdown.cpp": {
+    "canonical_sha256": "cc3b668b1943126f8d0d2dd38b968c66c472a446c918c64b0062f07afa5aab99",
+    "flags": [
+      "-O2",
+      "-Xsched=0"
+    ],
+    "object": "objects/streaming/countdown.o",
+    "profile": "unscheduled"
+  },
+  "table/table.cpp": {
+    "canonical_sha256": "d12bfab0c99fb2123fbc9fe71760a1c5a975e74e107c59480fe4517b3cae1122",
+    "flags": [
+      "-O2",
+      "-g"
+    ],
+    "object": "objects/table/table.o",
+    "profile": "debug"
+  },
+  "table/table_owners.cpp": {
+    "canonical_sha256": "8d4c38ab84205b34ed5f3353c7149c48203146813fc3d810c855ec3f01ff115e",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/table/table_owners.o",
+    "profile": "gp"
+  },
+  "teardown/layers.cpp": {
+    "canonical_sha256": "ede7bd9954a9f503a332b651a0c2317711c3321f252ca75012c2508496d8b862",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/teardown/layers.o",
+    "profile": "ns_sched1"
+  },
+  "teardown/layers_default.cpp": {
+    "canonical_sha256": "3c077b87ca28f84728fcbdc314cde528452d19833e6fad9d5a57854d55a4857b",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/teardown/layers_default.o",
+    "profile": "gp"
+  },
+  "teardown/services.cpp": {
+    "canonical_sha256": "f5be372ee06a53ecf77e78e0492e179087893b8099619644409bf8c63aecee6e",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/teardown/services.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "teardown/teardown.cpp": {
+    "canonical_sha256": "dccca3ed258fadaea7063011c1f1e4b9f82121929c1fc5e3959ae2acaefe98fd",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/teardown/teardown.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "text/append.cpp": {
+    "canonical_sha256": "7aeee062059ba1256df10d0b50b8a0a39ddb345ed3eb5bdd33f64c5a91ac8a19",
+    "flags": [
+      "-O2",
+      "-G8"
+    ],
+    "object": "objects/text/append.o",
+    "profile": "gp_nog"
+  },
+  "text/initial_text.cpp": {
+    "canonical_sha256": "617dfaaf352f4304c448ac301392dd428dec89a22df19b6e4ad1e3983ad0dba0",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/text/initial_text.o",
+    "profile": "gp"
+  },
+  "texture_slots/texture_slots.cpp": {
+    "canonical_sha256": "664d97786ae43fc607e2244494e6f4cd054f3f1f2bc87ed966806b2e25457d5f",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/texture_slots/texture_slots.o",
+    "profile": "gp"
+  },
+  "time_notice/notice.cpp": {
+    "canonical_sha256": "806be0536da28138b661156e55029ef569834ad5e193c13061783f1452e6aa51",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/time_notice/notice.o",
+    "profile": "gp"
+  },
+  "traffic/traffic.cpp": {
+    "canonical_sha256": "43f3c08fd0e74fd827e6cde6ff9d7de34260f116a767010f97bf009b10469718",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/traffic/traffic.o",
+    "profile": "gp"
+  },
+  "transition/transition.cpp": {
+    "canonical_sha256": "a88b5a5e15750ab26369c23a66110c345cf343ff4bd100cca747af2ce16ce2f4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G16"
+    ],
+    "object": "objects/transition/transition.o",
+    "profile": "gp16"
+  },
+  "vectors/word_insert.cpp": {
+    "canonical_sha256": "58538c1838a3ecf0f5e5f0cf0bc9f76fc5c133022ba034f41ad36a5043c79e4e",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/vectors/word_insert.o",
+    "profile": "gp_nosourcedebug1"
+  },
+  "vectors/word_vectors.cpp": {
+    "canonical_sha256": "b453e0367bd1efb16d225a0477b4fdf8505076bab05c54c2aab41d2d3bbf2c71",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xnosourcedebug=1",
+      "-Xmopt=2"
+    ],
+    "object": "objects/vectors/word_vectors.o",
+    "profile": "mo_nosourcedebug1"
+  },
+  "vehicle_view/view.cpp": {
+    "canonical_sha256": "f9786b6f58ad8aa38aac5862c2a5e5dbeb37c017950754535feba06c056ddfd4",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/vehicle_view/view.o",
+    "profile": "stream"
+  },
+  "vehicles/vehicles.cpp": {
+    "canonical_sha256": "f361d4168977e6f44924008ce39b3a22407c90d18d6ea0e732dcf21775a65c31",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xfcm=2"
+    ],
+    "object": "objects/vehicles/vehicles.o",
+    "profile": "gp_fcm"
+  },
+  "weapon_mask/weapon.cpp": {
+    "canonical_sha256": "81b891401d452dbe64110b39bd391457b05dde21cba723c68bf1ec01fd14103a",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/weapon_mask/weapon.o",
+    "profile": "gp"
+  },
+  "window/read_job.cpp": {
+    "canonical_sha256": "eec08b042ea091cc8549b7ba13f4afbef34d0d9d89fe4d42aabfff8ca3dcb778",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1"
+    ],
+    "object": "objects/window/read_job.o",
+    "profile": "stream"
+  },
+  "window/window.cpp": {
+    "canonical_sha256": "715259d1eb4a1afff9f8ba7c94aa40857a7a89885a8187e5aeea0a175a80cbb7",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/window/window.o",
+    "profile": "gp"
+  },
+  "world_owner/world_owner.cpp": {
+    "canonical_sha256": "8ce22d81a9ad4620c8a9d00f4ff75c4e9f9eccfd82167bef6bf2ce3262961117",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/world_owner/world_owner.o",
+    "profile": "gp"
+  },
+  "world_release/world_release.cpp": {
+    "canonical_sha256": "33cb3126900b4167c18f9d88840ef98b6e94d491a520a7d442da596e2bd04e8b",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8",
+      "-Xsched=1",
+      "-Xnosourcedebug=1"
+    ],
+    "object": "objects/world_release/world_release.o",
+    "profile": "ns_sched1"
+  },
+  "zone_queries/zone_queries.cpp": {
+    "canonical_sha256": "8e0b482b4a2bafc334250b2de9e724992f6fda7c0569869464c7e9f3a69e5467",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/zone_queries/zone_queries.o",
+    "profile": "gp"
+  },
+  "zones/zones.cpp": {
+    "canonical_sha256": "2526a2791a58fdeca12290b90bef02f0b376ec611950312233c86c490101ec74",
+    "flags": [
+      "-O2",
+      "-g",
+      "-G8"
+    ],
+    "object": "objects/zones/zones.o",
+    "profile": "gp"
+  }
+}

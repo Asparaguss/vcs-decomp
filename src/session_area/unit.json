@@ -1,0 +1,32 @@
+{
+  "functions": {
+    "resetSessionArea": "08addf74"
+  },
+  "imports": {
+    "areaService": "08bc9100",
+    "areaServiceReady": "08bb3b68",
+    "cleanup_08bb1c68": "08bb1c68",
+    "clearByte_0882e98c": "0882e98c",
+    "constant_088739e4": "088739e4",
+    "createService_08b65d8c": "08b65d8c",
+    "createService_08b66b84": "08b66b84",
+    "escapeStreamLock": "08bb01b8",
+    "firstSessionPage": "08bb1c90",
+    "initAreaService": "0882d794",
+    "loadMenuResources": "0882dd8c",
+    "readByte_0882e9b4": "0882e9b4",
+    "registerHandler_08b60680": "08b60680",
+    "resetMenuState": "0882f210",
+    "service_08bb344c": "08bb344c",
+    "service_08bb3458": "08bb3458",
+    "setSessionPage": "0882f6e8",
+    "writeByte_0882e99c": "0882e99c",
+    "writeByte_0882e9ac": "0882e9ac"
+  },
+  "profiles": {
+    "session_area.cpp": "stream16"
+  },
+  "symbolic_review": [
+    "resetSessionArea"
+  ]
+}
