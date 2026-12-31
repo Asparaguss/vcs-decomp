@@ -9,59 +9,15 @@ struct V3 { float x,y,z; };
 struct Vec {
     float x,y,z,w;
     Vec(){}
-    Vec(float ax,float ay,float az){ x=ax; y=ay; z=az; }   // 08a580c8
+    Vec(float,float,float);          // 08a580c8
     Vec(const Vec&);                 // 08a580fc
-    Vec(const V3& v){ x=v.x; y=v.y; z=v.z; }               // 08a580dc
+    Vec(const V3&);                  // 08a580dc
     Vec& operator=(const Vec&);      // 08a58168
     Vec& operator*=(float);          // 08a58178
     Vec& operator-=(const Vec&);     // 08a931d0
     Vec& operator+=(const Vec&);     // 08a931b8
-    void store(){                    // result of an inlined vector helper
-        __asm__ volatile(
-            "sv.q C000, 0(%0)\n"   // VFPU: original has sv.q at +0x4bc, +0x4d0, +0x5b0, +0x5c4, +0x6f8, +0x70c
-            :  : "r"(this));
-    }
-    float magnitude() const {        // 08a58134
-        float result;
-        __asm__ volatile(
-            "lv.q C000, %0\n"   // VFPU: original has lv.q at +0x3d8, +0x444, +0x544
-            "vdot.t S700, C000, C000\n"   // VFPU: original has vdot.t at +0x3dc, +0x448, +0x548
-            :  : "m"(*this));
-        __asm__ volatile(
-            "vsqrt.s S700, S700\n"   // VFPU: original has vsqrt.s at +0x3e0, +0x44c, +0x54c
-            "mfv %0, S700\n"   // VFPU: original has mfv at +0x3e4, +0x450, +0x550
-            : "=r"(result) : );
-        return result;
-    }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    float magnitudeSqr() const {     // 08a58150
-        float result;
-        __asm__ volatile(
-            "lv.q C000, %0\n"   // VFPU: original has lv.q at +0x730
-            :  : "m"(*this));
-        __asm__ volatile(
-            "vdot.t S700, C000, C000\n"   // VFPU: original has vdot.t at +0x734
-            "mfv %0, S700\n"   // VFPU: original has mfv at +0x738
-            : "=r"(result) : );
-        return result;
-    }
+    float magnitude() const;         // 08a58134
+    float magnitudeSqr() const;      // 08a58150
     void normalise();                // 08a5810c
 } __attribute__((aligned(16)));
 struct Matrix { Vec right,forward,up,position; };
@@ -70,155 +26,16 @@ Vec crossProduct(const Vec&,const Vec&);        // 08a57e84
 Vec multiply3x3(const Matrix&,const Vec&);      // 08a57e9c
 Vec multiply3x3(const Vec&,const Matrix&);      // 08a57ebc
 Vec operator*(const Matrix&,const Vec&);        // 08a57edc
-inline float dotProduct(const Vec& a,const Vec& b){   // 08a57f04
-    float result;
-    __asm__ volatile(
-        "lv.q C000, %0\n"   // VFPU: original has lv.q at +0x6cc, +0x768
-        "lv.q C010, %1\n"   // VFPU: original has lv.q at +0x6d4, +0x76c
-        :  : "m"(a), "m"(b));
-    __asm__ volatile(
-        "vdot.t S700, C000, C010\n"   // VFPU: original has vdot.t at +0x6d8, +0x770
-        "mfv %0, S700\n"   // VFPU: original has mfv at +0x6dc, +0x774
-        : "=r"(result) : );
-    return result;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+float dotProduct(const Vec&,const Vec&);        // 08a57f04
 Vec operator-(const Vec&);                      // 08a57f20
-inline Vec operator+(const Vec& a,const Vec& b){      // 08a57f34
-    Vec result;
-    __asm__ volatile(
-        "lv.q C000, %0\n"   // VFPU: original has lv.q at +0x4c0, +0x5b4
-        "lv.q C010, %1\n"   // VFPU: original has lv.q at +0x4c4, +0x5b8
-        "vadd.t C000, C000, C010\n"   // VFPU: original has vadd.t at +0x4c8, +0x5bc
-        :  : "m"(a), "m"(b));
-    result.store();   // VFPU: original has sv.q at +0x4d0, +0x5c4
-    return result;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-inline Vec operator-(const Vec& a,const Vec& b){      // 08a57f4c
-    Vec result;
-    __asm__ volatile(
-        "lv.q C000, %0\n"   // VFPU: original has lv.q at +0x6fc
-        "lv.q C010, %1\n"   // VFPU: original has lv.q at +0x700
-        "vsub.t C000, C000, C010\n"   // VFPU: original has vsub.t at +0x704
-        :  : "m"(a), "m"(b));
-    result.store();   // VFPU: original has sv.q at +0x70c
-    return result;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-inline Vec operator*(float scale,const Vec& a){       // 08a57f64
-    Vec result;
-    __asm__ volatile(
-        "mtv %0, S700\n"   // VFPU: original has mtv at +0x6e8
-        :  : "r"(scale));
-    __asm__ volatile(
-        "lv.q C000, %0\n"   // VFPU: original has lv.q at +0x6ec
-        "vscl.t C000, C000, S700\n"   // VFPU: original has vscl.t at +0x6f0
-        :  : "m"(a));
-    result.store();   // VFPU: original has sv.q at +0x6f8
-    return result;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-inline Vec operator*(const Vec& a,float scale){       // 08a57f80
-    Vec result;
-    __asm__ volatile(
-        "mtv %0, S700\n"   // VFPU: original has mtv at +0x4ac, +0x5a0
-        "lv.q C000, %1\n"   // VFPU: original has lv.q at +0x4b0, +0x5a4
-        "vscl.t C000, C000, S700\n"   // VFPU: original has vscl.t at +0x4b4, +0x5a8
-        :  : "r"(scale), "m"(a));
-    result.store();   // VFPU: original has sv.q at +0x4bc, +0x5b0
-    return result;
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Vec operator+(const Vec&,const Vec&);           // 08a57f34
+Vec operator-(const Vec&,const Vec&);           // 08a57f4c
+Vec operator*(float,const Vec&);                // 08a57f64
+Vec operator*(const Vec&,float);                // 08a57f80
 Vec operator/(const Vec&,float);                // 08a57f9c
-inline float absoluteOf(const float& v){ return v<0.0f ? -v : v; }   // 08a57e5c
-inline float smaller(const float& a,const float& b){ float r=b; if(a<r)r=a; return r; }   // 08a57fbc
-inline float larger(const float& a,const float& b){ return a<=b ? b : a; }   // 08a57fe4
+float absoluteOf(const float&);   // 08a57e5c
+float smaller(const float&,const float&);   // 08a57fbc
+float larger(const float&,const float&);   // 08a57fe4
 float sine(float);                              // 08a5800c
 float cosine(float);                            // 08a58030
 float arcSine(float);                           // 08a58054
@@ -499,98 +316,98 @@ void func_08a66e08(Bike*,float,float,float,float,float,float);
 void pruneReferences(Bike*);
 void func_08a42760(Bike*);
 int func_08a91e70(int);
-inline float readFloat_08a583c0(){ return D_08bb3b5c; }
+float readFloat_08a583c0();
 void withXYZ_08a66cd8(Bike*,float,float,float);
-inline void applyXYZ_08a58604(Bike* b,const Vec& v){ withXYZ_08a66cd8(b,v.x,v.y,v.z); }
+void applyXYZ_08a58604(Bike* b,const Vec& v);
 void func_08b0ebdc(Bike*);
 void delegate_08a666dc(Bike*);
 void func_08b41f6c(Bike*,int);
-inline float readFloat_08a58750(void* h){ return ((Handling*)h)->f88; }
+float readFloat_08a58750(void* h);
 void func_088dbbac(Handling*,float,int*);
-inline Vec* member_08a5829c(Bike* b){ return &b->matrix.forward; }
-inline Vec* member_08a585e0(Bike* b){ return &b->moveSpeed; }
+Vec* member_08a5829c(Bike* b);
+Vec* member_08a585e0(Bike* b);
 float func_08b00c34(int,Vec*,Vec*,float);
 void func_08a58a8c(Bike*);
 void func_08a58a70(Bike*);
 void func_08b461ac(Bike*);
-inline void writeFloat_08a587c4(Bike* b,float v){ b->steerAngle=v; }
-inline void writeFloat_08a587cc(Bike* b,float v){ b->gasPedal=v; }
-inline void writeFloat_08a587dc(Bike* b,float v){ b->brakePedal=v; }
+void writeFloat_08a587c4(Bike* b,float v);
+void writeFloat_08a587cc(Bike* b,float v);
+void writeFloat_08a587dc(Bike* b,float v);
 void func_08b00044(Bike*,int);
 inline int& riderState(Rider* r){ return r->state; }
-inline Rider* readWord_08a587e4(Bike* b){ return b->rider; }
+Rider* readWord_08a587e4(Bike* b);
 int func_08afef7c(Bike*,int);
 void func_08a42004(Entity*);
-inline Matrix* identity_08a58294(Bike* b){ return &b->matrix; }
-inline int field_08a583ec(Bike* b){ return (b->flags&0x1f0)>>4; }
-inline Vec* member_08a582a4(Bike* b){ return &b->matrix.up; }
-inline void func_08a58628(Bike* b,const Vec& f,const Vec& p){ func_08a66e08(b,f.x,f.y,f.z,p.x,p.y,p.z); }
-inline Vec* member_08a58748(Handling* h){ return &h->centreOfMass; }
-inline int hasFlag_08a58468(Bike* b){ return (b->flags&0x4000)!=0; }
-inline float square_08a5807c(float v){ return v*v; }
-inline float readFloat_08a586d8(Bike* b){ return b->f108; }
-inline Vec* member_08a582fc(Bike* b){ return &b->matrix.position; }
+Matrix* identity_08a58294(Bike* b);
+int field_08a583ec(Bike* b);
+Vec* member_08a582a4(Bike* b);
+void func_08a58628(Bike* b,const Vec& f,const Vec& p);
+Vec* member_08a58748(Handling* h);
+int hasFlag_08a58468(Bike* b);
+float square_08a5807c(float v);
+float readFloat_08a586d8(Bike* b);
+Vec* member_08a582fc(Bike* b);
 int constant_08b42144(float,float);
 void func_08a6669c(Bike*,float,float,float);
-inline int hasFlag_08a584a0(Bike* b){ return (b->flags&0x8000)!=0; }
-inline void func_08a584b0(Bike* b,bool v){ b->flags=(b->flags&~0x20000)|(((Byte)v&1)<<17); }
-inline int func_08a583d8(Bike* b){ return (b->flags2&0x100000)!=0; }
-inline void func_08a58420(Bike* b,bool v){ b->flags=(b->flags&~0x1000)|(((Byte)v&1)<<12); }
-inline void func_08a58478(Bike* b,bool v){ b->flags=(b->flags&~0x8000)|(((Byte)v&1)<<15); }
-inline void func_08a584d8(Bike* b,bool v){ b->flags2=(b->flags2&~2)|(((Byte)v&1)<<1); }
-inline void clearByte_08a585e8(Bike* b){ b->b136=0; }
-inline void func_08a585f0(Bike* b){ b->h132=0; b->f10c=0.0f; b->w150=0; }
+int hasFlag_08a584a0(Bike* b);
+void func_08a584b0(Bike* b,bool v);
+int func_08a583d8(Bike* b);
+void func_08a58420(Bike* b,bool v);
+void func_08a58478(Bike* b,bool v);
+void func_08a584d8(Bike* b,bool v);
+void clearByte_08a585e8(Bike* b);
+void func_08a585f0(Bike* b);
 void func_0885f828(OwnedMatrix*,Bike*);
-inline void func_08a58444(Bike* b,bool v){ b->flags=(b->flags&~0x4000)|(((Byte)v&1)<<14); }
+void func_08a58444(Bike* b,bool v);
 int func_08a67b3c(Bike*);
 void func_08860358(Bike*,OwnedMatrix*);
 void releaseOwnedMatrix_08a5822c(OwnedMatrix*,int);
 Animation* findRiderAnimation(void*,int);
-inline float readFloat_08a583c8(Animation* a){ return a->f10; }
-inline float readFloat_08a583d0(Animation* a){ return a->f28; }
-inline float readFloat_08a587d4(Bike* b){ return b->gasPedal; }
+float readFloat_08a583c8(Animation* a);
+float readFloat_08a583d0(Animation* a);
+float readFloat_08a587d4(Bike* b);
 void func_08a5b278(Bike*);
-inline V3* identity_08a58504(ColPoint* c){ return &c->point; }
-inline ColLine* func_08a58334(ColModel* m,int i){ return &m->lines[i]; }
-inline float readFloat_08a58740(Handling* h){ return h->f84; }
-inline V3* member_08a5850c(ColPoint* c){ return &c->normal; }
-inline float readFloat_08a58730(Handling* h){ return h->f74; }
+V3* identity_08a58504(ColPoint* c);
+ColLine* func_08a58334(ColModel* m,int i);
+float readFloat_08a58740(Handling* h);
+V3* member_08a5850c(ColPoint* c);
+float readFloat_08a58730(Handling* h);
 void func_08a68118(Bike*,float,Vec*,Vec*,float,float,V3*,float*);
 void func_08a68000(Bike*,float,Vec*,Vec*,float,float,float*);
-inline int readByte_08a58524(ColPoint* c){ return c->surfaceB; }
-inline float readFloat_08a58738(Handling* h){ return h->f78; }
+int readByte_08a58524(ColPoint* c);
+float readFloat_08a58738(Handling* h);
 void func_08a6828c(Bike*,float,float,Vec*,Vec*,Vec*);
 float func_088dbc28(Handling*,float*,int*,float*,float*,int,int,int,bool);
-inline float readFloat_08a58710(Handling* h){ return h->f60; }
-inline int testFlags_08a586f0(Handling* h,int m){ return (h->flags&m)!=0; }
-inline float readFloat_08a58718(Handling* h){ return h->f64; }
-inline float readFloat_08a58728(Handling* h){ return h->f70; }
-inline float readFloat_08a586e0(Handling* h){ return h->fc4; }
-inline void writeByte_08a58514(ColPoint* c,Byte v){ c->surfaceA=v; }
-inline void writeByte_08a5851c(ColPoint* c,Byte v){ c->surfaceB=v; }
+float readFloat_08a58710(Handling* h);
+int testFlags_08a586f0(Handling* h,int m);
+float readFloat_08a58718(Handling* h);
+float readFloat_08a58728(Handling* h);
+float readFloat_08a586e0(Handling* h);
+void writeByte_08a58514(ColPoint* c,Byte v);
+void writeByte_08a5851c(ColPoint* c,Byte v);
 float func_08a91e18(ColPoint*);
-inline float readFloat_08a58720(Handling* h){ return h->f68; }
-inline unsigned readWord_08a586e8(Handling* h){ return h->flags; }
-inline int func_08a583fc(Bike* b){ return (b->flags&0x1f0)==0; }
+float readFloat_08a58720(Handling* h);
+unsigned readWord_08a586e8(Handling* h);
+int func_08a583fc(Bike* b);
 float func_08a91ed4(int);
 void func_08b0b04c(Bike*,Vec*,Vec*,Vec*,Vec*,int,float,float,float,float,int,float*,int*,int,int);
 void func_08b02384(Bike*,Vec*);
-inline Byte func_08a587b4(Bike* b){ return b->b265.b5!=0; }
+Byte func_08a587b4(Bike* b);
 Pad* controllerForPlayer(int);
-inline int readHalf_08a58344(Pad* p){ return p->h96; }
-inline int readShort_08a584fc(Bike* b){ return b->modelIndex; }
+int readHalf_08a58344(Pad* p);
+int readShort_08a584fc(Bike* b);
 int func_08a59578(Bike*);
-inline ModelInfo* func_08a58304(int i){ ModelInfo* r=0; if(i<modelCount)r=models[i]; return r; }
+ModelInfo* func_08a58304(int i);
 int leaf_08b00e18(Bike*);
 int func_08a587f4(Bike*);
 int func_0898ce74(PadRecords*);
 int func_0898cf00(PadRecords*);
-inline int readWord_08a587ec(Bike* b){ return b->w354; }
+int readWord_08a587ec(Bike* b);
 Bike* currentVehicle();
 int isNeutralLook(Camera*);
-inline Vec* func_08a5878c(ModelInfo* m){ return &m->vb0; }
+Vec* func_08a5878c(ModelInfo* m);
 void func_088ff060(int,const Vec&,const Vec&,int,int,int,int,int,float);
-inline unsigned func_08a58354(){ return (unsigned)(D_08bb3b5c/50.0f*1000.0f); }
+unsigned func_08a58354();
 void func_08affefc(Bike*);
 void func_08b1096c(Bike*);
 void empty_0898bb3c(Pad*,short,Byte);

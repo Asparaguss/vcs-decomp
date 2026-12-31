@@ -23,7 +23,6 @@
         "D_08bb2dcb": "0x08bb2dcb",
         "D_08bb3950": "0x08bb3950",
         "D_08bb3954": "0x08bb3954",
-        "D_08bb3b5c": "0x08bb3b5c",
         "D_08bb3c34": "0x08bb3c34",
         "D_08bb3c35": "0x08bb3c35",
         "D_08bb4470": "0x08bb4470",
@@ -108,7 +107,6 @@
         "func_08a59578": "0x08a59578",
         "func_08a5b278": "0x08a5b278",
         "func_08a6669c": "0x08a6669c",
-        "func_08a66e08": "0x08a66e08",
         "func_08a67b3c": "0x08a67b3c",
         "func_08a68000": "0x08a68000",
         "func_08a68118": "0x08a68118",
@@ -144,7 +142,6 @@
         "member_08a5850c": "0x08a5850c",
         "member_08a585e0": "0x08a585e0",
         "member_08a58748": "0x08a58748",
-        "modelCount": "0x08bb3b48",
         "models": "0x08bb1d78",
         "playerState": "0x08960424",
         "pruneReferences": "0x08a930f8",
@@ -182,10 +179,10 @@
         "writeFloat_08a587cc": "0x08a587cc",
         "writeFloat_08a587dc": "0x08a587dc"
       },
-      "assembly": "instructions",
+      "assembly": "none",
       "behavior": "Per-frame motorbike update: status switch (player input, lean and sand handling), air resistance on turn speed, sleep test, collision retry loop, suspension springs for four contact lines, drive and brake force, front and rear wheel traction, lean angle, horn, low-health smoke and fire timer, controller shake, standing-up torque, wheelie and stoppie stabilisation. Returns nothing.",
-      "assumptions": "Struct offsets come from the original's loads and stores; field and local names are guesses. Helper prototypes are inferred from register use. With -G16 the 16-byte Vec D_08bb4470 is addressed gp-relative as in the original. ARTIFICIAL OR INFERRED CONSTRUCTS: (1) DEBUG_CHECK(x), a macro expanding to `do {} while (0)`, stands before one arm's store at six sites: it reproduces the two separate stores the original keeps; that the original had a compiled-out debug statement there, and its name, are inferred. (2) The inlining cut at +0x77c (helpers expanded before it, called after it) comes from the front end's own budget (level 3, combined limit 18000; here 18014 units at the first refused call) and depends on how the VFPU lines are grouped into asm statements; that grouping was chosen to fit. (3) Conditional-expression statements such as `(a<b) ? (front=0) : (front=1);` keep two-armed assignments. No attributes other than aligned(16) on Vec and ColPoint; no dead stores. INFERENCES FROM CODE GENERATION: the front and rear contact points are one local array axlePoint[2] (its element addresses are recomputed at each use, as in the original); the wheel function 0x08b0b04c takes (bike, forward, right, contact speed, contact point, int 2, four floats, wheel index, spin pointer, state pointer, special, wheel status), an order visible only in evaluation order because float and integer arguments use separate registers; the burst chance is a 16-bit local with +98 added inside the loop. The object is a class with its vtable pointer at 0x5c; slots 23, 24, 29, 40, 42, 45 and 51 are called. $LSW_1/$LSW_2 are the two switch tables, bound to 0x08b82030/0x08b82068, and $Lcnst0 is the double 0.6, bound to 0x08bb06c8; their contents equal the original's data. They are null in bindings because they are compiler labels, not external symbols. D_08bb3954 is used as int[2]. ASSEMBLY: VFPU only. Eight inline helpers in the source (Vec::store, which holds the one sv.q, Vec::magnitude, Vec::magnitudeSqr, dotProduct, operator+, operator-, operator*(float,Vec), operator*(Vec,float)) contain GCC-style asm statements holding nothing but the VFPU instructions (lv.q, sv.q, vdot.t, vscl.t, vadd.t, vsub.t, vsqrt.s, mtv, mfv); each line carries a comment naming the original offsets. No asm for ordinary instructions, registers or ordering; no attributes. The number of asm statements per helper is chosen, not known: it sets the front end's size estimate and so where inlining stops.",
-      "checks": "All 19,824 bytes equal the original in two stock builds with profile gp16, after every relocation is resolved through the bindings and the three compiler labels at the addresses in assumptions (contributor's own comparison script). Both switch tables and the double constant also equal the original's data. With -G8 it does not match. Not run: native Windows build, linked comparison, objdiff, any runtime test.",
+      "assumptions": "NOT A MATCH. No assembly. The original expands its vector helpers and small accessors inline up to +0x77c (the vector ones as PSP VFPU instructions) and calls their out-of-line copies after that; this source calls the out-of-line copies everywhere. Struct offsets come from the original's loads and stores; field and local names are guesses. Helper prototypes are inferred from register use. With -G16 the 16-byte Vec D_08bb4470 is addressed gp-relative as in the original. ARTIFICIAL OR INFERRED CONSTRUCTS: (1) DEBUG_CHECK(x), a macro expanding to `do {} while (0)`, stands before one arm's store at six sites: it reproduces the two separate stores the original keeps; that the original had a compiled-out debug statement there, and its name, are inferred. (2) Conditional-expression statements such as `(a<b) ? (front=0) : (front=1);` keep two-armed assignments. No attributes other than aligned(16) on Vec and ColPoint; no dead stores. INFERENCES FROM CODE GENERATION: the front and rear contact points are one local array axlePoint[2] (its element addresses are recomputed at each use, as in the original); the wheel function 0x08b0b04c takes (bike, forward, right, contact speed, contact point, int 2, four floats, wheel index, spin pointer, state pointer, special, wheel status), an order visible only in evaluation order because float and integer arguments use separate registers; the burst chance is a 16-bit local with +98 added inside the loop. The object is a class with its vtable pointer at 0x5c; slots 23, 24, 29, 40, 42, 45 and 51 are called. $LSW_1/$LSW_2 are the two switch tables, bound to 0x08b82030/0x08b82068, and $Lcnst0 is the double 0.6, bound to 0x08bb06c8; their contents equal the original's data. They are null in bindings because they are compiler labels, not external symbols. D_08bb3954 is used as int[2].",
+      "checks": "NOT A MATCH. Expected 19,824 bytes, compiled 19,552. 4,110 of 4,956 instructions equal the original in an aligned comparison (4,228 with stack offsets ignored); 3,957 when call and branch targets are compared too. Contributor's own script, stock SNC under Wine, profile gp16. First difference: +0x10, a callee-saved register (original $s2, candidate $s3) and its stack offset. An earlier version of this submission matched every byte only by using inline assembly for the vector helpers; it was withdrawn because the project does not accept that. Not run: native Windows build, linked comparison, objdiff, any runtime test.",
       "test": "Proposed: run one frame for a stationary bike with status 4 and all spring ratios 1.0 and check that move and turn speed are zeroed after more than ten static frames; a version that skips the staticFrames counter must fail."
     }
   ]
