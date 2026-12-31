@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "compiler": "1.2.7503.0",
+  "environment": "macOS with Wine 11.21 for the object comparison; Windows 11 with stock SNC 1.2.7503.0 for the native linked check",
+  "functions": [
+    {
+      "address": "0x08abbdc8",
+      "size": 132,
+      "boundary": "The strict function index records one contiguous range from 0x08abbdc8 to 0x08abbe4c exclusive; the body ends with jr $ra and its delay slot at +0x7c/+0x80. No direct callers (reached through the script command table).",
+      "source": "candidates/script_tests/0x08abbdc8.cpp",
+      "name": "testNever_08abbdc8",
+      "symbol": "testNever_08abbdc8",
+      "profile": "gp",
+      "bindings": {
+        "invoke_0886309c": "0x0886309c"
+      },
+      "assembly": "none",
+      "behavior": "Folds a constant false test result into the script thread's condition state with the same steps as the published combineTest helper (result = inverted flag; plain store, AND chain or OR chain depending on the remaining counter at 0x206), then calls invoke_0886309c with the thread still in a0 and returns 0.",
+      "assumptions": "ScriptThread layout from src/script_labels (remaining at 0x206, accepted at 0x209, inverted at 0x20c). invoke_0886309c is published with a provisional (U,U,U,U) C++ prototype in src/clones01; here it is declared with C linkage taking the thread, because only a0 is live at the call. Whether the callee really takes one argument is not established.",
+      "checks": "tools/candidate.py with two object files built by stock SNC under Wine 11.21 on macOS: OBJECT_MATCH. tools/candidate.py natively on Windows 11 (two stock SNC builds, full comparison, both links, objdiff 3.8.3): LINKED_MATCH. No runtime test was run.",
+      "test": "Proposed test: for inverted in {0,1,2} and remaining in {0,1,8,9,21,22,30} with accepted in {0,1}, run the function with a stubbed callee and compare remaining/accepted with the combineTest model for ok=false; check the callee is called once with the thread and the return is 0. An implementation that passes true instead of false, or uses <9 on the decremented counter, must fail."
+    }
+  ]
+}

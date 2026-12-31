@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "compiler": "1.2.7503.0",
+  "environment": "macOS with Wine 11.21 for the object comparison; Windows 11 with stock SNC 1.2.7503.0 for the native linked check",
+  "functions": [
+    {
+      "address": "0x08ad867c",
+      "size": 4060,
+      "boundary": "The function index records one contiguous .text range from 0x08ad867c to 0x08ad9658 exclusive. The body opens with a 0x210-byte frame and ends with jr $ra and the frame release in its delay slot. Its one direct caller, reserveImageSpace at 0x08ad60c4, calls the entry.",
+      "source": "candidates/pressure_fallback/0x08ad867c.cpp",
+      "name": "spatialFallback",
+      "symbol": "spatialFallback",
+      "profile": "gp",
+      "bindings": {
+        "collectSpace": "0x0887f210",
+        "collisionHeap": "0x08bc7cf0",
+        "largestSpace": "0x08abf2f0",
+        "sceneCamera": "0x08bc7e30",
+        "entityGrid": "0x08bab9c8",
+        "scanAroundPlayer": "0x08ad6f90",
+        "scanOutsideView": "0x08ad70fc",
+        "evictPedestrian": "0x08ad5914",
+        "trimTextures": "0x08ad72e8",
+        "evictUnused": "0x08ad5658",
+        "objectPool_08badef8": "0x08badef8",
+        "objectPool_08badefc": "0x08badefc",
+        "check_0890c798": "0x0890c798",
+        "entryAt": "0x08ad3f30",
+        "inView_08ad0530": "0x08ad0530",
+        "releasePriority": "0x08ad5ef8",
+        "releaseTexturePriority": "0x08ad6020",
+        "discard_089c7804": "0x089c7804",
+        "imageReady": "0x08ad4e34",
+        "modelCount": "0x08bb3b48",
+        "models": "0x08bb1d78",
+        "check_08aff508": "0x08aff508",
+        "removeObject": "0x08891b8c",
+        "rotateVehicle": "0x08ad5de8"
+      },
+      "assembly": "none",
+      "behavior": "Last-resort space recovery for the collision heap. Calls collectSpace(bytes,0) and returns once largestSpace(&collisionHeap) >= bytes. Otherwise it converts the camera position to a 50x50 sector index (80-unit sectors, clamped to 0..49), and depending on which camera forward component is larger scans a 21-sector-wide band: first up to eight columns behind the camera with scanAroundPlayer on entity lists 0, 12 and 3 of each cell, then evictPedestrian in a loop, then the columns ahead with scanOutsideView, then trimTextures, then the same columns with scanAroundPlayer; any scan or trim that reports success returns. After that: evictUnused(m,0x83) loops around collectSpace(bytes,0) and one collectSpace(bytes,1); up to 32 pedestrian models in use are scored (5 per pedestrian for which 0x08ad0530 is nonzero, else 1) and released lowest score first with releasePriority, releaseTexturePriority and 0x089c7804 on each matching pedestrian; finally the 20 vehicle slots of the manager are scored the same way and the lowest-scoring loaded model has its vehicles unlinked (removeObject(v,1)) and deleted, until space is available or no candidate remains. No return value.",
+      "assumptions": "Manager, Cell, Entity, Model and ObjectPool are the published layouts (Manager::slots at +0x20, Cell 56 bytes with 14 list heads, Entity::model at +0x56 and vtable pointer at +0x5c with the virtual destructor in slot 3, Model::references at +0x1c). Pedestrian pool elements are 0xd10 bytes and vehicle pool elements 0x820 bytes; only their Entity prefix is used. sceneCamera is three matrix rows followed by the position, 16 bytes each. The four callees without published names (0x0890c798, 0x08ad0530, 0x089c7804, 0x08aff508) have working names and guessed int/void return types; only argument count and nonzero tests are observed. Pick::model returns null for an id past modelCount and the caller dereferences it unchecked, exactly as the original instruction sequence does; ids come from loaded manager slots. The min/max helpers take const references and return by value; this reproduces the original's 0x60 bytes of dead temporaries at the bottom of the frame.",
+      "checks": "tools/candidate.py with two object files built by stock SNC under Wine 11.21 on macOS: OBJECT_MATCH. tools/candidate.py natively on Windows 11 (two stock SNC builds, full comparison, both links, objdiff 3.8.3): LINKED_MATCH. No runtime test was run.",
+      "test": "Proposed harness test with test doubles for every callee: (1) largestSpace returns bytes on the first call: expect exactly collectSpace(bytes,0) then return, no camera read. (2) Camera forward (1,0), position (0,0): expect scanAroundPlayer calls for x=20..27, y=15..35 on lists 0,12,3 in that order with cell address entityGrid+(x+y*50)*56; a version that swaps the x and y loops or uses y+x*50 fails. (3) All scans fail and heap stays short: expect evictUnused(m,0x83) loop, then collectSpace(bytes,1). (4) Two pedestrian models, one with a visible pedestrian: the model with score 1 must be released before the model with score 5."
+    }
+  ]
+}

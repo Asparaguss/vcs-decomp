@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "compiler": "1.2.7503.0",
+  "environment": "macOS with Wine 11.21 for the object comparison; Windows 11 with stock SNC 1.2.7503.0 for the native linked check",
+  "functions": [
+    {
+      "address": "0x088b8720",
+      "size": 560,
+      "boundary": "The function index records one contiguous range from 0x088b8720 to 0x088b8950 exclusive; the next indexed entry identityAddress_088b8950 starts there and the body ends with jr $ra and its delay slot.",
+      "source": "candidates/text_append/0x088b8720.cpp",
+      "name": "text_append::appendRange_088b8720",
+      "symbol": "appendRange_088b8720",
+      "profile": "gp",
+      "bindings": {
+        "invalidBuffer": "0x08b658a0",
+        "allocateBytes": "0x08abe308",
+        "retryAllocation": "0x08b65438",
+        "zeroByte_088b95ec": "0x088b95ec",
+        "moveStorage": "0x08af54a4",
+        "releaseBytes": "0x08abe398"
+      },
+      "assembly": "none",
+      "behavior": "Append the characters in [first,last) to a three-pointer text buffer and return the buffer. Empty input is a no-op. Reports an invalid length through invalidBuffer when the sum would exceed 0xfffffffe. When capacity is short it allocates old+max(old,n)+1 bytes (retrying through retryAllocation), moves the old text, then the new range, writes the terminator, releases the old block and stores first/end/limit. Otherwise it moves [first+1,last) after the terminator slot, writes the new terminator, then stores *first over the old terminator and advances end.",
+      "assumptions": "Layout {char* first; char* end; char* limit} with limit one past the allocation and one byte reserved for the terminator. The original passes the receiver in $a0 to invalidBuffer (published as taking no arguments); the candidate declares it with a Text* parameter to reproduce that. invalidBuffer is expected not to return usefully, but the code continues after it as the original does. zeroByte_088b95ec is treated as an out-of-line iterator-category function returning an empty tag by value. The input range must not alias storage that the reallocation frees.",
+      "checks": "tools/candidate.py with two object files built by stock SNC under Wine 11.21 on macOS: OBJECT_MATCH. tools/candidate.py natively on Windows 11 (two stock SNC builds, full comparison, both links, objdiff 3.8.3): LINKED_MATCH. No runtime test was run.",
+      "test": "Proposed tests: (1) empty range leaves the buffer untouched; (2) append within capacity: buffer 'ab' with capacity 8 plus 'cd' gives 'abcd', same first pointer, end advanced by 2, terminator at end; (3) append beyond capacity: expect one allocation of old+max(old,n)+1 bytes, old block released once, limit=first+count. Writing the first new character before the tail move, or allocating old+n+1, must fail."
+    }
+  ]
+}
