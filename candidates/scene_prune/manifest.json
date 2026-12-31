@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "compiler": "1.2.7503.0",
+  "environment": "macOS with Wine 11.21 for the object comparison; Windows 11 with stock SNC 1.2.7503.0 for the native linked check",
+  "functions": [
+    {
+      "address": "0x08a92db0",
+      "size": 456,
+      "boundary": "The strict function index records one contiguous range from 0x08a92db0 to 0x08a92f78 exclusive. One direct call to the entry from 0x08898ccc; the body ends with jr $ra and its delay slot at +0x1c0/+0x1c4.",
+      "source": "candidates/scene_prune/0x08a92db0.cpp",
+      "name": "pruneAllReferences_08a92db0",
+      "symbol": "pruneAllReferences_08a92db0",
+      "profile": "gp",
+      "bindings": {
+        "objectPool_08badef8": "0x08badef8",
+        "objectPool_08badefc": "0x08badefc",
+        "objectPool_08badf08": "0x08badf08",
+        "pruneReferences": "0x08a930f8"
+      },
+      "assembly": "none",
+      "behavior": "For each of three pools in order (0x08badef8 with 0xd10-byte slots, 0x08badefc with 0x820-byte slots, 0x08badf08 with 0x220-byte slots): iterate the index from count-1 down to 0, and for every slot that is in range and whose status byte has bit 7 clear, call pruneReferences on the slot. No return value.",
+      "assumptions": "ObjectPool layout (data, status, count) and the at<T>() lookup from src/handles/pool.hpp. Slot sizes 0xd10, 0x820 and 0x220 are taken from the strides in the original; the slot types are modelled as RemovedEntity (src/scene) plus padding, since pruneReferences takes a RemovedEntity*. The names ped/vehicle/object for the three pools are a guess from the sizes and from handleOfPed/handleOfObject in src/handles. Each pool pointer is read once before its loop; the count is re-read from the pool on every bounds check as in the original.",
+      "checks": "tools/candidate.py with two object files built by stock SNC under Wine 11.21 on macOS: OBJECT_MATCH. tools/candidate.py natively on Windows 11 (two stock SNC builds, full comparison, both links, objdiff 3.8.3): LINKED_MATCH. No runtime test was run.",
+      "test": "Proposed test: build three pools with a few slots each, mark some status bytes with bit 7 set, and give live slots reference lists with both valid and stale entries. Stub or observe pruneReferences: it must be called exactly once per live slot, pools in the order 0x08badef8, 0x08badefc, 0x08badf08, slots in descending index, with pointer data+i*slotSize. A version that iterates upward, uses the wrong slot size for the second pool, or visits free slots must fail. An empty pool (count 0) must produce no calls."
+    }
+  ]
+}
