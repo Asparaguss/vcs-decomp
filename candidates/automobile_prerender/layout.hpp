@@ -1,0 +1,114 @@
+// Generated layout: offsets observed in 0x0883d320 only.
+struct Model {
+    char pad_0[0x27c];
+    unsigned flags;
+};
+typedef char check_Model[sizeof(Model)==0x280 ? 1 : -1];
+struct ColPoint {
+    Vec3 point;
+    char pad_c[0x4];
+    Vec3 normal;
+    char pad_1c[0x2];
+    Byte surfaceB;
+    char pad_1f[0x1];
+};
+typedef char check_ColPoint[sizeof(ColPoint)==0x20 ? 1 : -1];
+struct Handling {
+    char pad_0[0xcc];
+    unsigned flags;
+    char pad_d0[0x30];
+};
+typedef char check_Handling[sizeof(Handling)==0x100 ? 1 : -1];
+struct Triangle {
+    int words[2];
+};
+typedef char check_Triangle[sizeof(Triangle)==0x8 ? 1 : -1];
+struct ColModel {
+    char pad_0[0x32];
+    unsigned short numTriangles;
+    char pad_34[0x14];
+    void* vertices;
+    Triangle* triangles;
+};
+typedef char check_ColModel[sizeof(ColModel)==0x50 ? 1 : -1];
+struct Vehicle {
+    Vector right;
+    Vector forward;
+    Vector up;
+    Vector position;
+    char pad_40[0x8];
+    unsigned entityFlags;
+    unsigned bits4c_0:5, flag4c_5:1, bits4c_6:16, randomSeed:8, bits4c_30:2;
+    char pad_50[0x6];
+    short model;
+    char pad_58[0xe8];
+    Vector moveSpeed;
+    char pad_150[0x10];
+    Handling* handling;
+    char pad_164[0xf4];
+    float steerAngle;
+    float gasPedal;
+    float brakePedal;
+    char pad_264[0x1];
+    unsigned char bits265_0:4, engineOn:1, bits265_5:1, lightsOn:1, bits265_7:1;
+    char pad_266[0x4];
+    unsigned char bits26a_0:5, sirenOrAlarm:1, bits26a_6:2;
+    char pad_26b[0x8];
+    Byte lightsDisabled;
+    char pad_274[0x10];
+    Byte currentGear;
+    char pad_285[0x12b];
+    Damage damage;
+    char pad_3b4[0x13c];
+    Frame* nodes[24];
+    char pad_550[0x20];
+    ColPoint wheelPoints[4];
+    char pad_5f0[0x10];
+    float springRatioPrev[4];
+    float wheelTimer[4];
+    char pad_620[0xc];
+    int skidmarkType[4];
+    bool skidmarkBloody[4];
+    bool skidmarkMuddy[4];
+    float wheelRot[4];
+    float wheelOffset[4];
+    char pad_664[0x4];
+    float rotorSpeed;
+    char pad_66c[0x9];
+    unsigned char bits675_0:3, beaconOn:1, bits675_4:4;
+    char pad_676[0x32];
+    float suspensionOffset;
+    char pad_6ac[0x90];
+    float rotorAngle;
+    char pad_740[0x14];
+    float rotorAngle2;
+    char pad_758[0xc];
+    int wheelState[4];
+    char pad_774[0x8c];
+};
+typedef char check_Vehicle[sizeof(Vehicle)==0x800 ? 1 : -1];
+struct Cam {
+    short mode;
+    char pad_2[0x25e];
+};
+typedef char check_Cam[sizeof(Cam)==0x260 ? 1 : -1];
+struct Camera {
+    Vector right;
+    Vector forward;
+    Vector up;
+    Vector position;
+    char pad_40[0x10];
+    Byte activeCam;
+    char pad_51[0x1f];
+    Cam cams[1];
+    char pad_2d0[0x4d8];
+    float lodMultiplier;
+    char pad_7ac[0x54];
+};
+typedef char check_Camera[sizeof(Camera)==0x800 ? 1 : -1];
+struct PlayerInfo {
+    char pad_0[0x4];
+    int hidden;
+    char pad_8[0x158];
+};
+typedef char check_PlayerInfo[sizeof(PlayerInfo)==0x160 ? 1 : -1];
