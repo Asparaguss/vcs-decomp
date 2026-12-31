@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "compiler": "1.2.7503.0",
+  "environment": "macOS host, unmodified pspsnc 1.2.7503.0 under Wine. Build flags: -O2 -g -G8 -Xcheck=divide. This set is not a key in config/profiles.json; the profile field says gp only because a key is required.",
+  "functions": [
+    {
+      "address": "0x08a1ebf8",
+      "size": 56,
+      "boundary": "The function index records one contiguous .text range from 0x08a1ebf8 to 0x08a1ec30 exclusive; the body ends with jr $ra and its delay slot, and 0x08a1ec30 is a separately indexed entry. No direct callers were found, consistent with a registered static-destruction thunk.",
+      "source": "candidates/static_destructors/0x08a1ebf8.cpp",
+      "name": "destroyRecords_08a1ebf8",
+      "symbol": "destroyRecords_08a1ebf8",
+      "profile": "gp",
+      "bindings": {
+        "clearHooks": "0x08b60e20",
+        "destroyRecord_08a1b978": "0x08a1b978",
+        "records_08e762a0": "0x08e762a0"
+      },
+      "assembly": "none",
+      "behavior": "Calls clearHooks (the runtime's array-destruction helper) once with the array at 0x08e762a0, count 6, element size 176, the element destructor at 0x08a1b978 and two zero flags. No return value.",
+      "assumptions": "The six elements are 176 bytes each (destructor 0x08a1b978 reads fields up to offset 0x98; element layout otherwise unknown and kept opaque). The destructor takes the object and a flag word whose bit 0 requests deallocation. The original is most likely compiler-generated for a static array with a destructor, not hand-written. clearHooks is the published name of 0x08b60e20.",
+      "checks": "All 56 bytes equal the original in two stock builds with -O2 -g -G8 -Xcheck=divide, after every relocation is resolved through the bindings (contributor's own comparison script). With the placeholder profile gp the same source does not match: the instructions come out in a different order (docs/compiler-check-control.md). Not run: native Windows build, linked comparison, objdiff, any runtime test.",
+      "test": "Proposed test: fill six 176-byte records so that each has the owned flag at +0x98 and a distinct pointer at +0x90, call the function with test doubles and observe one clearHooks call with (array, 6, 176, destructor, 0, 0). Passing count 5 or element size 0xa0 must fail."
+    }
+  ]
+}
