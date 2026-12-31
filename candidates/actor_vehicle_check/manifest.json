@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "compiler": "1.2.7503.0",
+  "environment": "macOS host, unmodified pspsnc 1.2.7503.0 under Wine. Build flags: -O2 -g -G8 -Xcheck=divide. This set is not a key in config/profiles.json; the profile field says gp only because a key is required.",
+  "functions": [
+    {
+      "address": "0x08b2d9b0",
+      "size": 276,
+      "boundary": "The function index records one contiguous .text range from 0x08b2d9b0 to 0x08b2dac4 exclusive. The body opens with a 16-byte frame and ends with jr $ra plus the frame release in its delay slot. No direct callers: script handlers are dispatched through a table.",
+      "source": "candidates/actor_vehicle_check/0x08b2d9b0.cpp",
+      "name": "actorVehicleInModelSetNot219",
+      "symbol": "actorVehicleInModelSetNot219",
+      "profile": "gp",
+      "bindings": {
+        "collectParameters_0886589c": "0x0886589c",
+        "scriptParameters_08bc7408": "0x08bc7408",
+        "objectPool_08badef8": "0x08badef8",
+        "resolveHandle_08b65c68": "0x08b65c68",
+        "isInVehicle": "0x08910b38",
+        "leaf_08b01ba4": "0x08b01ba4"
+      },
+      "assembly": "none",
+      "behavior": "Script test handler. Collects one parameter, resolves it as an actor handle, then sets ok when isInVehicle(actor) is nonzero, actor->vehicle is non-null, leaf_08b01ba4(vehicle) is nonzero and vehicle->model is not 219. Folds ok into the thread's condition state with the shared combineTest helper (inverted flag at +0x20c, remaining counter at +0x206, accepted at +0x209). Returns 0.",
+      "assumptions": "ScriptThread, Ped and Vehicle layouts are the published ones (cursor +0x10, vehicle pointer +0x480, signed 16-bit model +0x56). The resolved handle is not null-checked, as in the original. Calls happen in the order collectParameters, resolveHandle, isInVehicle, leaf_08b01ba4. The condition update is a class-member inline so that no out-of-line copy is emitted.",
+      "checks": "All 276 bytes equal the original in two stock builds with -O2 -g -G8 -Xcheck=divide, after every relocation is resolved through the bindings (contributor's own comparison script). With the placeholder profile gp the same source does not match: the instructions come out in a different order (docs/compiler-check-control.md). Not run: native Windows build, linked comparison, objdiff, any runtime test.",
+      "test": "Proposed test with test doubles: a thread with remaining=0 and inverted=0, an actor whose vehicle has model 191 (in the leaf set) must store accepted=1; model 219 must store 0; a null vehicle pointer must store 0 without calling leaf_08b01ba4; isInVehicle returning 0 must skip the vehicle read. An implementation that omits the model 219 exclusion fails the second case."
+    }
+  ]
+}
