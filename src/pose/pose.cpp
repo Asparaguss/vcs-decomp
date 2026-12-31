@@ -12,7 +12,7 @@ using clean_vehicle::Vector;
 using clean_vehicle::setTranslation;
 extern "C" {
     void setScale(Matrix*,float);
-    void identityMatrix(Matrix*);
+    void identityMatrix(Matrix*,float angle);
 }
 
 extern "C" Matrix* initMatrix(Matrix* m) {
@@ -22,12 +22,12 @@ extern "C" Matrix* initMatrix(Matrix* m) {
     return m;
 }
 
-// Preserve the translation before resetting the full matrix.
-extern "C" void clearRotation(Matrix* m) {
+// Replace the rotation with one about Z by angle, keeping the translation.
+extern "C" void clearRotation(Matrix* m,float angle) {
     Vector p;
     const volatile Vector* from=&m->rows[3];
     p.q=from->q;
-    identityMatrix(m);
+    identityMatrix(m,angle);
     setTranslation(m,p.v.x,p.v.y,p.v.z);
 }
 
