@@ -65,7 +65,7 @@ Word identity_0897385c(Word value) { return value; }
 void empty_0897bcc0() {  }
 Word identity_08986b24(Word value) { return value; }
 void empty_0898b4f0() {  }
-void empty_0898bb3c() {  }
+void empty_0898bb3c(void*,short,Byte) {  }
 void empty_0898bb44() {  }
 Word constant_0898d638() { return 0; }
 void empty_08990b58() {  }
@@ -118,7 +118,7 @@ void empty_08afbf40() {  }
 Word identity_08afed90(Word value) { return value; }
 Word identity_08afeda8(Word value) { return value; }
 void empty_08afef74() {  }
-Word constant_08b42144() { return 0; }
+Word constant_08b42144(float,float) { return 0; }
 Word constant_08b45714() { return 0; }
 void empty_08b51548() {  }
 Word constant_08b59f44() { return 0; }
