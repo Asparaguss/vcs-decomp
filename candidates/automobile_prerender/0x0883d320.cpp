@@ -413,6 +413,10 @@ extern "C" void preRenderAutomobile_0883d320(Vehicle* v)
     case 0xe3:
     case 0xea:
         if (v->sirenOrAlarm) {
+            // Both colours are always set here. The outer switch admits only 0xc2, 0xcf, 0xe3 and 0xea, the inner
+            // switch reads the same field (0x08830a20 is `lh v0, 0x56(a0)`) with no store or other call in between,
+            // and each of those four cases sets all six values. The default is unreachable, but the compiler
+            // cannot see that and warns. The original has no code that would set them in the default.
             Byte r1, g1, b1, r2, g2, b2, r, g, b;
             switch (readShort_08830a20(v)) {
             case 0xc2:
